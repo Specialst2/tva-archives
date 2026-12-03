@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { ArrowDown, ArrowUpRight, Menu, Settings2, X } from 'lucide-react'
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Link, NavLink, Outlet, Route, Routes, useLocation } from 'react-router-dom'
 import { hrefFor, routes } from './routes'
 import { playTerminalTone, preferencesKey, readPreferences } from './preferences'
 import { archiveData } from './data'
@@ -11,8 +11,13 @@ const Timeline = lazy(() => import('./modules/Timeline'))
 const Records = lazy(() => import('./modules/Records'))
 const Settings = lazy(() => import('./modules/Settings'))
 const EmblemGallery = lazy(() => import('./modules/EmblemGallery'))
+const WatchCompanion = lazy(() => import('./companion/WatchCompanion'))
+const MultiverseGuide = lazy(() => import('./companion/MultiverseGuide'))
+const ProfilePanel = lazy(() => import('./companion/ProfilePanel'))
 
 const navigation = [
+  { path: routes.watch, label: 'Watch Companion' },
+  { path: routes.multiverse, label: 'Multiverse Guide' },
   { path: routes.timeline, label: 'Sacred Timeline' },
   { path: routes.variants, label: 'Variant Database' },
   { path: routes.events, label: 'Event Archives' },
@@ -91,6 +96,21 @@ function MissingPage() {
   )
 }
 
+function ScrollToAnchor() {
+  const { hash, key } = useLocation()
+  useEffect(() => {
+    if (!hash) return
+    const target = document.getElementById(hash.slice(1))
+    target?.scrollIntoView()
+    target?.focus({ preventScroll: true })
+  }, [hash, key])
+  return null
+}
+
+function ArchiveRoute() {
+  return <><Outlet /><ScrollToAnchor /></>
+}
+
 export default function App() {
   const [preferences, setPreferences] = useState(readPreferences)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -132,12 +152,14 @@ export default function App() {
     if (segments.length === 1 && section === 'settings') title = 'System Settings'
     if (segments.length === 1 && section === 'emblems') title = 'Emblem Gallery'
     if (segments.length === 2 && record) title = 'title' in record ? record.title : record.name
-    document.title = `${title} | TVA Archives`
+    if (segments.length > 2 || (section !== 'watch' && section !== 'multiverse')) document.title = `${title} | TVA Archives`
 
     if (lastPath.current === pathname) return
     lastPath.current = pathname
-    main.current?.focus({ preventScroll: true })
-    if (!hash) window.scrollTo(0, 0)
+    if (!hash) {
+      main.current?.focus({ preventScroll: true })
+      window.scrollTo(0, 0)
+    }
 
     if (!reducedMotion) {
       const wipe = routeWipe.current?.animate?.([
@@ -177,6 +199,7 @@ export default function App() {
     revealSpoilers: preferences.spoilers,
     onRevealSpoilers: () => setPreferences((current) => ({ ...current, spoilers: true })),
   }
+  const changeSpoilers = (spoilers: boolean) => setPreferences((current) => ({ ...current, spoilers }))
 
   return (
     <div className="app" data-texture={preferences.crt} data-motion={reducedMotion ? 'reduced' : 'standard'}>
@@ -203,17 +226,24 @@ export default function App() {
       <main id="main-content" ref={main} tabIndex={-1} className={onHome ? 'field-workspace' : 'archive-workspace'}>
         <Suspense fallback={<p role="status" className="module-loading">Opening archive…</p>}>
           <Routes>
-            <Route path={routes.home} element={<Home {...recordProps} reducedMotion={reducedMotion} />} />
-            <Route path={routes.timeline} element={<>
-              <TimelineMasthead />
-              <div id="timeline-controls" tabIndex={-1}><Timeline {...recordProps} reducedMotion={reducedMotion} /></div>
-            </>} />
-            <Route path={`${routes.variants}/:id?`} element={<Records key="character" kind="character" {...recordProps} />} />
-            <Route path={`${routes.events}/:id?`} element={<Records key="event" kind="event" {...recordProps} />} />
-            <Route path={`${routes.universes}/:id?`} element={<Records key="universe" kind="universe" {...recordProps} />} />
-            <Route path={routes.settings} element={<Settings preferences={preferences} onChange={setPreferences} onBoot={() => setOpening(true)} />} />
-            <Route path={routes.emblems} element={<EmblemGallery reducedMotion={reducedMotion} />} />
-            <Route path="*" element={<MissingPage />} />
+            <Route element={<ArchiveRoute />}>
+              <Route path={routes.home} element={<Home {...recordProps} reducedMotion={reducedMotion} />} />
+              <Route path={`${routes.watch}/:destinationId?`} element={<>
+                <WatchCompanion revealSpoilers={preferences.spoilers} onRevealSpoilers={recordProps.onRevealSpoilers} />
+                <ProfilePanel revealSpoilers={preferences.spoilers} onSpoilersChange={changeSpoilers} />
+              </>} />
+              <Route path={`${routes.multiverse}/:franchiseId?`} element={<MultiverseGuide reducedMotion={reducedMotion} revealSpoilers={preferences.spoilers} onRevealSpoilers={recordProps.onRevealSpoilers} />} />
+              <Route path={routes.timeline} element={<>
+                <TimelineMasthead />
+                <div id="timeline-controls" tabIndex={-1}><Timeline {...recordProps} reducedMotion={reducedMotion} /></div>
+              </>} />
+              <Route path={`${routes.variants}/:id?`} element={<Records key="character" kind="character" {...recordProps} />} />
+              <Route path={`${routes.events}/:id?`} element={<Records key="event" kind="event" {...recordProps} />} />
+              <Route path={`${routes.universes}/:id?`} element={<Records key="universe" kind="universe" {...recordProps} />} />
+              <Route path={routes.settings} element={<Settings preferences={preferences} onChange={setPreferences} onBoot={() => setOpening(true)} />} />
+              <Route path={routes.emblems} element={<EmblemGallery reducedMotion={reducedMotion} />} />
+              <Route path="*" element={<MissingPage />} />
+            </Route>
           </Routes>
         </Suspense>
       </main>

@@ -17,6 +17,8 @@ import {
 } from 'lucide-react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import type { ArchiveData, ArchiveEvent, Character, Chronology, Source, Universe } from '../data/types'
+import { catalog, franchiseById } from '../companion/catalog'
+import { multiversePath } from '../companion/links'
 import { hrefFor, recordPath, routes } from '../routes'
 import { Emblem } from '../emblems/Emblem'
 import { EmblemStrip } from '../emblems/EmblemStrip'
@@ -611,9 +613,25 @@ function RecordConnections({ record, data }: { record: RegistryRecord; data: Arc
   const characters = getRecords('character', data)
   const universes = getRecords('universe', data)
   const productions = data.productions.filter(production => record.item.productionIds.includes(production.id))
+  const character = record.kind === 'character' ? catalog.characters.find((item) => item.archiveCharacterId === record.item.id) : undefined
+  const guide = character ? catalog.franchises.find((item) => item.characterIds.includes(character.id)) : undefined
+  const universeGuide = record.kind === 'universe'
+    ? (record.item.id === 'earth-616' ? franchiseById.get('main-mcu') : record.item.id === 'tva' ? franchiseById.get('loki-tva') : undefined)
+    : undefined
 
   return (
     <aside className="registry-connections" aria-label="Connected records">
+      {(guide || universeGuide) && <section className="registry-links">
+        <h2>Viewing guide</h2>
+        <ul>
+          {guide && character && <li><Link to={`${multiversePath(guide.id)}?character=${encodeURIComponent(character.id)}#who-${character.id}`}>
+            <span>Where to watch {character.name}</span><ArrowUpRight aria-hidden="true" size={16} />
+          </Link></li>}
+          {universeGuide && <li><Link to={multiversePath(universeGuide.id)}>
+            <span>{universeGuide.name} viewing order</span><ArrowUpRight aria-hidden="true" size={16} />
+          </Link></li>}
+        </ul>
+      </section>}
       {record.kind === 'character' && (
         <>
           <RelatedRecords title="Known variants" records={characters.filter(related => record.item.variantIds.includes(related.item.id))} />

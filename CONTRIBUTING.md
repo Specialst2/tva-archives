@@ -1,11 +1,11 @@
 # Contributing to TVA Archives
 
-Fan researchers and first-time open-source contributors are welcome. You can suggest a correction with the **Archive correction** issue template or edit the JSON directly using the [archive data guide](docs/DATA-CONTRIBUTION.md).
+Fan researchers and first-time open-source contributors are welcome. Use the **Archive correction** issue template to suggest a correction, a missing title, or a clearer viewing order. Include the record or guide link, the proposed wording, and a source. You can also edit the JSON directly using the [data contribution guide](docs/DATA-CONTRIBUTION.md).
 
 ## Pull requests
 
 1. Make the change in a branch from the current project baseline.
-2. Keep each pull request focused. For archive changes, include a primary source and the relevant scene, episode, or section.
+2. Keep each pull request focused. Cite the primary source and relevant scene, episode, or section. Identify editorial viewing suggestions and put plot outcomes in the spoiler fields.
 3. Run the checks listed in the [README](README.md#verify-the-build). Describe the checks you ran in the pull request.
 4. Add a concise entry under `[Unreleased]` in [CHANGELOG.md](CHANGELOG.md) for visible changes, meaningful data corrections, accessibility fixes, and contributor or deployment changes.
 

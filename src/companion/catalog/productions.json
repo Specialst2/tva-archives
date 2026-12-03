@@ -1,0 +1,826 @@
+[
+  {
+    "id": "x-men",
+    "title": "X-Men",
+    "releaseDate": "2000-07-14",
+    "runtimeMinutes": 104,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | X-Men",
+      "url": "https://www.20thcenturystudios.com/movies/x-men",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "spider-man-2002",
+    "title": "Spider-Man (2002)",
+    "releaseDate": "2002-05-03",
+    "runtimeMinutes": 121,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Box Office Mojo | Spider-Man (2002)",
+      "url": "https://www.boxofficemojo.com/release/rl678659585/",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "x2",
+    "title": "X2: X-Men United",
+    "releaseDate": "2003-05-02",
+    "runtimeMinutes": 133,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | X2: X-Men United",
+      "url": "https://www.20thcenturystudios.com/movies/x2",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "spider-man-2",
+    "title": "Spider-Man 2",
+    "releaseDate": "2004-06-30",
+    "runtimeMinutes": 127,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Box Office Mojo | Spider-Man 2",
+      "url": "https://www.boxofficemojo.com/calendar/2004-06-30/",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "fantastic-four-2005",
+    "title": "Fantastic Four (2005)",
+    "releaseDate": "2005-07-08",
+    "runtimeMinutes": 106,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Fantastic Four (2005)",
+      "url": "https://www.fandango.com/fantastic-four-2005-86133/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "x-men-the-last-stand",
+    "title": "X-Men: The Last Stand",
+    "releaseDate": "2006-05-26",
+    "runtimeMinutes": 103,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | X-Men: The Last Stand",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "spider-man-3",
+    "title": "Spider-Man 3",
+    "releaseDate": "2007-05-04",
+    "runtimeMinutes": 139,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Spider-Man 3",
+      "url": "https://www.fandango.com/spider-man-3-2007-85822/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "rise-of-the-silver-surfer",
+    "title": "Fantastic Four: Rise of the Silver Surfer",
+    "releaseDate": "2007-06-15",
+    "runtimeMinutes": 91,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | Fantastic Four: Rise of the Silver Surfer",
+      "url": "https://family.20thcenturystudios.com/movies/fantastic-four-rise-of-the-silver-surfer",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "iron-man",
+    "title": "Iron Man",
+    "releaseDate": "2008-05-02",
+    "runtimeMinutes": 127,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | Iron Man",
+      "url": "https://www.disneyplus.com/browse/entity-0c520152-b81f-4c20-9310-003debd1947e",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "the-incredible-hulk",
+    "title": "The Incredible Hulk",
+    "releaseDate": "2008-06-13",
+    "runtimeMinutes": 112,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | The Incredible Hulk",
+      "url": "https://www.disneyplus.com/browse/entity-30d00f7b-331a-4f43-b9e1-1989d39cb1a3",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "x-men-origins-wolverine",
+    "title": "X-Men Origins: Wolverine",
+    "releaseDate": "2009-05-01",
+    "runtimeMinutes": 107,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | X-Men Origins: Wolverine",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "iron-man-2",
+    "title": "Iron Man 2",
+    "releaseDate": "2010-05-07",
+    "runtimeMinutes": 125,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | Iron Man 2",
+      "url": "https://www.disneyplus.com/browse/entity-85c5529d-c053-4fa4-9957-4906eb5aedc6",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "thor",
+    "title": "Thor",
+    "releaseDate": "2011-05-06",
+    "runtimeMinutes": 117,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | Thor",
+      "url": "https://www.disneyplus.com/browse/entity-479d41e3-8438-4ba4-b93d-8223220e069c",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "x-men-first-class",
+    "title": "X-Men: First Class",
+    "releaseDate": "2011-06-03",
+    "runtimeMinutes": 131,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | X-Men: First Class",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-first-class",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "captain-america-the-first-avenger",
+    "title": "Captain America: The First Avenger",
+    "releaseDate": "2011-07-22",
+    "runtimeMinutes": 126,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | Captain America: The First Avenger",
+      "url": "https://www.disneyplus.com/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "the-avengers",
+    "title": "Marvel’s The Avengers",
+    "releaseDate": "2012-05-04",
+    "runtimeMinutes": 146,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | Marvel’s The Avengers",
+      "url": "https://www.disneyplus.com/browse/entity-d2ab699b-67da-4906-a7a4-5bc542c953cf",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "the-amazing-spider-man",
+    "title": "The Amazing Spider-Man",
+    "releaseDate": "2012-07-03",
+    "runtimeMinutes": 136,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | The Amazing Spider-Man",
+      "url": "https://www.fandango.com/the-amazing-spider-man-2012-126975/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "iron-man-3",
+    "title": "Iron Man 3",
+    "releaseDate": "2013-05-03",
+    "runtimeMinutes": 130,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Iron Man 3",
+      "url": "https://movies.disney.com/marvels-iron-man-3",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "the-wolverine",
+    "title": "The Wolverine",
+    "releaseDate": "2013-07-26",
+    "runtimeMinutes": 126,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | The Wolverine",
+      "url": "https://www.20thcenturystudios.com/movies/the-wolverine",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "thor-the-dark-world",
+    "title": "Thor: The Dark World",
+    "releaseDate": "2013-11-08",
+    "runtimeMinutes": 115,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | Thor: The Dark World",
+      "url": "https://www.disneyplus.com/browse/entity-7c4f4e28-4152-4f64-90ec-8b7f682c33d4",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "captain-america-the-winter-soldier",
+    "title": "Captain America: The Winter Soldier",
+    "releaseDate": "2014-04-04",
+    "runtimeMinutes": 136,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Captain America: The Winter Soldier",
+      "url": "https://movies.disney.com/captain-america-the-winter-soldier",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "the-amazing-spider-man-2",
+    "title": "The Amazing Spider-Man 2",
+    "releaseDate": "2014-05-02",
+    "runtimeMinutes": 142,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Box Office Mojo | The Amazing Spider-Man 2",
+      "url": "https://www.boxofficemojo.com/release/rl846431745/weekend/",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "x-men-days-of-future-past",
+    "title": "X-Men: Days of Future Past",
+    "releaseDate": "2014-05-23",
+    "runtimeMinutes": 131,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | X-Men: Days of Future Past",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy",
+    "releaseDate": "2014-08-01",
+    "runtimeMinutes": 121,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Guardians of the Galaxy",
+      "url": "https://movies.disney.com/marvels-guardians-of-the-galaxy",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "avengers-age-of-ultron",
+    "title": "Avengers: Age of Ultron",
+    "releaseDate": "2015-05-01",
+    "runtimeMinutes": 144,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | Avengers: Age of Ultron",
+      "url": "https://www.disneyplus.com/browse/entity-42329b99-0953-4f1a-9420-a0dbf7733e95",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "ant-man",
+    "title": "Ant-Man",
+    "releaseDate": "2015-07-17",
+    "runtimeMinutes": 117,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Ant-Man",
+      "url": "https://movies.disney.com/ant-man",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "fantastic-four-2015",
+    "title": "Fantastic Four (2015)",
+    "releaseDate": "2015-08-07",
+    "runtimeMinutes": 100,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | Fantastic Four (2015)",
+      "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "deadpool",
+    "title": "Deadpool",
+    "releaseDate": "2016-02-12",
+    "runtimeMinutes": 108,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | Deadpool",
+      "url": "https://www.20thcenturystudios.com/movies/deadpool",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "captain-america-civil-war",
+    "title": "Captain America: Civil War",
+    "releaseDate": "2016-05-06",
+    "runtimeMinutes": 147,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Captain America: Civil War",
+      "url": "https://movies.disney.com/captain-america-civil-war",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "x-men-apocalypse",
+    "title": "X-Men: Apocalypse",
+    "releaseDate": "2016-05-27",
+    "runtimeMinutes": 143,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | X-Men: Apocalypse",
+      "url": "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "doctor-strange",
+    "title": "Doctor Strange",
+    "releaseDate": "2016-11-04",
+    "runtimeMinutes": 115,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Doctor Strange",
+      "url": "https://movies.disney.com/doctor-strange",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "logan",
+    "title": "Logan",
+    "releaseDate": "2017-03-03",
+    "runtimeMinutes": 137,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | Logan",
+      "url": "https://www.20thcenturystudios.com/movies/logan",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy-vol-2",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "releaseDate": "2017-05-05",
+    "runtimeMinutes": 136,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Guardians of the Galaxy Vol. 2",
+      "url": "https://movies.disney.com/guardians-of-the-galaxy-vol-2",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "spider-man-homecoming",
+    "title": "Spider-Man: Homecoming",
+    "releaseDate": "2017-07-07",
+    "runtimeMinutes": 133,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Spider-Man: Homecoming",
+      "url": "https://www.fandango.com/spider-man-homecoming-2017-198538/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "releaseDate": "2017-11-03",
+    "runtimeMinutes": 130,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Thor: Ragnarok",
+      "url": "https://movies.disney.com/thor-ragnarok",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "black-panther",
+    "title": "Black Panther",
+    "releaseDate": "2018-02-16",
+    "runtimeMinutes": 134,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Black Panther",
+      "url": "https://www.fandango.com/black-panther-2018-202991/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "avengers-infinity-war",
+    "title": "Avengers: Infinity War",
+    "releaseDate": "2018-04-27",
+    "runtimeMinutes": 149,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Avengers: Infinity War",
+      "url": "https://movies.disney.com/avengers-infinity-war",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "deadpool-2",
+    "title": "Deadpool 2",
+    "releaseDate": "2018-05-18",
+    "runtimeMinutes": 119,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | Deadpool 2",
+      "url": "https://www.20thcenturystudios.com/movies/deadpool-2",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "ant-man-and-the-wasp",
+    "title": "Ant-Man and the Wasp",
+    "releaseDate": "2018-07-06",
+    "runtimeMinutes": 118,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Ant-Man and the Wasp",
+      "url": "https://movies.disney.com/ant-man-and-the-wasp",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "captain-marvel",
+    "title": "Captain Marvel",
+    "releaseDate": "2019-03-08",
+    "runtimeMinutes": 124,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Captain Marvel",
+      "url": "https://www.fandango.com/captain-marvel-2019-188283/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "avengers-endgame",
+    "title": "Avengers: Endgame",
+    "releaseDate": "2019-04-26",
+    "runtimeMinutes": 181,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Avengers: Endgame",
+      "url": "https://movies.disney.com/avengers-endgame",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "dark-phoenix",
+    "title": "Dark Phoenix",
+    "releaseDate": "2019-06-07",
+    "runtimeMinutes": 113,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "20th Century Studios | Dark Phoenix",
+      "url": "https://www.20thcenturystudios.com/movies/dark-phoenix",
+      "note": "Studio release date and listed runtime."
+    }
+  },
+  {
+    "id": "spider-man-far-from-home",
+    "title": "Spider-Man: Far From Home",
+    "releaseDate": "2019-07-02",
+    "runtimeMinutes": 129,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Spider-Man: Far From Home",
+      "url": "https://www.fandango.com/spider-man-far-from-home-2019-216033/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "wandavision",
+    "title": "WandaVision",
+    "releaseDate": "2021-01-15",
+    "runtimeMinutes": 350,
+    "runtimeKind": "estimate",
+    "format": "series",
+    "scope": "All nine episodes",
+    "source": {
+      "title": "Disney+ | WandaVision",
+      "url": "https://www.disneyplus.com/browse/entity-90affd1f-0851-48bc-9cab-c142d5c9c20c",
+      "note": "Official episode guide. Viewing time is a rounded estimate for this scope."
+    }
+  },
+  {
+    "id": "the-falcon-and-the-winter-soldier",
+    "title": "The Falcon and the Winter Soldier",
+    "releaseDate": "2021-03-19",
+    "runtimeMinutes": 305,
+    "runtimeKind": "estimate",
+    "format": "series",
+    "scope": "All six episodes",
+    "source": {
+      "title": "Disney+ | The Falcon and the Winter Soldier",
+      "url": "https://www.disneyplus.com/browse/entity-3c08a31a-2350-4aaf-90d0-88def4c551bf",
+      "note": "Official episode guide. Viewing time is a rounded estimate for this scope."
+    }
+  },
+  {
+    "id": "loki-season-1",
+    "title": "Loki · Season 1",
+    "releaseDate": "2021-06-09",
+    "runtimeMinutes": 290,
+    "runtimeKind": "estimate",
+    "format": "series",
+    "scope": "Season 1, all six episodes",
+    "source": {
+      "title": "Disney+ | Loki · Season 1",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official episode guide. Viewing time is a rounded estimate for this scope."
+    }
+  },
+  {
+    "id": "black-widow",
+    "title": "Black Widow",
+    "releaseDate": "2021-07-09",
+    "runtimeMinutes": 133,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Black Widow",
+      "url": "https://movies.disney.com/black-widow",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "shang-chi-and-the-legend-of-the-ten-rings",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "releaseDate": "2021-09-03",
+    "runtimeMinutes": 132,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Shang-Chi and the Legend of the Ten Rings",
+      "url": "https://www.fandango.com/shang-chi-and-the-legend-of-the-ten-rings-2021-222997/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "eternals",
+    "title": "Eternals",
+    "releaseDate": "2021-11-05",
+    "runtimeMinutes": 157,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Eternals",
+      "url": "https://movies.disney.com/eternals",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "hawkeye",
+    "title": "Hawkeye",
+    "releaseDate": "2021-11-24",
+    "runtimeMinutes": 300,
+    "runtimeKind": "estimate",
+    "format": "series",
+    "scope": "All six episodes",
+    "source": {
+      "title": "Disney+ | Hawkeye",
+      "url": "https://www.disneyplus.com/browse/entity-128482e8-a9bc-4289-9c0d-83a975d823f3",
+      "note": "Official episode guide. Viewing time is a rounded estimate for this scope."
+    }
+  },
+  {
+    "id": "spider-man-no-way-home",
+    "title": "Spider-Man: No Way Home",
+    "releaseDate": "2021-12-17",
+    "runtimeMinutes": 148,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Spider-Man: No Way Home",
+      "url": "https://www.fandango.com/spider-man-no-way-home-2021-225415/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  },
+  {
+    "id": "doctor-strange-in-the-multiverse-of-madness",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "releaseDate": "2022-05-06",
+    "runtimeMinutes": 126,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "thor-love-and-thunder",
+    "title": "Thor: Love and Thunder",
+    "releaseDate": "2022-07-08",
+    "runtimeMinutes": 119,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Thor: Love and Thunder",
+      "url": "https://movies.disney.com/thor-love-and-thunder",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "black-panther-wakanda-forever",
+    "title": "Black Panther: Wakanda Forever",
+    "releaseDate": "2022-11-11",
+    "runtimeMinutes": 163,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Black Panther: Wakanda Forever",
+      "url": "https://movies.disney.com/black-panther-wakanda-forever",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "ant-man-and-the-wasp-quantumania",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "releaseDate": "2023-02-17",
+    "runtimeMinutes": 125,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Ant-Man and the Wasp: Quantumania",
+      "url": "https://movies.disney.com/ant-man-and-the-wasp-quantumania",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy-vol-3",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "releaseDate": "2023-05-05",
+    "runtimeMinutes": 149,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Guardians of the Galaxy Vol. 3",
+      "url": "https://movies.disney.com/guardians-of-the-galaxy-vol-3",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "loki-season-2",
+    "title": "Loki · Season 2",
+    "releaseDate": "2023-10-05",
+    "runtimeMinutes": 305,
+    "runtimeKind": "estimate",
+    "format": "series",
+    "scope": "Season 2, all six episodes",
+    "source": {
+      "title": "Disney+ | Loki · Season 2",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official episode guide. Viewing time is a rounded estimate for this scope."
+    }
+  },
+  {
+    "id": "the-marvels",
+    "title": "The Marvels",
+    "releaseDate": "2023-11-10",
+    "runtimeMinutes": 105,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | The Marvels",
+      "url": "https://movies.disney.com/the-marvels",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "deadpool-and-wolverine",
+    "title": "Deadpool & Wolverine",
+    "releaseDate": "2024-07-26",
+    "runtimeMinutes": 130,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney+ | Deadpool & Wolverine",
+      "url": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1",
+      "note": "Runtime as listed on Disney+. The date is the original U.S. theatrical release."
+    }
+  },
+  {
+    "id": "captain-america-brave-new-world",
+    "title": "Captain America: Brave New World",
+    "releaseDate": "2025-02-14",
+    "runtimeMinutes": 118,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Captain America: Brave New World",
+      "url": "https://movies.disney.com/captain-america-brave-new-world",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "thunderbolts",
+    "title": "Thunderbolts*",
+    "releaseDate": "2025-05-02",
+    "runtimeMinutes": 126,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | Thunderbolts*",
+      "url": "https://movies.disney.com/thunderbolts",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "fantastic-four-first-steps",
+    "title": "The Fantastic Four: First Steps",
+    "releaseDate": "2025-07-25",
+    "runtimeMinutes": 115,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Disney Movies | The Fantastic Four: First Steps",
+      "url": "https://movies.disney.com/the-fantastic-four-first-steps",
+      "note": "Official Disney film listing."
+    }
+  },
+  {
+    "id": "spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "releaseDate": "2026-07-31",
+    "runtimeMinutes": 145,
+    "runtimeKind": "listed",
+    "format": "film",
+    "source": {
+      "title": "Fandango | Spider-Man: Brand New Day",
+      "url": "https://www.fandango.com/spider-man-brand-new-day-2026-243819/movie-overview",
+      "note": "U.S. theatrical release and listed runtime."
+    }
+  }
+]

@@ -1,6 +1,8 @@
 export const routes = {
   home: '/',
   timeline: '/timeline',
+  watch: '/watch',
+  multiverse: '/multiverse',
   variants: '/variants',
   events: '/events',
   universes: '/universes',

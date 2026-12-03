@@ -1,0 +1,928 @@
+[
+  {
+    "id": "doctor-doom",
+    "name": "Victor von Doom · Doctor Doom",
+    "summary": "The armored rival of the Fantastic Four is the announced antagonist of Avengers: Doomsday. Disney cast Robert Downey Jr. as Victor von Doom.",
+    "productionIds": [],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "doctor-doom"
+  },
+  {
+    "id": "steve-rogers",
+    "name": "Steve Rogers · Captain America",
+    "summary": "Steve becomes a super-soldier during World War II and later helps found the Avengers.",
+    "productionIds": [
+      "captain-america-the-first-avenger",
+      "the-avengers",
+      "captain-america-the-winter-soldier",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "captain-america",
+    "archiveCharacterId": "steve-rogers",
+    "spoilerDetail": "In Endgame Steve hands his shield to Sam Wilson."
+  },
+  {
+    "id": "thor",
+    "name": "Thor",
+    "summary": "An Asgardian prince and founding Avenger who wields the power of thunder.",
+    "productionIds": [
+      "thor",
+      "the-avengers",
+      "thor-the-dark-world",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "thor-love-and-thunder"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "thor",
+    "archiveCharacterId": "thor"
+  },
+  {
+    "id": "sam-wilson",
+    "name": "Sam Wilson · Captain America",
+    "summary": "A former rescue pilot who flies with a mechanical wing suit. He carries Steve Rogers’ shield while bringing his own experience to the role.",
+    "productionIds": [
+      "captain-america-the-winter-soldier",
+      "captain-america-civil-war",
+      "avengers-endgame",
+      "the-falcon-and-the-winter-soldier",
+      "captain-america-brave-new-world"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "captain-america"
+  },
+  {
+    "id": "scott-lang",
+    "name": "Scott Lang · Ant-Man",
+    "summary": "A former burglar who uses a suit that can shrink or grow and whose relationship with his daughter Cassie shapes his choices.",
+    "productionIds": [
+      "ant-man",
+      "captain-america-civil-war",
+      "ant-man-and-the-wasp",
+      "avengers-endgame",
+      "ant-man-and-the-wasp-quantumania"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "ant-man"
+  },
+  {
+    "id": "cassie-lang",
+    "name": "Cassie Lang",
+    "summary": "Scott Lang’s daughter develops a fascination with the Quantum Realm and joins his family on an adventure there.",
+    "productionIds": [
+      "ant-man",
+      "ant-man-and-the-wasp",
+      "avengers-endgame",
+      "ant-man-and-the-wasp-quantumania"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "ant-man"
+  },
+  {
+    "id": "shuri",
+    "name": "Shuri · Black Panther",
+    "summary": "A Wakandan inventor and T’Challa’s younger sister. In Wakanda Forever, loss forces her to decide where she fits in Wakanda’s future.",
+    "productionIds": [
+      "black-panther",
+      "avengers-infinity-war",
+      "black-panther-wakanda-forever"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "black-panther",
+    "spoilerDetail": "Shuri takes the heart-shaped herb and becomes Black Panther."
+  },
+  {
+    "id": "mbaku",
+    "name": "M’Baku",
+    "summary": "A warrior and leader of Wakanda’s Jabari, whose relationship with the royal family changes after his first challenge to T’Challa.",
+    "productionIds": [
+      "black-panther",
+      "avengers-infinity-war",
+      "black-panther-wakanda-forever"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "black-panther"
+  },
+  {
+    "id": "namor",
+    "name": "Namor",
+    "summary": "The ruler of the underwater nation of Talokan sees Wakanda as a possible partner and a threat to his people.",
+    "productionIds": [
+      "black-panther-wakanda-forever"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "namora",
+    "name": "Namora",
+    "summary": "A Talokanil warrior and one of Namor’s closest allies.",
+    "productionIds": [
+      "black-panther-wakanda-forever"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "shang-chi",
+    "name": "Shang-Chi",
+    "summary": "A martial artist drawn back into the family history he tried to leave behind and the legacy of the Ten Rings.",
+    "productionIds": [
+      "shang-chi-and-the-legend-of-the-ten-rings"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "yelena-belova",
+    "name": "Yelena Belova",
+    "summary": "Raised in the Red Room alongside Natasha Romanoff, Yelena looks for her own direction after leaving its control.",
+    "productionIds": [
+      "black-widow",
+      "hawkeye",
+      "thunderbolts"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "black-widow"
+  },
+  {
+    "id": "bucky-barnes",
+    "name": "Bucky Barnes · Winter Soldier",
+    "summary": "Steve Rogers’ friend from World War II reappears as the Winter Soldier and eventually has a chance to choose his own alliances.",
+    "productionIds": [
+      "captain-america-the-first-avenger",
+      "captain-america-the-winter-soldier",
+      "captain-america-civil-war",
+      "the-falcon-and-the-winter-soldier",
+      "thunderbolts"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "john-walker",
+    "name": "John Walker · U.S. Agent",
+    "summary": "A soldier chosen to take up a public superhero role after Steve Rogers. He later joins the ensemble in Thunderbolts*.",
+    "productionIds": [
+      "the-falcon-and-the-winter-soldier",
+      "thunderbolts"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "red-guardian",
+    "name": "Alexei Shostakov · Red Guardian",
+    "summary": "A former Soviet super-soldier whose time undercover connects him to Yelena and Natasha.",
+    "productionIds": [
+      "black-widow",
+      "thunderbolts"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "ghost",
+    "name": "Ava Starr · Ghost",
+    "summary": "Ava can phase through solid matter. An accident left her struggling to stabilize that ability.",
+    "productionIds": [
+      "ant-man-and-the-wasp",
+      "thunderbolts"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "sentry",
+    "name": "Bob Reynolds · Sentry",
+    "summary": "Bob is introduced in Thunderbolts* and becomes entangled with the team’s first mission.",
+    "productionIds": [
+      "thunderbolts"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "joaquin-torres",
+    "name": "Joaquin Torres · Falcon",
+    "summary": "A military officer who supports Sam Wilson and eventually flies as the Falcon.",
+    "productionIds": [
+      "the-falcon-and-the-winter-soldier",
+      "captain-america-brave-new-world"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "peggy-carter",
+    "name": "Peggy Carter",
+    "summary": "A wartime intelligence officer, one of Steve Rogers’ closest allies and a figure in the early history of S.H.I.E.L.D.",
+    "productionIds": [
+      "captain-america-the-first-avenger",
+      "captain-america-the-winter-soldier",
+      "avengers-endgame"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "loki",
+    "name": "Loki · TVA variant",
+    "summary": "The Disney+ series follows a version of the Asgardian trickster whose encounter with the Time Variance Authority draws him into its work with branching timelines.",
+    "productionIds": [
+      "avengers-endgame",
+      "loki-season-1",
+      "loki-season-2"
+    ],
+    "source": {
+      "title": "Disney+ | Loki",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official episode guide for the TVA story and the Loki introduced in Avengers: Endgame."
+    },
+    "emblemId": "loki",
+    "archiveCharacterId": "loki-variant",
+    "spoilerDetail": "At the end of Season 2, Loki sustains the branching timelines himself."
+  },
+  {
+    "id": "loki-original",
+    "name": "Loki · Asgard and the Avengers",
+    "summary": "Thor’s adopted brother alternates between rivalry and alliance with Asgard and its protectors.",
+    "productionIds": [
+      "thor",
+      "the-avengers",
+      "thor-the-dark-world",
+      "thor-ragnarok",
+      "avengers-infinity-war"
+    ],
+    "source": {
+      "title": "Disney Movies | Thor: Ragnarok",
+      "url": "https://movies.disney.com/thor-ragnarok",
+      "note": "The film reunites Thor and Loki in the main MCU storyline."
+    },
+    "emblemId": "loki",
+    "archiveCharacterId": "loki"
+  },
+  {
+    "id": "tony-stark",
+    "name": "Tony Stark · Iron Man",
+    "summary": "An inventor who builds powered armor and becomes one of the Avengers’ founding members.",
+    "productionIds": [
+      "iron-man",
+      "iron-man-2",
+      "the-avengers",
+      "iron-man-3",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "source": {
+      "title": "Disney+ | Iron Man",
+      "url": "https://www.disneyplus.com/browse/entity-0c520152-b81f-4c20-9310-003debd1947e",
+      "note": "Official synopsis introduces Tony Stark and his armor."
+    },
+    "emblemId": "iron-man",
+    "archiveCharacterId": "tony-stark"
+  },
+  {
+    "id": "bruce-banner",
+    "name": "Bruce Banner · Hulk",
+    "summary": "A scientist whose exposure to gamma radiation leaves him able to become the Hulk.",
+    "productionIds": [
+      "the-incredible-hulk",
+      "the-avengers",
+      "avengers-age-of-ultron",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-brand-new-day"
+    ],
+    "source": {
+      "title": "Sony Pictures | Spider-Man: Brand New Day",
+      "url": "https://www.sonypictures.com/movies/spidermanbrandnewday",
+      "note": "Sony identifies Tom Holland’s fourth solo Spider-Man film and how it follows No Way Home."
+    },
+    "emblemId": "hulk",
+    "archiveCharacterId": "bruce-banner"
+  },
+  {
+    "id": "natasha-romanoff",
+    "name": "Natasha Romanoff · Black Widow",
+    "summary": "A former Red Room operative and founding Avenger with unfinished business in her old undercover family.",
+    "productionIds": [
+      "iron-man-2",
+      "the-avengers",
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "black-widow"
+    ],
+    "source": {
+      "title": "Disney Movies | Black Widow",
+      "url": "https://movies.disney.com/black-widow",
+      "note": "Official Disney film page describes Natasha’s history as a spy and Avenger."
+    },
+    "emblemId": "black-widow",
+    "archiveCharacterId": "natasha-romanoff"
+  },
+  {
+    "id": "wanda-maximoff",
+    "name": "Wanda Maximoff · Scarlet Witch",
+    "summary": "An Avenger whose magic becomes central to the events in Westview and Doctor Strange’s journey through other realities.",
+    "productionIds": [
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "wandavision",
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "source": {
+      "title": "Disney+ | WandaVision",
+      "url": "https://www.disneyplus.com/browse/entity-90affd1f-0851-48bc-9cab-c142d5c9c20c",
+      "note": "The series guide follows Wanda Maximoff and Vision and introduces the mystery around Westview."
+    },
+    "emblemId": "scarlet-witch",
+    "archiveCharacterId": "wanda-maximoff"
+  },
+  {
+    "id": "stephen-strange",
+    "name": "Stephen Strange · Doctor Strange",
+    "summary": "After a career-ending injury, a surgeon studies the mystic arts and becomes one of the Avengers’ allies.",
+    "productionIds": [
+      "doctor-strange",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-no-way-home",
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "Official Disney film page establishes Strange’s journey through alternate realities."
+    },
+    "emblemId": "doctor-strange",
+    "archiveCharacterId": "stephen-strange"
+  },
+  {
+    "id": "sylvie",
+    "name": "Sylvie",
+    "summary": "A Loki variant who has spent years avoiding the TVA, with her own plans for the organization.",
+    "productionIds": [
+      "loki-season-1",
+      "loki-season-2"
+    ],
+    "source": {
+      "title": "Disney+ | Loki",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official episode guide for the TVA story and the Loki introduced in Avengers: Endgame."
+    },
+    "emblemId": "loki",
+    "archiveCharacterId": "sylvie"
+  },
+  {
+    "id": "mobius",
+    "name": "Mobius M. Mobius",
+    "summary": "A TVA investigator who recruits Loki to help with a case involving another variant.",
+    "productionIds": [
+      "loki-season-1",
+      "loki-season-2"
+    ],
+    "source": {
+      "title": "Disney+ | Loki",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official episode guide for the TVA story and the Loki introduced in Avengers: Endgame."
+    },
+    "archiveCharacterId": "mobius"
+  },
+  {
+    "id": "he-who-remains",
+    "name": "He Who Remains",
+    "summary": "A figure tied to the TVA’s origins whom Loki and Sylvie encounter during their investigation.",
+    "productionIds": [
+      "loki-season-1",
+      "loki-season-2"
+    ],
+    "source": {
+      "title": "Disney+ | Loki",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official episode guide for the TVA story and the Loki introduced in Avengers: Endgame."
+    },
+    "archiveCharacterId": "he-who-remains",
+    "spoilerDetail": "At the Citadel at the End of Time, he offers Loki and Sylvie control of the TVA. Sylvie rejects his offer and kills him."
+  },
+  {
+    "id": "reed-richards",
+    "name": "Reed Richards · Mister Fantastic",
+    "summary": "The First Steps team’s inventive scientist and explorer, married to Sue Storm.",
+    "productionIds": [
+      "fantastic-four-first-steps"
+    ],
+    "source": {
+      "title": "Disney Movies | The Fantastic Four: First Steps",
+      "url": "https://movies.disney.com/the-fantastic-four-first-steps",
+      "note": "The studio introduces Marvel’s new First Family and their retro-futurist setting."
+    },
+    "emblemId": "fantastic-four"
+  },
+  {
+    "id": "sue-storm",
+    "name": "Sue Storm · Invisible Woman",
+    "summary": "A leader in the Fantastic Four who can turn invisible and create force fields.",
+    "productionIds": [
+      "fantastic-four-first-steps"
+    ],
+    "source": {
+      "title": "Disney Movies | The Fantastic Four: First Steps",
+      "url": "https://movies.disney.com/the-fantastic-four-first-steps",
+      "note": "The studio introduces Marvel’s new First Family and their retro-futurist setting."
+    },
+    "emblemId": "fantastic-four"
+  },
+  {
+    "id": "johnny-storm",
+    "name": "Johnny Storm · Human Torch",
+    "summary": "Sue’s brother can ignite his body and fly. Joseph Quinn plays him in First Steps.",
+    "productionIds": [
+      "fantastic-four-first-steps"
+    ],
+    "source": {
+      "title": "Disney Movies | The Fantastic Four: First Steps",
+      "url": "https://movies.disney.com/the-fantastic-four-first-steps",
+      "note": "The studio introduces Marvel’s new First Family and their retro-futurist setting."
+    },
+    "emblemId": "fantastic-four"
+  },
+  {
+    "id": "ben-grimm",
+    "name": "Ben Grimm · The Thing",
+    "summary": "An astronaut and pilot with a rocklike body and formidable strength. Ebon Moss-Bachrach plays him in First Steps.",
+    "productionIds": [
+      "fantastic-four-first-steps"
+    ],
+    "source": {
+      "title": "Disney Movies | The Fantastic Four: First Steps",
+      "url": "https://movies.disney.com/the-fantastic-four-first-steps",
+      "note": "The studio introduces Marvel’s new First Family and their retro-futurist setting."
+    },
+    "emblemId": "fantastic-four"
+  },
+  {
+    "id": "johnny-storm-2005",
+    "name": "Johnny Storm · 2005 Human Torch",
+    "summary": "Chris Evans plays the Human Torch in the Fantastic Four films directed by Tim Story.",
+    "productionIds": [
+      "fantastic-four-2005",
+      "rise-of-the-silver-surfer"
+    ],
+    "source": {
+      "title": "20th Century Studios | Fantastic Four: Rise of the Silver Surfer",
+      "url": "https://family.20thcenturystudios.com/movies/fantastic-four-rise-of-the-silver-surfer",
+      "note": "The studio lists the cast of Tim Story’s Fantastic Four sequel."
+    },
+    "emblemId": "fantastic-four"
+  },
+  {
+    "id": "doctor-doom-2005",
+    "name": "Victor Von Doom · 2005 films",
+    "summary": "Julian McMahon plays the rival of Ioan Gruffudd’s Reed Richards in the two Tim Story films.",
+    "productionIds": [
+      "fantastic-four-2005",
+      "rise-of-the-silver-surfer"
+    ],
+    "source": {
+      "title": "20th Century Studios | Fantastic Four: Rise of the Silver Surfer",
+      "url": "https://family.20thcenturystudios.com/movies/fantastic-four-rise-of-the-silver-surfer",
+      "note": "The studio lists the cast of Tim Story’s Fantastic Four sequel."
+    },
+    "emblemId": "doctor-doom"
+  },
+  {
+    "id": "doctor-doom-2015",
+    "name": "Victor von Doom · 2015 film",
+    "summary": "Toby Kebbell plays an early colleague of the scientists whose experiment opens a portal to another dimension.",
+    "productionIds": [
+      "fantastic-four-2015"
+    ],
+    "source": {
+      "title": "20th Century Studios | Fantastic Four (2015)",
+      "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+      "note": "Studio synopsis describes the 2015 interpretation of the team and their former colleague Victor."
+    },
+    "emblemId": "doctor-doom"
+  },
+  {
+    "id": "professor-x",
+    "name": "Charles Xavier · Professor X",
+    "summary": "A telepath who runs a school for mutants. Patrick Stewart plays him in the original X-Men ensemble.",
+    "productionIds": [
+      "x-men",
+      "x2",
+      "x-men-the-last-stand",
+      "x-men-days-of-future-past",
+      "logan"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "magneto",
+    "name": "Erik Lehnsherr · Magneto",
+    "summary": "A mutant who controls metal and clashes with Xavier over how mutants can stay safe. Ian McKellen plays him in the original ensemble.",
+    "productionIds": [
+      "x-men",
+      "x2",
+      "x-men-the-last-stand",
+      "x-men-days-of-future-past"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "cyclops",
+    "name": "Scott Summers · Cyclops",
+    "summary": "A veteran X-Men field leader whose eyewear helps control the blasts from his eyes. James Marsden plays him in the original team.",
+    "productionIds": [
+      "x-men",
+      "x2",
+      "x-men-the-last-stand",
+      "x-men-days-of-future-past"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "beast",
+    "name": "Hank McCoy · Beast",
+    "summary": "A scientist and diplomat with striking blue fur. Kelsey Grammer plays him in The Last Stand.",
+    "productionIds": [
+      "x-men-the-last-stand"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "x-men",
+    "spoilerDetail": "Kelsey Grammer also plays a Beast from another reality in the mid-credits scene of The Marvels."
+  },
+  {
+    "id": "nightcrawler",
+    "name": "Kurt Wagner · Nightcrawler",
+    "summary": "A blue-skinned mutant who teleports. Alan Cumming’s version becomes an ally to the team in X2.",
+    "productionIds": [
+      "x2"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "mystique",
+    "name": "Raven Darkhölme · Mystique",
+    "summary": "Rebecca Romijn’s shape-shifting mutant works alongside Magneto in the original X-Men trilogy.",
+    "productionIds": [
+      "x-men",
+      "x2",
+      "x-men-the-last-stand"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "professor-x-mcavoy",
+    "name": "Charles Xavier · younger Professor X",
+    "summary": "James McAvoy’s young telepath begins to bring together the mutants who will build the X-Men.",
+    "productionIds": [
+      "x-men-first-class",
+      "x-men-days-of-future-past",
+      "x-men-apocalypse",
+      "dark-phoenix"
+    ],
+    "source": {
+      "title": "20th Century Studios | X-Men: First Class",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-first-class",
+      "note": "The studio introduces the younger Xavier, Magneto and Mystique."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "magneto-fassbender",
+    "name": "Erik Lehnsherr · younger Magneto",
+    "summary": "Michael Fassbender’s Erik becomes an early ally of the young Charles Xavier. Their different experiences shape the teams they lead.",
+    "productionIds": [
+      "x-men-first-class",
+      "x-men-days-of-future-past",
+      "x-men-apocalypse",
+      "dark-phoenix"
+    ],
+    "source": {
+      "title": "20th Century Studios | X-Men: First Class",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-first-class",
+      "note": "The studio introduces the younger Xavier, Magneto and Mystique."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "mystique-lawrence",
+    "name": "Raven Darkhölme · younger Mystique",
+    "summary": "Jennifer Lawrence’s Raven grapples with how openly to live as a mutant and what kind of relationship she wants with Xavier and Erik.",
+    "productionIds": [
+      "x-men-first-class",
+      "x-men-days-of-future-past",
+      "x-men-apocalypse",
+      "dark-phoenix"
+    ],
+    "source": {
+      "title": "20th Century Studios | X-Men: First Class",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-first-class",
+      "note": "The studio introduces the younger Xavier, Magneto and Mystique."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "wolverine",
+    "name": "Logan · Wolverine",
+    "summary": "A mutant with a healing factor and adamantium claws. Hugh Jackman plays him in the original ensemble and Wolverine’s solo films.",
+    "productionIds": [
+      "x-men",
+      "x2",
+      "x-men-the-last-stand",
+      "x-men-origins-wolverine",
+      "the-wolverine",
+      "x-men-days-of-future-past",
+      "logan"
+    ],
+    "source": {
+      "title": "20th Century Studios | X-Men Origins: Wolverine",
+      "url": "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine",
+      "note": "The studio identifies Hugh Jackman’s Wolverine and introduces the Weapon X story."
+    },
+    "emblemId": "wolverine"
+  },
+  {
+    "id": "wolverine-variant",
+    "name": "Logan · Deadpool & Wolverine",
+    "summary": "Hugh Jackman plays the Wolverine who gets pulled into Wade Wilson’s mission.",
+    "productionIds": [
+      "deadpool-and-wolverine"
+    ],
+    "source": {
+      "title": "D23 | Five things to know about Deadpool & Wolverine",
+      "url": "https://d23.com/5-things-to-know-about-marvel-studios-deadpool-wolverine/",
+      "note": "Disney’s article introduces the third film and the TVA’s role."
+    },
+    "emblemId": "wolverine",
+    "spoilerDetail": "After learning what happened to his own world’s Logan, Wade recruits a Wolverine from another reality."
+  },
+  {
+    "id": "laura-kinney",
+    "name": "Laura · X-23",
+    "summary": "A young mutant with powers resembling Logan’s. Dafne Keen first plays her in Logan.",
+    "productionIds": [
+      "logan"
+    ],
+    "source": {
+      "title": "20th Century Studios | Logan",
+      "url": "https://www.20thcenturystudios.com/movies/logan",
+      "note": "20th Century Studios lists Hugh Jackman, Patrick Stewart and Dafne Keen and describes the near-future story."
+    },
+    "emblemId": "wolverine",
+    "spoilerDetail": "An older Laura appears among the survivors in the Void in Deadpool & Wolverine."
+  },
+  {
+    "id": "wade-wilson",
+    "name": "Wade Wilson · Deadpool",
+    "summary": "The wisecracking mercenary develops a healing factor, then later finds his home timeline has attracted the attention of the TVA.",
+    "productionIds": [
+      "deadpool",
+      "deadpool-2",
+      "deadpool-and-wolverine"
+    ],
+    "source": {
+      "title": "D23 | Five things to know about Deadpool & Wolverine",
+      "url": "https://d23.com/5-things-to-know-about-marvel-studios-deadpool-wolverine/",
+      "note": "Disney’s article introduces the third film and the TVA’s role."
+    },
+    "emblemId": "deadpool"
+  },
+  {
+    "id": "gambit",
+    "name": "Remy LeBeau · Gambit",
+    "summary": "A mutant who charges objects with kinetic energy. Channing Tatum brings this version to the screen.",
+    "productionIds": [
+      "deadpool-and-wolverine"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    },
+    "emblemId": "x-men",
+    "spoilerDetail": "This Gambit first appears among the survivors in the Void in Deadpool & Wolverine."
+  },
+  {
+    "id": "raimi-peter-parker",
+    "name": "Peter Parker · Tobey Maguire",
+    "summary": "The Spider-Man of Sam Raimi’s films balances life in New York with the responsibilities of his new powers.",
+    "productionIds": [
+      "spider-man-2002",
+      "spider-man-2",
+      "spider-man-3"
+    ],
+    "source": {
+      "title": "Sony Pictures | Spider-Man (2002)",
+      "url": "https://www.sonypictures.com/movies/spiderman",
+      "note": "Sony’s film page identifies Tobey Maguire and groups Sam Raimi’s three films."
+    },
+    "emblemId": "spider-man",
+    "spoilerDetail": "Tobey Maguire’s Peter returns in No Way Home and helps the younger Spider-Man."
+  },
+  {
+    "id": "webb-peter-parker",
+    "name": "Peter Parker · Andrew Garfield",
+    "summary": "The Spider-Man of Marc Webb’s films investigates his parents’ past and shares much of his story with Gwen Stacy.",
+    "productionIds": [
+      "the-amazing-spider-man",
+      "the-amazing-spider-man-2"
+    ],
+    "source": {
+      "title": "Sony Pictures | The Amazing Spider-Man",
+      "url": "https://www.sonypictures.com/movies/theamazingspiderman",
+      "note": "Sony introduces Andrew Garfield’s Peter Parker and Gwen Stacy in a new film series."
+    },
+    "emblemId": "spider-man",
+    "spoilerDetail": "Andrew Garfield’s Peter returns in No Way Home and helps the younger Spider-Man."
+  },
+  {
+    "id": "mcu-peter-parker",
+    "name": "Peter Parker · Tom Holland",
+    "summary": "A Queens teenager who becomes an Avenger while still figuring out what kind of hero his neighborhood needs.",
+    "productionIds": [
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "spider-man-no-way-home",
+      "spider-man-brand-new-day"
+    ],
+    "source": {
+      "title": "Sony Pictures | Spider-Man: Brand New Day",
+      "url": "https://www.sonypictures.com/movies/spidermanbrandnewday",
+      "note": "Sony identifies Tom Holland’s fourth solo Spider-Man film and how it follows No Way Home."
+    },
+    "emblemId": "spider-man"
+  },
+  {
+    "id": "captain-carter-838",
+    "name": "Peggy Carter · Illuminati Captain Carter",
+    "summary": "An alternate Peggy Carter wields a shield and serves on the Illuminati.",
+    "productionIds": [
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "Official Disney film page establishes Strange’s journey through alternate realities."
+    },
+    "emblemId": "captain-america"
+  },
+  {
+    "id": "reed-richards-838",
+    "name": "Reed Richards · Illuminati Mister Fantastic",
+    "summary": "An alternate Mister Fantastic serves on the Illuminati. John Krasinski portrays him.",
+    "productionIds": [
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "Official Disney film page establishes Strange’s journey through alternate realities."
+    },
+    "emblemId": "fantastic-four"
+  },
+  {
+    "id": "professor-x-838",
+    "name": "Charles Xavier · Illuminati Professor X",
+    "summary": "Patrick Stewart portrays the Professor X who serves on the Illuminati in the reality Stephen Strange visits.",
+    "productionIds": [
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "Official Disney film page establishes Strange’s journey through alternate realities."
+    },
+    "emblemId": "x-men"
+  },
+  {
+    "id": "wanda-838",
+    "name": "Wanda Maximoff · Illuminati reality",
+    "summary": "Wanda lives with her children in the alternate reality visited by Doctor Strange.",
+    "productionIds": [
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "Official Disney film page establishes Strange’s journey through alternate realities."
+    },
+    "emblemId": "scarlet-witch",
+    "archiveCharacterId": "wanda-838",
+    "spoilerDetail": "The Scarlet Witch uses dreamwalking to take control of this alternate Wanda."
+  }
+]

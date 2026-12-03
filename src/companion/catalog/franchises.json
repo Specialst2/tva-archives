@@ -1,0 +1,451 @@
+[
+  {
+    "id": "main-mcu",
+    "name": "Main MCU continuity",
+    "kind": "timeline",
+    "pageTitle": "Marvel Cinematic Universe viewing order",
+    "summary": "The main Marvel Studios timeline follows the Avengers, Wakanda, and the heroes who inherit their responsibilities. Its later stories introduce travel between realities.",
+    "watchOrderNote": "For a first viewing, follow release order. Start with Iron Man and use the Doomsday guide for a shorter route through the ensemble films.",
+    "productionIds": [
+      "iron-man",
+      "the-incredible-hulk",
+      "iron-man-2",
+      "thor",
+      "captain-america-the-first-avenger",
+      "the-avengers",
+      "iron-man-3",
+      "thor-the-dark-world",
+      "captain-america-the-winter-soldier",
+      "guardians-of-the-galaxy",
+      "avengers-age-of-ultron",
+      "ant-man",
+      "captain-america-civil-war",
+      "doctor-strange",
+      "guardians-of-the-galaxy-vol-2",
+      "spider-man-homecoming",
+      "thor-ragnarok",
+      "black-panther",
+      "avengers-infinity-war",
+      "ant-man-and-the-wasp",
+      "captain-marvel",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "wandavision",
+      "the-falcon-and-the-winter-soldier",
+      "black-widow",
+      "shang-chi-and-the-legend-of-the-ten-rings",
+      "eternals",
+      "hawkeye",
+      "spider-man-no-way-home",
+      "doctor-strange-in-the-multiverse-of-madness",
+      "thor-love-and-thunder",
+      "black-panther-wakanda-forever",
+      "ant-man-and-the-wasp-quantumania",
+      "guardians-of-the-galaxy-vol-3",
+      "the-marvels",
+      "captain-america-brave-new-world",
+      "thunderbolts",
+      "spider-man-brand-new-day"
+    ],
+    "characterIds": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "bruce-banner",
+      "loki-original",
+      "natasha-romanoff",
+      "sam-wilson",
+      "bucky-barnes",
+      "peggy-carter",
+      "scott-lang",
+      "cassie-lang",
+      "wanda-maximoff",
+      "stephen-strange",
+      "shuri",
+      "mbaku",
+      "namor",
+      "namora",
+      "shang-chi",
+      "yelena-belova",
+      "john-walker",
+      "red-guardian",
+      "ghost",
+      "sentry",
+      "joaquin-torres",
+      "doctor-doom",
+      "mcu-peter-parker"
+    ],
+    "emblemId": "avengers",
+    "source": {
+      "title": "Explore Disney+ | Marvel movies in order",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "note": "Studio-published release and in-universe viewing orders for the MCU."
+    },
+    "faq": [
+      {
+        "question": "What should I watch before Avengers: Doomsday?",
+        "answer": "The Essential path starts with X-Men, then covers key Avengers stories and introduces the current Fantastic Four. Each title comes with a brief explanation of its role in the viewing order."
+      },
+      {
+        "question": "Should I watch by release date or in-universe chronology?",
+        "answer": "Release order preserves the way audiences originally met the characters and saw reveals. The official Disney+ guide also provides a timeline order for rewatches."
+      }
+    ]
+  },
+  {
+    "id": "original-x-men",
+    "name": "Original X-Men films",
+    "kind": "franchise",
+    "pageTitle": "Original X-Men movies in order",
+    "summary": "The Fox series opens with Professor X’s school, Magneto’s Brotherhood and Wolverine’s arrival. The original trilogy establishes much of the older ensemble featured in later films.",
+    "watchOrderNote": "Start with X-Men, then X2 and The Last Stand. The two Wolverine spin-offs add background. Days of Future Past connects the original cast with the younger team.",
+    "productionIds": [
+      "x-men",
+      "x2",
+      "x-men-the-last-stand",
+      "x-men-origins-wolverine",
+      "the-wolverine",
+      "x-men-days-of-future-past",
+      "logan"
+    ],
+    "characterIds": [
+      "professor-x",
+      "magneto",
+      "cyclops",
+      "beast",
+      "nightcrawler",
+      "mystique",
+      "wolverine",
+      "laura-kinney"
+    ],
+    "emblemId": "x-men",
+    "source": {
+      "title": "20th Century Studios | X-Men",
+      "url": "https://www.20thcenturystudios.com/movies/x-men",
+      "note": "The original 20th Century Studios film introduces mutant rivals Xavier and Magneto."
+    },
+    "faq": [
+      {
+        "question": "Where should I start watching X-Men?",
+        "answer": "Start with X-Men (2000) for the original cast and the clearest introduction to Xavier’s school. Continue through X2 and The Last Stand before trying the prequels."
+      },
+      {
+        "question": "Where does Logan fit?",
+        "answer": "Watch it after getting to know Wolverine and Professor X. The film is set in a near future, so this guide treats it as a late Wolverine story and leaves its exact branch placement open."
+      }
+    ]
+  },
+  {
+    "id": "revised-x-men",
+    "name": "Revised X-Men timeline",
+    "kind": "timeline",
+    "pageTitle": "Revised X-Men timeline and viewing order",
+    "summary": "First Class introduces the younger X-Men before the events of Days of Future Past. The time-travel story is the hinge between those early years and the later younger-cast films.",
+    "watchOrderNote": "Watch First Class, Days of Future Past, Apocalypse and Dark Phoenix in that order. Days of Future Past lands best once you know the original team.",
+    "productionIds": [
+      "x-men-first-class",
+      "x-men-days-of-future-past",
+      "x-men-apocalypse",
+      "dark-phoenix"
+    ],
+    "characterIds": [
+      "professor-x-mcavoy",
+      "magneto-fassbender",
+      "mystique-lawrence"
+    ],
+    "emblemId": "x-men",
+    "source": {
+      "title": "Disney+ | X-Men: Days of Future Past",
+      "url": "https://www.disneyplus.com/browse/entity-5b3d1005-eb3b-41bb-8ac6-a025263d8106",
+      "note": "Official synopsis links the original X-Men to the younger First Class cast through a changed historical event."
+    },
+    "faq": [
+      {
+        "question": "Why are there multiple X-Men timelines?",
+        "answer": "Days of Future Past sets up a story in which Wolverine travels to the past and a change to history can reshape the future.",
+        "spoilerDetail": "In 1973 Mystique spares Trask and saves the president, altering the future. The last scene shows a changed school with familiar characters alive."
+      }
+    ]
+  },
+  {
+    "id": "deadpool",
+    "name": "Deadpool films",
+    "kind": "franchise",
+    "pageTitle": "Deadpool movies in order and their MCU connection",
+    "summary": "Wade Wilson’s first two solo films build his corner of the Fox mutant films. Deadpool & Wolverine introduces the TVA and links those earlier stories to Marvel Studios’ wider multiverse.",
+    "watchOrderNote": "Watch Deadpool, then Deadpool 2. Add Logan before Deadpool & Wolverine if you want the Wolverine references to land and prefer to avoid a major Logan spoiler.",
+    "productionIds": [
+      "deadpool",
+      "deadpool-2",
+      "deadpool-and-wolverine"
+    ],
+    "characterIds": [
+      "wade-wilson",
+      "wolverine-variant",
+      "laura-kinney",
+      "gambit"
+    ],
+    "spoilerCharacterIds": [
+      "laura-kinney",
+      "gambit"
+    ],
+    "emblemId": "deadpool",
+    "source": {
+      "title": "D23 | Five things to know about Deadpool & Wolverine",
+      "url": "https://d23.com/5-things-to-know-about-marvel-studios-deadpool-wolverine/",
+      "note": "Disney’s article introduces the third film and the TVA’s role."
+    },
+    "faq": [
+      {
+        "question": "How does Deadpool connect to the MCU?",
+        "answer": "Deadpool & Wolverine brings Wade into contact with the Time Variance Authority, the agency introduced in Loki.",
+        "spoilerDetail": "A TVA officer tells Wade that his home timeline is decaying after losing its Wolverine. Wade recruits a Wolverine from another reality."
+      },
+      {
+        "question": "Is the Wolverine in the third film the same one from Logan?",
+        "answer": "The third film tells you which Wolverine it follows. Logan is useful background before watching.",
+        "spoilerDetail": "Wade recruits a different Wolverine after learning that the one from his world has died."
+      }
+    ]
+  },
+  {
+    "id": "fantastic-four-fox",
+    "name": "Fantastic Four · 2005 films",
+    "kind": "franchise",
+    "pageTitle": "Fantastic Four 2005 and Rise of the Silver Surfer viewing order",
+    "summary": "Tim Story’s two films follow the first live-action Fantastic Four to reach theaters, with Ioan Gruffudd, Jessica Alba, Chris Evans and Michael Chiklis. Julian McMahon plays Doctor Doom.",
+    "watchOrderNote": "Watch Fantastic Four (2005) before Rise of the Silver Surfer. These films also give context for a connection in Deadpool & Wolverine.",
+    "productionIds": [
+      "fantastic-four-2005",
+      "rise-of-the-silver-surfer"
+    ],
+    "characterIds": [
+      "johnny-storm-2005",
+      "doctor-doom-2005"
+    ],
+    "emblemId": "fantastic-four",
+    "source": {
+      "title": "20th Century Studios | Fantastic Four: Rise of the Silver Surfer",
+      "url": "https://family.20thcenturystudios.com/movies/fantastic-four-rise-of-the-silver-surfer",
+      "note": "20th Century Studios lists the returning leads and Doctor Doom in the 2007 sequel."
+    },
+    "faq": [
+      {
+        "question": "Do I need these films to understand First Steps?",
+        "answer": "First Steps introduces its own team. The 2005 films give you an earlier interpretation of the family, Doctor Doom and the Silver Surfer."
+      }
+    ]
+  },
+  {
+    "id": "fantastic-four-2015",
+    "name": "Fantastic Four · 2015 film",
+    "kind": "franchise",
+    "pageTitle": "Fantastic Four 2015 reboot viewing guide",
+    "summary": "The 2015 film retells the team’s origin through an experiment in interdimensional travel. Miles Teller, Kate Mara, Michael B. Jordan and Jamie Bell lead this take.",
+    "watchOrderNote": "Watch this as a standalone adaptation if you want to compare screen versions of the Fantastic Four.",
+    "productionIds": [
+      "fantastic-four-2015"
+    ],
+    "characterIds": [
+      "doctor-doom-2015"
+    ],
+    "emblemId": "fantastic-four",
+    "source": {
+      "title": "20th Century Studios | Fantastic Four (2015)",
+      "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+      "note": "20th Century Studios identifies the reboot cast and the interdimensional experiment."
+    }
+  },
+  {
+    "id": "fantastic-four-first-steps",
+    "name": "Fantastic Four · First Steps",
+    "kind": "reality",
+    "pageTitle": "The Fantastic Four: First Steps and Avengers: Doomsday viewing guide",
+    "summary": "The First Steps Fantastic Four live in a retro-futurist world with its own history. Marvel Studios introduces this version of the family as they face Galactus.",
+    "watchOrderNote": "Start with First Steps to meet the team. The 2005 and 2015 films are optional if you want to compare earlier adaptations.",
+    "productionIds": [
+      "fantastic-four-first-steps"
+    ],
+    "characterIds": [
+      "reed-richards",
+      "sue-storm",
+      "johnny-storm",
+      "ben-grimm"
+    ],
+    "emblemId": "fantastic-four",
+    "source": {
+      "title": "The Walt Disney Company | The Fantastic Four: First Steps",
+      "url": "https://thewaltdisneycompany.com/news/fantastic-four-first-steps-box-office/",
+      "note": "Disney identifies the separate Earth-828 setting and the four principal characters."
+    },
+    "faq": [
+      {
+        "question": "How does the Fantastic Four fit into the multiverse?",
+        "answer": "First Steps is set on Earth-828, an alternate reality within Marvel Studios’ wider multiverse. The four leads are confirmed in official Avengers: Doomsday casting."
+      }
+    ]
+  },
+  {
+    "id": "raimi-spider-man",
+    "name": "Tobey Maguire’s Spider-Man",
+    "kind": "franchise",
+    "pageTitle": "Tobey Maguire Spider-Man movies in order",
+    "summary": "Sam Raimi’s trilogy follows Peter Parker as he grows into the responsibilities of being Spider-Man. These films provide context for the crossover in No Way Home.",
+    "watchOrderNote": "Watch Spider-Man, Spider-Man 2 and Spider-Man 3 in theatrical release order. You can then follow the crossover into No Way Home.",
+    "productionIds": [
+      "spider-man-2002",
+      "spider-man-2",
+      "spider-man-3",
+      "spider-man-no-way-home"
+    ],
+    "characterIds": [
+      "raimi-peter-parker"
+    ],
+    "emblemId": "spider-man",
+    "source": {
+      "title": "Sony Pictures | Spider-Man (2002)",
+      "url": "https://www.sonypictures.com/movies/spiderman",
+      "note": "Sony’s film page identifies Tobey Maguire and groups Sam Raimi’s three films."
+    },
+    "faq": [
+      {
+        "question": "How does the Raimi trilogy connect to No Way Home?",
+        "answer": "No Way Home connects earlier Spider-Man screen worlds to Tom Holland’s story.",
+        "spoilerDetail": "The spell draws in villains and heroes who know a Peter Parker is Spider-Man. Tobey Maguire returns as his own Peter and helps the younger hero."
+      }
+    ]
+  },
+  {
+    "id": "webb-spider-man",
+    "name": "Andrew Garfield’s Spider-Man",
+    "kind": "franchise",
+    "pageTitle": "Andrew Garfield Spider-Man movies in order",
+    "summary": "Marc Webb’s films introduce a new Peter Parker and make his relationship with Gwen Stacy central to the story. They also provide context for the crossover in No Way Home.",
+    "watchOrderNote": "Start with The Amazing Spider-Man and The Amazing Spider-Man 2. Watch No Way Home afterward to explore the connection.",
+    "productionIds": [
+      "the-amazing-spider-man",
+      "the-amazing-spider-man-2",
+      "spider-man-no-way-home"
+    ],
+    "characterIds": [
+      "webb-peter-parker"
+    ],
+    "emblemId": "spider-man",
+    "source": {
+      "title": "Sony Pictures | The Amazing Spider-Man",
+      "url": "https://www.sonypictures.com/movies/theamazingspiderman",
+      "note": "Sony introduces Andrew Garfield’s Peter Parker and Gwen Stacy in a new film series."
+    },
+    "faq": [
+      {
+        "question": "Are these movies sequels to the Tobey Maguire trilogy?",
+        "answer": "The Amazing Spider-Man starts a new adaptation with its own origin and supporting cast.",
+        "spoilerDetail": "No Way Home later brings the two Peters into the same film."
+      }
+    ]
+  },
+  {
+    "id": "mcu-spider-man",
+    "name": "MCU Spider-Man",
+    "kind": "franchise",
+    "pageTitle": "Tom Holland Spider-Man movies in order",
+    "summary": "Tom Holland’s Peter first appears in Captain America: Civil War. His solo films follow his life in Queens, his place among the Avengers and a spell that opens doors to other Spider-Man worlds.",
+    "watchOrderNote": "Follow Civil War with Homecoming, then watch Infinity War and Endgame for context before Far From Home. Finish this route with No Way Home and Brand New Day.",
+    "productionIds": [
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "spider-man-no-way-home",
+      "spider-man-brand-new-day"
+    ],
+    "characterIds": [
+      "mcu-peter-parker",
+      "stephen-strange",
+      "tony-stark",
+      "bruce-banner"
+    ],
+    "emblemId": "spider-man",
+    "source": {
+      "title": "Sony Pictures | Spider-Man: Brand New Day",
+      "url": "https://www.sonypictures.com/movies/spidermanbrandnewday",
+      "note": "Sony identifies Tom Holland’s fourth solo Spider-Man film and how it follows No Way Home."
+    },
+    "faq": [
+      {
+        "question": "Why are there multiple versions of Spider-Man?",
+        "answer": "Raimi, Webb and Marvel Studios began with separate film adaptations. No Way Home connects the worlds of the earlier films.",
+        "spoilerDetail": "No Way Home brings the three actors’ versions of Peter Parker together as people from different worlds."
+      }
+    ]
+  },
+  {
+    "id": "loki-tva",
+    "name": "Loki and the TVA",
+    "kind": "timeline",
+    "pageTitle": "Loki seasons in order and the TVA explained",
+    "summary": "Loki follows a version of the God of Mischief whose escape leads to the Time Variance Authority. The same organization becomes important in Deadpool & Wolverine.",
+    "watchOrderNote": "Start with Avengers: Endgame for context, then watch Loki Season 1 followed by Season 2. Deadpool & Wolverine uses the TVA in a separate story.",
+    "productionIds": [
+      "avengers-endgame",
+      "loki-season-1",
+      "loki-season-2",
+      "deadpool-and-wolverine"
+    ],
+    "characterIds": [
+      "loki",
+      "sylvie",
+      "mobius",
+      "he-who-remains"
+    ],
+    "emblemId": "loki",
+    "source": {
+      "title": "Disney+ | Loki",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official episode guide for the TVA story and the Loki introduced in Avengers: Endgame."
+    },
+    "faq": [
+      {
+        "question": "Do I need Loki to watch Deadpool & Wolverine?",
+        "answer": "The film provides its own introduction to the TVA. Loki is a useful detour if you want more about what the agency does and how its relationship with timelines changes."
+      }
+    ]
+  },
+  {
+    "id": "illuminati-reality",
+    "name": "Illuminati reality",
+    "kind": "reality",
+    "pageTitle": "Doctor Strange and the Illuminati reality explained",
+    "summary": "Doctor Strange visits another Earth with a council of established heroes. The council’s roster features alternate versions of familiar Marvel characters.",
+    "watchOrderNote": "Watch WandaVision for Wanda’s story and Doctor Strange for Stephen’s first outing. The council appears in Multiverse of Madness.",
+    "productionIds": [
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "characterIds": [
+      "captain-carter-838",
+      "reed-richards-838",
+      "professor-x-838",
+      "wanda-838"
+    ],
+    "spoilerCharacterIds": [
+      "captain-carter-838",
+      "reed-richards-838",
+      "professor-x-838",
+      "wanda-838"
+    ],
+    "emblemId": "doctor-strange",
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "Official Disney film page establishes Strange’s journey through alternate realities."
+    },
+    "faq": [
+      {
+        "question": "Do I need to watch Multiverse of Madness before First Steps?",
+        "answer": "First Steps introduces its own team on Earth-828. You can start with that film.",
+        "spoilerDetail": "Multiverse of Madness shows a different Reed Richards as a member of its Illuminati, played by John Krasinski."
+      }
+    ]
+  }
+]

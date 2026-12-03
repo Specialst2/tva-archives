@@ -3,6 +3,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import type { PointerEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { hrefFor, recordPath, routes } from '../routes'
+import { multiversePath, watchPath } from '../companion/links'
 import type { ArchiveData } from '../data/types'
 import '../styles/home.css'
 
@@ -27,8 +28,12 @@ function Poster({ reducedMotion }: { reducedMotion: boolean }) {
         <div className="cover-copy">
           <p className="print-kicker"><AudioLines size={19} aria-hidden="true" /> An unofficial MCU field guide</p>
           <h1 id="cover-title"><span>For all</span> <span>time.</span> <em>Always.</em></h1>
-          <p className="cover-description">The Sacred Timeline has cracked. Follow the branches, meet the variants, and see where the MCU could have gone.</p>
-          <a className="cover-cta" href="#branch-point">Explore the multiverse <ArrowDown size={19} aria-hidden="true" /></a>
+          <p className="cover-description">Find your next Marvel watch, follow the branches, and see how your favorite stories connect.</p>
+          <div className="cover-actions">
+            <Link className="cover-cta" to={watchPath()}>Plan your next Marvel adventure <ArrowUpRight size={19} aria-hidden="true" /></Link>
+            <Link className="cover-cta cover-cta-secondary" to={multiversePath()}>Explore the multiverse <ArrowUpRight size={19} aria-hidden="true" /></Link>
+            <a className="cover-jump" href="#branch-point">Try the Nexus experiment <ArrowDown size={16} aria-hidden="true" /></a>
+          </div>
         </div>
         <figure className="cover-figure">
           <div className="cover-orbit" aria-hidden="true">
@@ -52,6 +57,24 @@ function Poster({ reducedMotion }: { reducedMotion: boolean }) {
           <figcaption>Artist’s impression · Temporal fracture</figcaption>
         </figure>
         <div className="cover-folio" aria-hidden="true"><i /><i /><i /><i /></div>
+      </div>
+    </section>
+  )
+}
+
+function DestinationFeature() {
+  return (
+    <section className="destination-feature" aria-labelledby="home-destination-title">
+      <div className="destination-feature-inner">
+        <svg className="destination-feature-art" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
+          <circle cx="48" cy="48" r="42" fill="none" stroke="currentColor" strokeWidth="2" strokeDasharray="3 5" />
+          <circle cx="48" cy="48" r="33" fill="var(--ochre)" stroke="currentColor" strokeWidth="2" />
+          <path d="M13 64h70M13 32h70M32 13v70m32-70v70" stroke="currentColor" opacity=".42" />
+          <path d="M32 27h32L51 48l13 21H32l13-21Z" fill="var(--paper-light)" stroke="currentColor" strokeWidth="3" />
+          <path d="m53 28-12 23h8l-6 17 14-23h-8Z" fill="var(--rust-dark)" />
+        </svg>
+        <div><h2 id="home-destination-title">Road to Doomsday</h2><p>Build a watchlist for <cite>Avengers: Doomsday</cite> around the time you have.</p></div>
+        <Link className="ink-link" to={watchPath('avengers-doomsday')}>Open the Doomsday guide <ArrowUpRight size={19} aria-hidden="true" /></Link>
       </div>
     </section>
   )
@@ -204,6 +227,7 @@ export default function Home({ data, reducedMotion, revealSpoilers }: HomeProps)
   return (
     <div className="field-guide">
       <Poster reducedMotion={reducedMotion} />
+      <DestinationFeature />
       <BranchChapter data={data} reducedMotion={reducedMotion} revealSpoilers={revealSpoilers} />
       <VariantChapter data={data} revealSpoilers={revealSpoilers} />
       <ArchiveChapter data={data} />

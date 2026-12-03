@@ -187,7 +187,7 @@ test('plays a first-visit opening and remembers a skipped opening', async ({ pag
 test('triggers a Nexus event and follows its branch into the plot', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
-  await page.getByRole('link', { name: 'Explore the multiverse' }).click()
+  await page.getByRole('link', { name: 'Try the Nexus experiment' }).click()
   await expect(page).toHaveURL(/#branch-point$/)
   const branch = page.getByRole('radio', { name: /2012.*New York Escape Timeline/ })
   await expect(branch).toBeChecked()
@@ -228,7 +228,7 @@ test('checks key screens for accessibility, overflow, and browser errors', async
     if (message.type() === 'error') errors.push(message.text())
   })
   await page.addInitScript(() => localStorage.setItem('tva-archives.cover-seen.v1', '1'))
-  for (const path of ['/', '/timeline', '/variants', '/events/the-snap', '/universes', '/settings', '/emblems']) {
+  for (const path of ['/', '/timeline', '/variants', '/events/the-snap', '/universes', '/settings', '/emblems', '/watch/avengers-doomsday', '/multiverse/original-x-men']) {
     await page.goto(path)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     if (path === '/timeline') await expect(page.getByRole('region', { name: 'Timeline plot' })).toBeVisible()

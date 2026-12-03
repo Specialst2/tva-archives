@@ -1,0 +1,241 @@
+[
+  {
+    "id": "days-of-future-past-rewrite",
+    "from": "original-x-men",
+    "to": "revised-x-men",
+    "kind": "branch",
+    "title": "Two generations meet in Days of Future Past",
+    "summary": "The original X-Men and their younger counterparts share one film. The team hopes to change its future by intervening in the past.",
+    "productionIds": [
+      "x-men-first-class",
+      "x-men-days-of-future-past",
+      "x-men-apocalypse"
+    ],
+    "source": {
+      "title": "Disney+ | X-Men: Days of Future Past",
+      "url": "https://www.disneyplus.com/browse/entity-5b3d1005-eb3b-41bb-8ac6-a025263d8106",
+      "note": "Official synopsis links the original X-Men to the younger First Class cast through a changed historical event."
+    },
+    "spoilerDetail": "Wolverine’s consciousness is sent to 1973. Mystique spares Trask and saves the president, changing the Sentinel future."
+  },
+  {
+    "id": "loki-escapes-in-endgame",
+    "from": "main-mcu",
+    "to": "loki-tva",
+    "kind": "branch",
+    "title": "From Avengers: Endgame to Loki",
+    "summary": "The opening of Loki picks up a thread from the Avengers’ trip to 2012. Start with Endgame for context.",
+    "productionIds": [
+      "avengers-endgame",
+      "loki-season-1"
+    ],
+    "source": {
+      "title": "Disney+ | Loki",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official episode guide for the TVA story and the Loki introduced in Avengers: Endgame."
+    },
+    "spoilerDetail": "The Loki under arrest takes the Tesseract and escapes after the heist goes awry. The TVA arrests him at the start of his series."
+  },
+  {
+    "id": "deadpool-meets-the-tva",
+    "from": "loki-tva",
+    "to": "deadpool",
+    "kind": "crossover",
+    "title": "Deadpool meets the TVA",
+    "summary": "The Time Variance Authority from Loki steps into Wade Wilson’s film series. Both stories explain why the agency monitors timelines.",
+    "productionIds": [
+      "loki-season-1",
+      "loki-season-2",
+      "deadpool-and-wolverine"
+    ],
+    "source": {
+      "title": "D23 | Five things to know about Deadpool & Wolverine",
+      "url": "https://d23.com/5-things-to-know-about-marvel-studios-deadpool-wolverine/",
+      "note": "Disney’s article introduces the third film and the TVA’s role."
+    },
+    "spoilerDetail": "Mr. Paradox plans to destroy Wade’s deteriorating timeline with a Time Ripper. The film’s Wolverine comes from a different reality."
+  },
+  {
+    "id": "logan-and-wade",
+    "from": "original-x-men",
+    "to": "deadpool",
+    "kind": "crossover",
+    "title": "Wolverine links the Fox films to Deadpool",
+    "summary": "Deadpool & Wolverine builds on the history of the Wolverine films. Watch Logan first if you want to discover its ending there.",
+    "productionIds": [
+      "x-men",
+      "logan",
+      "deadpool-and-wolverine"
+    ],
+    "source": {
+      "title": "Disney+ | Deadpool & Wolverine",
+      "url": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1",
+      "note": "The released film depicts the TVA, the alternate Wolverine, and who Wade meets in the Void."
+    },
+    "spoilerDetail": "Wade learns the Wolverine who died in Logan kept his timeline stable. He recruits a different Wolverine. Laura, first introduced in Logan, appears in the Void."
+  },
+  {
+    "id": "human-torch-in-the-void",
+    "from": "fantastic-four-fox",
+    "to": "deadpool",
+    "kind": "crossover",
+    "title": "A link to the earlier Fantastic Four films",
+    "summary": "The 2005 Fantastic Four films give context for a crossover in Deadpool & Wolverine.",
+    "productionIds": [
+      "fantastic-four-2005",
+      "rise-of-the-silver-surfer",
+      "deadpool-and-wolverine"
+    ],
+    "source": {
+      "title": "Disney+ | Deadpool & Wolverine",
+      "url": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1",
+      "note": "The released film depicts the TVA, the alternate Wolverine, and who Wade meets in the Void."
+    },
+    "spoilerDetail": "Wade meets Chris Evans’s Johnny Storm, the Human Torch, in the Void. The film leaves Johnny’s exact home reality unstated."
+  },
+  {
+    "id": "fantastic-four-reboot",
+    "from": "fantastic-four-fox",
+    "to": "fantastic-four-2015",
+    "kind": "adaptation",
+    "title": "A separate origin for the Fantastic Four",
+    "summary": "The 2015 cast plays a new version of the team, gaining their powers during an interdimensional experiment.",
+    "productionIds": [
+      "fantastic-four-2005",
+      "fantastic-four-2015"
+    ],
+    "source": {
+      "title": "20th Century Studios | Fantastic Four (2015)",
+      "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+      "note": "Studio synopsis describes the 2015 interpretation of the team and their former colleague Victor."
+    },
+    "spoilerDetail": "Victor is stranded during that experiment. When he returns, the team must stop him from attacking their world."
+  },
+  {
+    "id": "fantastic-four-first-steps-adaptation",
+    "from": "fantastic-four-2015",
+    "to": "fantastic-four-first-steps",
+    "kind": "adaptation",
+    "title": "A new First Family in First Steps",
+    "summary": "Marvel Studios introduces another version of the team in a retro-futurist setting. First Steps starts with the heroes already established.",
+    "productionIds": [
+      "fantastic-four-2015",
+      "fantastic-four-first-steps"
+    ],
+    "source": {
+      "title": "Disney Movies | The Fantastic Four: First Steps",
+      "url": "https://movies.disney.com/the-fantastic-four-first-steps",
+      "note": "The studio introduces Marvel’s new First Family and their retro-futurist setting."
+    }
+  },
+  {
+    "id": "fantastic-four-team-up",
+    "from": "fantastic-four-first-steps",
+    "to": "main-mcu",
+    "kind": "crossover",
+    "title": "The current Fantastic Four join the Avengers cast",
+    "summary": "Disney confirms the four First Steps leads for Avengers: Doomsday. First Steps introduces their characters before the ensemble film.",
+    "productionIds": [
+      "fantastic-four-first-steps"
+    ],
+    "source": {
+      "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "note": "Official character and actor announcements, updated December 2, 2026."
+    }
+  },
+  {
+    "id": "raimi-spider-man-no-way-home",
+    "from": "raimi-spider-man",
+    "to": "mcu-spider-man",
+    "kind": "crossover",
+    "title": "The Raimi films and No Way Home",
+    "summary": "A spell brings people from the earlier Spider-Man films into Tom Holland’s Peter Parker story.",
+    "productionIds": [
+      "spider-man-2002",
+      "spider-man-2",
+      "spider-man-3",
+      "spider-man-no-way-home"
+    ],
+    "source": {
+      "title": "Sony Pictures | Spider-Man: No Way Home",
+      "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+      "note": "Sony’s official film page describes the spell that brings characters from other Spider-Man worlds into Peter’s story."
+    },
+    "spoilerDetail": "Tobey Maguire’s Peter joins the younger Spider-Man. The Green Goblin, Doctor Octopus and Sandman also return."
+  },
+  {
+    "id": "webb-spider-man-no-way-home",
+    "from": "webb-spider-man",
+    "to": "mcu-spider-man",
+    "kind": "crossover",
+    "title": "The Webb films and No Way Home",
+    "summary": "No Way Home also follows the effects of the spell on characters from the Amazing Spider-Man films.",
+    "productionIds": [
+      "the-amazing-spider-man",
+      "the-amazing-spider-man-2",
+      "spider-man-no-way-home"
+    ],
+    "source": {
+      "title": "Sony Pictures | Spider-Man: No Way Home",
+      "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+      "note": "Sony’s official film page describes the spell that brings characters from other Spider-Man worlds into Peter’s story."
+    },
+    "spoilerDetail": "Andrew Garfield’s Peter helps the other two Spider-Men. Electro and the Lizard are drawn into the same world."
+  },
+  {
+    "id": "spider-man-joins-avengers",
+    "from": "main-mcu",
+    "to": "mcu-spider-man",
+    "kind": "crossover",
+    "title": "Spider-Man’s place in the main MCU",
+    "summary": "Tom Holland’s Spider-Man shares the main MCU continuity. Civil War introduces him, and Homecoming follows up.",
+    "productionIds": [
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "source": {
+      "title": "Sony Pictures | Spider-Man: Homecoming",
+      "url": "https://www.sonypictures.com/movies/spidermanhomecoming",
+      "note": "Sony connects Peter’s Homecoming story to his earlier appearance in Captain America: Civil War."
+    }
+  },
+  {
+    "id": "strange-meets-the-illuminati",
+    "from": "main-mcu",
+    "to": "illuminati-reality",
+    "kind": "crossover",
+    "title": "Doctor Strange meets the Illuminati",
+    "summary": "Strange travels to another Earth with its own council of heroes. WandaVision follows Wanda before this story.",
+    "productionIds": [
+      "wandavision",
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "The released film depicts Earth-838, its Illuminati and the role of dreamwalking."
+    },
+    "spoilerDetail": "On Earth-838, the council includes a different Charles Xavier and Reed Richards, and a Peggy Carter who took up the shield. The Scarlet Witch reaches this reality by dreamwalking into its Wanda."
+  },
+  {
+    "id": "illuminati-casts-professor-x",
+    "from": "original-x-men",
+    "to": "illuminati-reality",
+    "kind": "adaptation",
+    "title": "Familiar characters in a parallel world",
+    "summary": "Multiverse of Madness revisits a familiar character in an alternate reality. The original X-Men films give context for that appearance.",
+    "productionIds": [
+      "x-men",
+      "doctor-strange-in-the-multiverse-of-madness"
+    ],
+    "source": {
+      "title": "Disney Movies | Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "The released film depicts Earth-838 and its Illuminati."
+    },
+    "spoilerDetail": "Patrick Stewart plays Professor X in both the Fox films and Multiverse of Madness. The Illuminati has its own Xavier from Earth-838."
+  }
+]

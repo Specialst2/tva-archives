@@ -1,0 +1,512 @@
+[
+  {
+    "id": "avengers-doomsday",
+    "name": "Avengers: Doomsday",
+    "pageTitle": "What to watch before Avengers: Doomsday",
+    "releaseDate": "2026-12-18",
+    "summary": "Catch up with the Avengers, the Fantastic Four and the X-Men’s earlier screen stories before the team-up with Robert Downey Jr. as Doctor Doom. Start with six films, then add the stories you want more time with.",
+    "franchiseIds": [
+      "main-mcu",
+      "original-x-men",
+      "revised-x-men",
+      "deadpool",
+      "fantastic-four-first-steps",
+      "loki-tva",
+      "illuminati-reality",
+      "mcu-spider-man",
+      "fantastic-four-fox"
+    ],
+    "recommendations": [
+      {
+        "productionId": "x-men",
+        "tier": "essential",
+        "reason": "Meet Patrick Stewart’s Xavier, Ian McKellen’s Magneto and their competing visions for mutants."
+      },
+      {
+        "productionId": "x2",
+        "tier": "recommended",
+        "reason": "Meet Alan Cumming’s Nightcrawler and see why the X-Men and Magneto sometimes work together."
+      },
+      {
+        "productionId": "fantastic-four-2005",
+        "tier": "completionist",
+        "reason": "See an earlier interpretation of the family, the Human Torch and Doctor Doom."
+      },
+      {
+        "productionId": "x-men-the-last-stand",
+        "tier": "recommended",
+        "reason": "Meet Kelsey Grammer’s Beast and continue the original ensemble’s story."
+      },
+      {
+        "productionId": "rise-of-the-silver-surfer",
+        "tier": "completionist",
+        "reason": "Compare how the older Fantastic Four handle the Silver Surfer and the return of their Doctor Doom."
+      },
+      {
+        "productionId": "iron-man",
+        "tier": "completionist",
+        "reason": "See Tony Stark’s origin before encountering Robert Downey Jr. in his announced new role as Victor von Doom."
+      },
+      {
+        "productionId": "thor",
+        "tier": "completionist",
+        "reason": "Meet Thor and Loki and see the origins of their rivalry."
+      },
+      {
+        "productionId": "x-men-first-class",
+        "tier": "completionist",
+        "reason": "Meet the younger Xavier, Magneto and Mystique before Days of Future Past brings both generations together."
+      },
+      {
+        "productionId": "captain-america-the-first-avenger",
+        "tier": "recommended",
+        "reason": "Meet Steve Rogers, Peggy Carter and Bucky Barnes in their wartime story."
+      },
+      {
+        "productionId": "the-avengers",
+        "tier": "recommended",
+        "reason": "See what brought the original Avengers together and how Loki helped shape their first team-up."
+      },
+      {
+        "productionId": "captain-america-the-winter-soldier",
+        "tier": "completionist",
+        "reason": "Meet Sam Wilson and follow Steve’s search for the Winter Soldier."
+      },
+      {
+        "productionId": "x-men-days-of-future-past",
+        "tier": "recommended",
+        "reason": "See the original X-Men share a film with younger versions of Xavier, Magneto and Mystique.",
+        "spoilerDetail": "The mission to 1973 changes the history that follows the original trilogy."
+      },
+      {
+        "productionId": "ant-man",
+        "tier": "completionist",
+        "reason": "Learn how Scott Lang became Ant-Man and meet his daughter Cassie."
+      },
+      {
+        "productionId": "deadpool",
+        "tier": "completionist",
+        "reason": "Meet Wade Wilson and see where his mutant film series began."
+      },
+      {
+        "productionId": "captain-america-civil-war",
+        "tier": "completionist",
+        "reason": "See what fractured the original Avengers and how Bucky, Sam and the Wakandan royal family enter the conflict."
+      },
+      {
+        "productionId": "x-men-apocalypse",
+        "tier": "completionist",
+        "reason": "Follow the younger X-Men after their stories diverge from the original trilogy."
+      },
+      {
+        "productionId": "logan",
+        "tier": "completionist",
+        "reason": "Get background on the Wolverine story that Wade’s third film revisits."
+      },
+      {
+        "productionId": "thor-ragnarok",
+        "tier": "completionist",
+        "reason": "Follow the turning point in Thor and Loki’s Asgard story just before Infinity War."
+      },
+      {
+        "productionId": "black-panther",
+        "tier": "completionist",
+        "reason": "Meet Shuri and M’Baku and learn the stakes of protecting Wakanda."
+      },
+      {
+        "productionId": "avengers-infinity-war",
+        "tier": "essential",
+        "reason": "See the Avengers’ old alliances tested and get the setup for Endgame."
+      },
+      {
+        "productionId": "deadpool-2",
+        "tier": "completionist",
+        "reason": "Watch the sequel that builds Wade’s mutant allies and experiments with time travel."
+      },
+      {
+        "productionId": "ant-man-and-the-wasp",
+        "tier": "completionist",
+        "reason": "Meet Ava Starr and follow Scott’s family into the Quantum Realm story."
+      },
+      {
+        "productionId": "avengers-endgame",
+        "tier": "essential",
+        "reason": "See where Steve, Thor and the Avengers leave off at the end of the Infinity Saga.",
+        "spoilerDetail": "The Time Heist revisits 2012, and Steve passes the shield to Sam after the final battle."
+      },
+      {
+        "productionId": "dark-phoenix",
+        "tier": "completionist",
+        "reason": "Finish the younger-team route with a second film interpretation of the Phoenix story."
+      },
+      {
+        "productionId": "wandavision",
+        "tier": "completionist",
+        "reason": "Follow Wanda’s story before the alternate-reality case in Multiverse of Madness."
+      },
+      {
+        "productionId": "the-falcon-and-the-winter-soldier",
+        "tier": "recommended",
+        "reason": "Follow Sam and Bucky after Endgame and see how John Walker enters the story."
+      },
+      {
+        "productionId": "loki-season-1",
+        "tier": "recommended",
+        "reason": "Meet the TVA and follow Loki as he becomes part of its work with branching timelines."
+      },
+      {
+        "productionId": "black-widow",
+        "tier": "recommended",
+        "reason": "Meet Yelena Belova and Red Guardian with Natasha at the center of their family history."
+      },
+      {
+        "productionId": "shang-chi-and-the-legend-of-the-ten-rings",
+        "tier": "recommended",
+        "reason": "Meet Shang-Chi and follow the early story behind his connection to the Ten Rings."
+      },
+      {
+        "productionId": "hawkeye",
+        "tier": "completionist",
+        "reason": "Follow Yelena’s story after Black Widow and before Thunderbolts*."
+      },
+      {
+        "productionId": "spider-man-no-way-home",
+        "tier": "completionist",
+        "reason": "See another example of Marvel’s screen multiverse as earlier Spider-Man worlds meet."
+      },
+      {
+        "productionId": "doctor-strange-in-the-multiverse-of-madness",
+        "tier": "completionist",
+        "reason": "See how the films have already used alternate versions of familiar Marvel characters.",
+        "spoilerDetail": "The Illuminati includes alternate versions of Peggy Carter, Reed Richards and Charles Xavier."
+      },
+      {
+        "productionId": "thor-love-and-thunder",
+        "tier": "completionist",
+        "reason": "Catch up on Thor’s most recent solo adventure."
+      },
+      {
+        "productionId": "black-panther-wakanda-forever",
+        "tier": "recommended",
+        "reason": "Catch up on Shuri and M’Baku, and meet Namor and Namora."
+      },
+      {
+        "productionId": "ant-man-and-the-wasp-quantumania",
+        "tier": "completionist",
+        "reason": "See Scott and Cassie’s latest family adventure together before the team-up."
+      },
+      {
+        "productionId": "loki-season-2",
+        "tier": "recommended",
+        "reason": "See how Loki and his allies change the TVA’s relationship with branching timelines.",
+        "spoilerDetail": "Loki takes responsibility for sustaining the branches himself."
+      },
+      {
+        "productionId": "the-marvels",
+        "tier": "completionist",
+        "reason": "Follow another MCU team-up involving travel across the cosmos.",
+        "spoilerDetail": "In the mid-credits scene, Kelsey Grammer appears as Beast when Monica Rambeau wakes up in a different reality."
+      },
+      {
+        "productionId": "deadpool-and-wolverine",
+        "tier": "recommended",
+        "reason": "See the TVA enter the Deadpool films and explore how the movie connects earlier Marvel adaptations.",
+        "spoilerDetail": "Channing Tatum makes his first appearance as Gambit alongside other survivors in the Void, including Laura and a familiar Human Torch."
+      },
+      {
+        "productionId": "captain-america-brave-new-world",
+        "tier": "essential",
+        "reason": "Meet Sam Wilson in his first solo movie as Captain America and see Joaquin Torres as Falcon."
+      },
+      {
+        "productionId": "thunderbolts",
+        "tier": "essential",
+        "reason": "See how Yelena, Bucky, Red Guardian, Ghost, U.S. Agent and Bob become involved in the same mission.",
+        "spoilerDetail": "Valentina introduces the surviving group as the New Avengers."
+      },
+      {
+        "productionId": "fantastic-four-first-steps",
+        "tier": "essential",
+        "reason": "Meet the Reed, Sue, Johnny and Ben confirmed for Doomsday."
+      }
+    ],
+    "returning": [
+      {
+        "characterId": "steve-rogers",
+        "actor": "Chris Evans",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Chris Evans as Steve Rogers."
+        }
+      },
+      {
+        "characterId": "thor",
+        "actor": "Chris Hemsworth",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Chris Hemsworth as Thor."
+        }
+      },
+      {
+        "characterId": "sam-wilson",
+        "actor": "Anthony Mackie",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Anthony Mackie as Sam Wilson / Captain America."
+        }
+      },
+      {
+        "characterId": "scott-lang",
+        "actor": "Paul Rudd",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Paul Rudd as Scott Lang / Ant-Man."
+        }
+      },
+      {
+        "characterId": "cassie-lang",
+        "actor": "Kathryn Newton",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Kathryn Newton as Cassie Lang."
+        }
+      },
+      {
+        "characterId": "reed-richards",
+        "actor": "Pedro Pascal",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Pedro Pascal as Reed Richards / Mister Fantastic."
+        }
+      },
+      {
+        "characterId": "sue-storm",
+        "actor": "Vanessa Kirby",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Vanessa Kirby as Sue Storm / Invisible Woman."
+        }
+      },
+      {
+        "characterId": "johnny-storm",
+        "actor": "Joseph Quinn",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Joseph Quinn as Johnny Storm / Human Torch."
+        }
+      },
+      {
+        "characterId": "ben-grimm",
+        "actor": "Ebon Moss-Bachrach",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Ebon Moss-Bachrach as Ben Grimm / The Thing."
+        }
+      },
+      {
+        "characterId": "professor-x",
+        "actor": "Patrick Stewart",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Patrick Stewart as Charles Xavier / Professor X."
+        }
+      },
+      {
+        "characterId": "magneto",
+        "actor": "Ian McKellen",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Ian McKellen as Erik Lehnsherr / Magneto."
+        }
+      },
+      {
+        "characterId": "cyclops",
+        "actor": "James Marsden",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies James Marsden as Scott Summers / Cyclops."
+        }
+      },
+      {
+        "characterId": "beast",
+        "actor": "Kelsey Grammer",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Kelsey Grammer as Hank McCoy / Beast."
+        }
+      },
+      {
+        "characterId": "nightcrawler",
+        "actor": "Alan Cumming",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Alan Cumming as Kurt Wagner / Nightcrawler."
+        }
+      },
+      {
+        "characterId": "mystique",
+        "actor": "Rebecca Romijn",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Rebecca Romijn as Raven Darkhölme / Mystique."
+        }
+      },
+      {
+        "characterId": "gambit",
+        "actor": "Channing Tatum",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Channing Tatum as Remy LeBeau / Gambit."
+        }
+      },
+      {
+        "characterId": "yelena-belova",
+        "actor": "Florence Pugh",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Florence Pugh as Yelena Belova."
+        }
+      },
+      {
+        "characterId": "bucky-barnes",
+        "actor": "Sebastian Stan",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Sebastian Stan as Bucky Barnes / Winter Soldier."
+        }
+      },
+      {
+        "characterId": "john-walker",
+        "actor": "Wyatt Russell",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Wyatt Russell as John Walker / U.S. Agent."
+        }
+      },
+      {
+        "characterId": "red-guardian",
+        "actor": "David Harbour",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies David Harbour as Alexei Shostakov / Red Guardian."
+        }
+      },
+      {
+        "characterId": "ghost",
+        "actor": "Hannah John-Kamen",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Hannah John-Kamen as Ava Starr / Ghost."
+        }
+      },
+      {
+        "characterId": "sentry",
+        "actor": "Lewis Pullman",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Lewis Pullman as Bob Reynolds / Sentry."
+        }
+      },
+      {
+        "characterId": "shuri",
+        "actor": "Letitia Wright",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Letitia Wright as Shuri / Black Panther."
+        }
+      },
+      {
+        "characterId": "mbaku",
+        "actor": "Winston Duke",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Winston Duke as M’Baku."
+        }
+      },
+      {
+        "characterId": "loki",
+        "actor": "Tom Hiddleston",
+        "roleLabel": "Loki",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Tom Hiddleston as Loki. The linked TVA dossier describes the version featured in the Disney+ series."
+        }
+      },
+      {
+        "characterId": "shang-chi",
+        "actor": "Simu Liu",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Simu Liu as Shang-Chi."
+        }
+      },
+      {
+        "characterId": "peggy-carter",
+        "actor": "Hayley Atwell",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Hayley Atwell as Peggy Carter."
+        }
+      },
+      {
+        "characterId": "joaquin-torres",
+        "actor": "Danny Ramirez",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Danny Ramirez as Joaquin Torres / Falcon."
+        }
+      },
+      {
+        "characterId": "namor",
+        "actor": "Tenoch Huerta Mejía",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Tenoch Huerta Mejía as Namor."
+        }
+      },
+      {
+        "characterId": "namora",
+        "actor": "Mabel Cadena",
+        "source": {
+          "title": "Explore Disney+ | Avengers: Doomsday cast and characters",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "note": "Disney identifies Mabel Cadena as Namora."
+        }
+      }
+    ],
+    "source": {
+      "title": "Disney Movies | Avengers: Doomsday",
+      "url": "https://movies.disney.com/avengers-doomsday",
+      "note": "The official U.S. film page lists the December 18, 2026 theatrical release and confirms the film’s ensemble."
+    }
+  }
+]

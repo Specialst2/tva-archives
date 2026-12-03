@@ -42,3 +42,21 @@ Use `designationType: "official"` when the name or designation is established on
 Run `npm run validate:data` from the repository root. It checks file format, required fields, source URL format, duplicate IDs, and linked records. Open each new or changed source separately and confirm that it supports the claim. If you run the app locally, check that the edited record appears and its related links work.
 
 In your pull request, name the records you changed, link the primary evidence, and explain any judgment calls about dating, labels, or spoilers. Add a short entry under **Unreleased** in the [changelog](../CHANGELOG.md) when the change adds or materially corrects visible archive content.
+
+## Contribute to the viewing guides
+
+The Watch Companion and Multiverse Guide share the JSON files in [`src/companion/catalog`](../src/companion/catalog). You can propose changes with a guide link, a specific claim or title, and a source. The [companion record definitions](../src/companion/types.ts) describe the fields.
+
+| File | What belongs there |
+| --- | --- |
+| `productions.json` | A trackable film or season, its US release or debut date, runtime, and source. Use `scope` for a specific season or cut, and `runtimeKind: "estimate"` for summed or approximate minutes. |
+| `franchises.json` | A franchise, timeline, or reality with an ordered list of viewing titles, a roster, and optional questions. Explain how you chose the order. Use descriptive guide names when no canon designation is needed. |
+| `characters.json` | An introduction for a particular interpretation of a character, relevant appearances, and an optional `archiveCharacterId` linking to an existing dossier. Give separate adaptations separate IDs. |
+| `connections.json` | A timeline split, crossover, or separate adaptation, linking two guides and the titles that establish the relationship or help explain it. |
+| `destinations.json` | An upcoming film, a verified release date and cast, and an ordered list of preparation recommendations. Each recommendation names the shortest path that includes it. The longer paths include the shorter paths’ titles. |
+
+Give each record a stable ID and a `source` with `title`, HTTPS `url`, and `note`. The source note should identify what it confirms. Check runtimes for the cut listed, and distinguish a season’s episode total from a single episode’s runtime. Be explicit when a relationship comes from casting or publicity. A confirmed actor or announced role alone leaves their story and which prior incarnation they play open.
+
+Write a spoiler-safe `summary`, recommendation `reason`, or FAQ `answer`. Use `spoilerDetail` for plot outcomes and `spoilerCharacterIds` when the character's presence is itself a reveal. Treat watch orders and relevance as editorial judgments, and add `officialPrerequisite` only when a primary source explicitly requires a production. A studio watchlist is still an editorial selection.
+
+Run `npm run validate:companion` to check dates, required fields, source URLs, and cross-references. Adding a destination to `destinations.json` includes it in the selector, the direct guide routes, and the sitemap on the next build. Check the new guide in both tools and preserve existing IDs so saved watch history and links still resolve.

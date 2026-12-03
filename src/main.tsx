@@ -9,11 +9,12 @@ import '@fontsource/ibm-plex-mono/latin-400.css'
 import '@fontsource/ibm-plex-mono/latin-600.css'
 import './styles/app.css'
 import App from './App'
+import { ViewingProfileProvider } from './companion/profile'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <BrowserRouter basename={import.meta.env.BASE_URL}>
-      <App />
+      <ViewingProfileProvider><App /></ViewingProfileProvider>
     </BrowserRouter>
   </StrictMode>,
 )

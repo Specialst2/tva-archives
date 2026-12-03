@@ -4,6 +4,17 @@ This file records user-visible updates, archive corrections, and changes that af
 
 ## [Unreleased]
 
+### Added
+
+- Watch Companion and Road to Doomsday with three viewing paths, source-linked recommendations, runtime estimates, daily schedules, and confirmed returning-character guides.
+- Interactive Multiverse Guide with franchise viewing orders, sourced crossover connections, character introductions, and direct links for the selected guide.
+- A shared local viewing profile with watched history, favorites, spoiler preferences, JSON import and export, and a downloadable progress card.
+- Search-friendly guide metadata, readable static guide pages, and sitemap entries.
+
+### Changed
+
+- The illustrated homepage now leads with the Watch Companion and Multiverse Guide and features Road to Doomsday.
+
 ## [0.2.0-alpha] - 2026-12-04
 
 ### Added

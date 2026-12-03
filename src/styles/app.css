@@ -53,7 +53,7 @@ button:disabled { cursor: default; }
 }
 .wordmark > span > span { display: block; }
 .wordmark-icon { inline-size: clamp(2.25rem, 3vw, 2.75rem); block-size: auto; }
-.masthead nav { display: flex; align-items: center; gap: clamp(.85rem, 2.75vw, 3.6rem); }
+.masthead nav { display: flex; align-items: center; gap: clamp(.7rem, 1.65vw, 2.2rem); }
 .masthead nav a {
   position: relative;
   display: inline-flex;
@@ -78,6 +78,16 @@ button:disabled { cursor: default; }
 .masthead-settings span, .menu-toggle { display: none; }
 
 .archive-workspace { width: min(100%, var(--stage)); margin-inline: auto; padding: clamp(1.35rem, 3vw, 3.25rem) var(--gutter) clamp(2rem, 5vw, 5rem); }
+.archive-static { max-width: 63rem; color: var(--ink); font: 1rem/1.55 var(--font-body); }
+.archive-static h1, .archive-static h2, .archive-static h3 { margin: 1em 0 .3em; font: 900 2rem/1 var(--font-display); }
+.archive-static h1 { margin-top: .35em; font-size: clamp(2.6rem, 7vw, 5rem); }
+.archive-static h3 { font-size: 1.45rem; }
+.archive-static a { color: var(--rust-dark); text-decoration: underline; text-underline-offset: .2em; }
+.archive-static ol, .archive-static ul { padding-inline-start: 1.4em; }
+.archive-static ul { list-style: disc; }
+.archive-static ol { list-style: decimal; }
+.archive-static li { margin-block: .4em; }
+noscript { display: block; padding: .5rem var(--gutter); font: .85rem/1.4 var(--font-mono); }
 .module-loading { margin: 1rem var(--gutter); font: .85rem/1.5 var(--font-mono); }
 .folio-heading {
   position: relative;
@@ -148,7 +158,7 @@ button:disabled { cursor: default; }
   scroll-behavior: auto !important;
 }
 
-@media (max-width: 58rem) {
+@media (max-width: 69rem) {
   .masthead-inner { min-height: 3.8rem; gap: .7rem; }
   .menu-toggle { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.55rem; padding: .3rem .6rem; border: var(--edge); color: var(--ink); font: 600 .72rem var(--font-mono); text-transform: uppercase; }
   .masthead nav { display: none; position: absolute; inset: calc(100% + 2px) 0 auto; padding: .6rem var(--gutter) .8rem; background: var(--paper-light); border-bottom: 3px solid var(--ink); }
