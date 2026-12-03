@@ -4,33 +4,37 @@ import events from '../src/data/events.json' with { type: 'json' }
 import characters from '../src/data/characters.json' with { type: 'json' }
 import universes from '../src/data/universes.json' with { type: 'json' }
 
-test('opens each module and returns to the timeline with navigation focus', async ({ page }) => {
+test('opens each module from the field guide and preserves navigation focus', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('tva-archives.cover-seen.v1', '1'))
   await page.goto('/')
   await page.keyboard.press('Tab')
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('main')).toBeFocused()
 
-  const nav = page.getByRole('navigation', { name: 'Archive' })
+  const nav = page.getByRole('navigation', { name: 'Archive', includeHidden: true })
+  const menu = page.getByRole('button', { name: 'Menu' })
   for (const [name, path] of [
+    ['Sacred Timeline', '/timeline'],
     ['Variant Database', '/variants'],
     ['Event Archives', '/events'],
     ['Universe Registry', '/universes'],
     ['System Settings', '/settings'],
   ]) {
+    if (await menu.isVisible()) await menu.click()
     await nav.getByRole('link', { name }).click()
     await expect(page).toHaveURL(path)
-    await expect(page.getByRole('heading', { level: 1, name })).toBeVisible()
-    await expect(nav.getByRole('link', { name })).toHaveAttribute('aria-current', 'page')
+    await expect(page.getByRole('heading', { level: 1, name: new RegExp(name) })).toBeVisible()
+    await expect(nav.getByRole('link', { name, includeHidden: true })).toHaveAttribute('aria-current', 'page')
     await expect(page.getByRole('main')).toBeFocused()
   }
-  await nav.getByRole('link', { name: 'Sacred Timeline' }).click()
+  await page.getByRole('banner').getByRole('link', { name: 'TVA Archives' }).click()
   await expect(page).toHaveURL('/')
-  await expect(page.getByRole('heading', { level: 1, name: /The Sacred Timeline/ })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: /For all time. Always./i })).toBeVisible()
 })
 
 test('zooms and pans the timeline and opens a selected event', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/timeline')
   const plot = page.getByRole('region', { name: 'Timeline plot' })
   const yearRange = page.getByText('Year range').locator('strong')
   const initial = await yearRange.textContent()
@@ -59,7 +63,7 @@ test('zooms and pans the timeline and opens a selected event', async ({ page }) 
 })
 
 test('moves the plotted year range through mouse drag or touch pinch', async ({ page, context, isMobile }) => {
-  await page.goto('/')
+  await page.goto('/timeline')
   const plot = page.getByRole('region', { name: 'Timeline plot' })
   await page.getByRole('button', { name: 'Fit all years' }).click()
   if (!isMobile) await page.getByRole('button', { name: 'Zoom in' }).click()
@@ -90,8 +94,23 @@ test('moves the plotted year range through mouse drag or touch pinch', async ({ 
   await expect(yearRange).not.toHaveText(startingRange ?? '')
 })
 
+test('reopens a selected timeline event from a shareable URL and browser history', async ({ page }) => {
+  await page.goto('/timeline?event=project-rebirth')
+  const inspector = page.getByRole('complementary', { name: 'Timeline event details' })
+  await expect(inspector.getByRole('heading', { name: 'Project Rebirth' })).toBeVisible()
+  const range = await page.getByText('Year range').locator('strong').innerText()
+  const [start, end] = range.split('–').map(Number)
+  expect(start).toBeLessThanOrEqual(1943)
+  expect(end).toBeGreaterThanOrEqual(1943)
+  await page.getByRole('combobox', { name: 'Filter by chronology' }).selectOption('uncertain')
+  await expect(page).toHaveURL('/timeline?chronology=uncertain')
+  await page.goBack()
+  await expect(inspector.getByRole('heading', { name: 'Project Rebirth' })).toBeVisible()
+  await expect(page.getByRole('combobox', { name: 'Filter by chronology' })).toHaveValue('all')
+})
+
 test('combines filters and distinguishes undated records', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/timeline')
   const chronology = page.getByRole('combobox', { name: 'Filter by chronology' })
   const reality = page.getByRole('combobox', { name: 'Filter by reality' })
   await chronology.selectOption('uncertain')
@@ -121,9 +140,9 @@ test('persists preferences, plays a tone, skips startup, and restores defaults',
     }
   })
   await page.goto('/settings')
-  const crt = page.getByRole('switch', { name: /^CRT effects/ })
+  const crt = page.getByRole('switch', { name: /^Print texture/ })
   const sound = page.getByRole('switch', { name: /^Sound/ })
-  const boot = page.getByRole('switch', { name: /^Boot sequence/ })
+  const boot = page.getByRole('switch', { name: /^Play opening on return/ })
   const motion = page.getByRole('combobox', { name: /^Motion/ })
   const size = page.getByRole('combobox', { name: /^Text size/ })
   await crt.click()
@@ -134,10 +153,10 @@ test('persists preferences, plays a tone, skips startup, and restores defaults',
   await boot.click()
   await page.reload()
 
-  const dialog = page.getByRole('dialog', { name: 'Initializing terminal' })
+  await page.getByRole('button', { name: 'Play opening', exact: true }).click()
+  const dialog = page.getByRole('dialog', { name: 'TVA Archives' })
   await expect(dialog).toBeVisible()
-  await expect(dialog.getByRole('button', { name: 'Enter archive' })).toBeEnabled()
-  await dialog.getByRole('button', { name: 'Skip boot sequence' }).click()
+  await dialog.getByRole('button', { name: 'Close opening' }).click()
   await expect(dialog).toHaveCount(0)
   await expect(crt).not.toBeChecked()
   await expect(sound).toBeChecked()
@@ -155,6 +174,47 @@ test('persists preferences, plays a tone, skips startup, and restores defaults',
   await expect(size).toHaveValue('standard')
 })
 
+test('plays a first-visit opening and remembers a skipped opening', async ({ page }) => {
+  await page.goto('/')
+  const opening = page.getByRole('dialog', { name: 'TVA Archives' })
+  await opening.getByRole('button', { name: 'Skip opening' }).click()
+  await expect(opening).toHaveCount(0)
+  await page.reload()
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  await expect(opening).toHaveCount(0)
+})
+
+test('triggers a Nexus event and follows its branch into the plot', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/')
+  await page.getByRole('link', { name: 'Explore the multiverse' }).click()
+  await expect(page).toHaveURL(/#branch-point$/)
+  const branch = page.getByRole('radio', { name: /2012.*New York Escape Timeline/ })
+  await expect(branch).toBeChecked()
+  await page.getByRole('button', { name: 'Trigger Nexus event' }).click()
+  await expect(page.getByRole('heading', { name: 'Loki Escapes with the Tesseract' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Read the event record' })).toHaveAttribute('href', '/events/loki-escapes-with-tesseract')
+  await page.getByRole('link', { name: 'Locate on the timeline' }).click()
+  await expect(page).toHaveURL('/timeline?event=loki-escapes-with-tesseract')
+  const inspector = page.getByRole('complementary', { name: 'Timeline event details' })
+  await expect(inspector.getByRole('heading', { name: /Loki Escapes with the Tesseract|Restricted event/i })).toBeVisible()
+  await page.reload()
+  await expect(inspector).toBeVisible()
+})
+
+test('switches the printed Loki collectible and opens its linked dossier', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/')
+  const lineup = page.getByRole('group', { name: 'Choose a Loki record' })
+  await expect(lineup.getByRole('button', { name: 'Loki Laufeyson' })).toHaveAttribute('aria-pressed', 'true')
+  const variant = lineup.getByRole('button', { name: '2012 Variant' })
+  await variant.click()
+  await expect(variant).toHaveAttribute('aria-pressed', 'true')
+  await page.getByRole('link', { name: 'Open dossier for Loki · 2012 Variant' }).click()
+  await expect(page).toHaveURL('/variants/loki-variant')
+  await expect(page.getByRole('heading', { level: 1, name: 'Loki · 2012 Variant' })).toBeVisible()
+})
+
 test('honors a device reduced-motion preference', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
@@ -167,10 +227,11 @@ test('checks key screens for accessibility, overflow, and browser errors', async
   page.on('console', (message) => {
     if (message.type() === 'error') errors.push(message.text())
   })
-  for (const path of ['/', '/variants', '/events/the-snap', '/universes', '/settings']) {
+  await page.addInitScript(() => localStorage.setItem('tva-archives.cover-seen.v1', '1'))
+  for (const path of ['/', '/timeline', '/variants', '/events/the-snap', '/universes', '/settings']) {
     await page.goto(path)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-    if (path === '/') await expect(page.getByRole('heading', { name: 'Timeline monitor' })).toBeVisible()
+    if (path === '/timeline') await expect(page.getByRole('region', { name: 'Timeline plot' })).toBeVisible()
     expect(await page.evaluate(() => document.documentElement.scrollWidth),
       `Horizontal overflow on ${path}`).toBeLessThanOrEqual(await page.evaluate(() => innerWidth))
     const report = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()
@@ -183,6 +244,8 @@ test('checks key screens for accessibility, overflow, and browser errors', async
 test('serves sharing metadata for every archive record and builds a sitemap for a configured origin', async ({ request }, testInfo) => {
   test.skip(testInfo.project.name !== 'desktop', 'HTTP metadata is independent of viewport.')
   const paths = [
+    { path: '/', title: 'For All Time. Always.' },
+    { path: '/timeline', title: 'Sacred Timeline' },
     ...events.map(({ id, title }) => ({ path: `/events/${id}`, title })),
     ...characters.map(({ id, name }) => ({ path: `/variants/${id}`, title: name })),
     ...universes.map(({ id, name }) => ({ path: `/universes/${id}`, title: name })),
@@ -196,7 +259,7 @@ test('serves sharing metadata for every archive record and builds a sitemap for 
     expect(browserTitle?.replace(/&(?:amp|lt|gt|quot|#39);/g, (match) =>
       entities[match as keyof typeof entities]), path).toBe(`${title} | TVA Archives`)
     expect(html, path).toContain('property="og:description"')
-    expect(html, path).toContain('/assets/archive-social.jpg')
+    expect(html, path).toContain('/assets/field-guide-social.jpg')
     if (process.env.VITE_SITE_URL) expect(html, path).toContain('rel="canonical"')
     return html
   }))
@@ -206,6 +269,6 @@ test('serves sharing metadata for every archive record and builds a sitemap for 
     const xml = await sitemap.text()
     for (const { path } of paths) expect(xml).toContain(`${path}</loc>`)
   }
-  const preview = await request.get('/assets/archive-social.jpg')
+  const preview = await request.get('/assets/field-guide-social.jpg')
   expect(preview.headers()['content-type']).toContain('image/jpeg')
 })

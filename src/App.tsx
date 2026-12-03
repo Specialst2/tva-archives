@@ -1,24 +1,25 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
-import { ArrowDown, ArrowUpRight, Archive, AudioLines, Fingerprint, GitBranch, Globe2, Orbit, Settings2 } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Menu, Settings2, X } from 'lucide-react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { hrefFor, routes } from './routes'
 import { playTerminalTone, preferencesKey, readPreferences } from './preferences'
 import { archiveData } from './data'
 import { version } from '../package.json'
+import Home from './modules/Home'
 
 const Timeline = lazy(() => import('./modules/Timeline'))
 const Records = lazy(() => import('./modules/Records'))
 const Settings = lazy(() => import('./modules/Settings'))
 
 const navigation = [
-  { path: routes.timeline, label: 'Sacred Timeline', icon: GitBranch },
-  { path: routes.variants, label: 'Variant Database', icon: Fingerprint },
-  { path: routes.events, label: 'Event Archives', icon: Archive },
-  { path: routes.universes, label: 'Universe Registry', icon: Globe2 },
-  { path: routes.settings, label: 'System Settings', icon: Settings2 },
+  { path: routes.timeline, label: 'Sacred Timeline' },
+  { path: routes.variants, label: 'Variant Database' },
+  { path: routes.events, label: 'Event Archives' },
+  { path: routes.universes, label: 'Universe Registry' },
 ]
 
 const alphaLabel = `Alpha ${version.replace(/\.0-alpha$/, '')}`
+const introSeenKey = 'tva-archives.cover-seen.v1'
 
 function useSystemMotion() {
   const [reduced, setReduced] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches)
@@ -31,69 +32,82 @@ function useSystemMotion() {
   return reduced
 }
 
-const bootSteps = ['Local archive mounted', 'Timeline records indexed', 'Terminal access available']
+function ArchiveMark({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 42 42" aria-hidden="true" focusable="false">
+      <rect x="1" y="1" width="40" height="40" fill="currentColor" />
+      <path d="M10 10h22L24 21l8 11H10l8-11z" fill="none" stroke="var(--paper-light)" strokeWidth="2.4" />
+      <path d="m23 9-6 13h5l-3 11 8-15h-5z" fill="var(--rust)" />
+    </svg>
+  )
+}
 
-function BootSequence({ onClose, reducedMotion }: { onClose: () => void; reducedMotion: boolean }) {
-  const [shown, setShown] = useState(reducedMotion ? bootSteps.length : 1)
+function OpeningSequence({ onClose, reducedMotion }: { onClose: () => void; reducedMotion: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null)
+  const close = useRef(onClose)
+  useEffect(() => { close.current = onClose }, [onClose])
   useEffect(() => {
     const element = dialog.current
     element?.showModal()
-    return () => element?.close()
-  }, [])
-
-  useEffect(() => {
-    if (shown >= bootSteps.length || reducedMotion) return
-    const timer = window.setTimeout(() => setShown(shown + 1), 450)
-    return () => window.clearTimeout(timer)
-  }, [shown, reducedMotion])
-
-  const visible = reducedMotion ? bootSteps.length : shown
+    const timer = reducedMotion ? undefined : window.setTimeout(() => close.current(), 1220)
+    return () => {
+      window.clearTimeout(timer)
+      element?.close()
+    }
+  }, [reducedMotion])
 
   return (
-    <dialog className="boot-dialog" ref={dialog} aria-labelledby="boot-title" onCancel={onClose}>
-      <div className="boot-inner">
-        <p className="section-kicker"><Orbit size={19} /> TVA Archives</p>
-        <h2 id="boot-title">Initializing terminal</h2>
-        <ol>{bootSteps.slice(0, visible).map((step) => <li key={step}>{step}</li>)}</ol>
-        <button type="button" className="terminal-button" onClick={onClose}>Skip boot sequence</button>
-        <button type="button" className="terminal-button button-primary" onClick={onClose} disabled={visible < bootSteps.length}>Enter archive</button>
+    <dialog className="opening-dialog" ref={dialog} aria-labelledby="opening-title" onCancel={onClose}>
+      <div className="opening-cover">
+        <div className="opening-slice" aria-hidden="true" />
+        <ArchiveMark className="opening-mark" />
+        <h2 id="opening-title">TVA Archives</h2>
+        <button type="button" className="opening-skip" onClick={onClose}>{reducedMotion ? 'Close opening' : 'Skip opening'}</button>
       </div>
     </dialog>
   )
 }
 
-function TimelineIntro() {
+function TimelineMasthead() {
   return (
-    <header className="timeline-hero">
-      <div className="hero-copy">
-        <p className="section-kicker"><AudioLines size={17} /> Chronology archive</p>
-        <h1>The Sacred<br />Timeline<span>.</span></h1>
-        <p>Trace the events that shaped the MCU, from the main chronology to its branching realities.</p>
-        <a className="hero-jump" href="#timeline-controls">Explore the timeline <ArrowDown size={15} /></a>
-      </div>
+    <header className="folio-heading timeline-masthead">
+      <p className="print-kicker">The multiverse in order</p>
+      <h1>The Sacred Timeline<span>.</span></h1>
+      <p>Follow the MCU through confirmed events, approximate dates, and the realities that split away.</p>
+      <a className="folio-jump" href="#timeline-controls">Jump to the timeline <ArrowDown size={16} aria-hidden="true" /></a>
     </header>
   )
 }
 
 function MissingPage() {
   return (
-    <section className="module-heading missing-page">
-      <p className="section-kicker">Archive lookup</p>
-      <h1>Record not found</h1>
-      <p>This archive address has no matching entry.</p>
-      <Link className="terminal-button" to={routes.timeline}>Return to the timeline</Link>
+    <section className="folio-heading missing-page">
+      <p className="print-kicker">Archive lookup</p>
+      <h1>Record not found<span>.</span></h1>
+      <p>This address has no matching entry in the archive.</p>
+      <Link className="ink-link" to={routes.home}>Return to the field guide <ArrowUpRight size={16} aria-hidden="true" /></Link>
     </section>
   )
 }
 
 export default function App() {
   const [preferences, setPreferences] = useState(readPreferences)
-  const [bootVisible, setBootVisible] = useState(preferences.boot)
+  const [menuOpen, setMenuOpen] = useState(false)
+  const menuToggle = useRef<HTMLButtonElement>(null)
   const reducedMotion = useSystemMotion() || preferences.motion === 'reduced'
   const { pathname, hash } = useLocation()
-  const lastPath = useRef(pathname)
   const main = useRef<HTMLElement>(null)
+  const routeWipe = useRef<HTMLDivElement>(null)
+  const lastPath = useRef(pathname)
+  const onHome = pathname === routes.home
+  const [opening, setOpening] = useState(() => {
+    if (reducedMotion) return false
+    try {
+      return preferences.boot || (onHome && !localStorage.getItem(introSeenKey))
+    } catch {
+      return false
+    }
+  })
 
   useEffect(() => {
     document.documentElement.dataset.text = preferences.textSize
@@ -105,24 +119,54 @@ export default function App() {
   useEffect(() => {
     const segments = pathname.split('/').filter(Boolean)
     const [section, id] = segments
-    const nav = navigation.find(({ path }) => path === (section ? `/${section}` : '/'))
+    const nav = navigation.find(({ path }) => path === `/${section}`)
     const record = id && {
       variants: archiveData.characters,
       events: archiveData.events,
       universes: archiveData.universes,
     }[section as 'variants' | 'events' | 'universes']?.find((entry) => entry.id === id)
     let title = 'Record not found'
-    if (segments.length < 2 && nav) title = section ? nav.label : 'The Sacred Timeline'
+    if (segments.length === 0) title = 'For All Time. Always.'
+    if (segments.length === 1 && nav) title = nav.label
+    if (segments.length === 1 && section === 'settings') title = 'System Settings'
     if (segments.length === 2 && record) title = 'title' in record ? record.title : record.name
     document.title = `${title} | TVA Archives`
-    if (lastPath.current !== pathname) {
-      lastPath.current = pathname
-      main.current?.focus({ preventScroll: true })
-      if (!hash) window.scrollTo(0, 0)
-    }
-  }, [pathname, hash])
 
-  function soundOnNavigation() {
+    if (lastPath.current === pathname) return
+    lastPath.current = pathname
+    main.current?.focus({ preventScroll: true })
+    if (!hash) window.scrollTo(0, 0)
+
+    if (!reducedMotion) {
+      const wipe = routeWipe.current?.animate?.([
+        { visibility: 'visible', transform: 'translateX(-128%) skewX(-13deg)', offset: 0 },
+        { visibility: 'visible', transform: 'translateX(-8%) skewX(-13deg)', offset: .46 },
+        { visibility: 'hidden', transform: 'translateX(125%) skewX(-13deg)', offset: 1 },
+      ], { duration: 440, easing: 'cubic-bezier(.55,.04,.25,1)' })
+      return () => wipe?.cancel()
+    }
+  }, [pathname, hash, reducedMotion])
+
+  useEffect(() => {
+    if (!menuOpen) return
+    function dismissMenu(event: KeyboardEvent) {
+      if (event.key !== 'Escape') return
+      setMenuOpen(false)
+      menuToggle.current?.focus()
+    }
+    document.addEventListener('keydown', dismissMenu)
+    return () => document.removeEventListener('keydown', dismissMenu)
+  }, [menuOpen])
+
+  function closeOpening() {
+    setOpening(false)
+    try { localStorage.setItem(introSeenKey, '1') } catch {
+      // Storage restrictions should never prevent skipping the opening.
+    }
+  }
+
+  function navigate() {
+    setMenuOpen(false)
     if (preferences.sound) playTerminalTone()
   }
 
@@ -133,57 +177,53 @@ export default function App() {
   }
 
   return (
-    <div className="app" data-crt={preferences.crt} data-motion={reducedMotion ? 'reduced' : 'standard'} data-text={preferences.textSize}>
+    <div className="app" data-texture={preferences.crt} data-motion={reducedMotion ? 'reduced' : 'standard'}>
       <a className="skip-link" href="#main-content">Skip to content</a>
-      <header className="topbar">
-        <Link className="wordmark" to={routes.timeline} onClick={soundOnNavigation}>
-          <span className="wordmark-icon"><Orbit size={27} strokeWidth={1.7} /></span>
-          <span>TVA<span className="wordmark-secondary"> Archives</span><small>Time Variance Authority</small></span>
-        </Link>
-        <div className="topbar-status">
-          <span className="status-live"><i /> Local archive</span>
-          <span className="version">{alphaLabel}</span>
+      <header className="masthead">
+        <div className="masthead-inner">
+          <Link className="wordmark" to={routes.home} onClick={navigate}>
+            <ArchiveMark className="wordmark-icon" />
+            <span>TVA <span>Archives</span></span>
+          </Link>
+          <button ref={menuToggle} type="button" className="menu-toggle" aria-expanded={menuOpen} aria-controls="archive-nav" onClick={() => setMenuOpen(!menuOpen)}>
+            {menuOpen ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />} Menu
+          </button>
+          <nav id="archive-nav" aria-label="Archive" data-open={menuOpen}>
+            {navigation.map(({ path, label }) => (
+              <NavLink key={path} to={hrefFor(path)} onClick={navigate}>{label}</NavLink>
+            ))}
+            <NavLink className="masthead-settings" to={hrefFor(routes.settings)} aria-label="System Settings" title="System Settings" onClick={navigate}>
+              <Settings2 size={20} aria-hidden="true" /><span>Settings</span>
+            </NavLink>
+          </nav>
         </div>
       </header>
-      <div className="shell">
-        <aside className="sidebar">
-          <div className="sidebar-main">
-            <p className="sidebar-label">Archive index</p>
-            <nav aria-label="Archive">
-              {navigation.map(({ path, label, icon: Icon }) => (
-                <NavLink key={path} to={hrefFor(path)} end={path === '/'} onClick={soundOnNavigation}>
-                  <Icon size={17} strokeWidth={1.8} /><span>{label}</span>
-                </NavLink>
-              ))}
-            </nav>
-          </div>
-          <div className="sidebar-end">
-            <a href="https://github.com/Specialst2/tva-archives">Project source <ArrowUpRight size={13} /></a>
-          </div>
-        </aside>
-        <div className="workspace">
-          <main id="main-content" ref={main} tabIndex={-1}>
-            {pathname === routes.timeline && <TimelineIntro />}
-            <Suspense fallback={<p role="status" className="module-loading">Loading archive…</p>}>
-              <Routes>
-                <Route path={routes.timeline} element={<div id="timeline-controls" tabIndex={-1}>
-                    <Timeline {...recordProps} reducedMotion={reducedMotion} />
-                  </div>} />
-                <Route path={`${routes.variants}/:id?`} element={<Records key="character" kind="character" {...recordProps} />} />
-                <Route path={`${routes.events}/:id?`} element={<Records key="event" kind="event" {...recordProps} />} />
-                <Route path={`${routes.universes}/:id?`} element={<Records key="universe" kind="universe" {...recordProps} />} />
-                <Route path={routes.settings} element={<Settings preferences={preferences} onChange={setPreferences} onBoot={() => setBootVisible(true)} />} />
-                <Route path="*" element={<MissingPage />} />
-              </Routes>
-            </Suspense>
-          </main>
-          <footer className="footer">
-            <p>Unofficial MCU fan project. No affiliation with Marvel or Disney.</p>
-            <a href="https://github.com/Specialst2/tva-archives">GitHub <ArrowUpRight size={13} /></a>
-          </footer>
+      <main id="main-content" ref={main} tabIndex={-1} className={onHome ? 'field-workspace' : 'archive-workspace'}>
+        <Suspense fallback={<p role="status" className="module-loading">Opening archive…</p>}>
+          <Routes>
+            <Route path={routes.home} element={<Home {...recordProps} reducedMotion={reducedMotion} />} />
+            <Route path={routes.timeline} element={<>
+              <TimelineMasthead />
+              <div id="timeline-controls" tabIndex={-1}><Timeline {...recordProps} reducedMotion={reducedMotion} /></div>
+            </>} />
+            <Route path={`${routes.variants}/:id?`} element={<Records key="character" kind="character" {...recordProps} />} />
+            <Route path={`${routes.events}/:id?`} element={<Records key="event" kind="event" {...recordProps} />} />
+            <Route path={`${routes.universes}/:id?`} element={<Records key="universe" kind="universe" {...recordProps} />} />
+            <Route path={routes.settings} element={<Settings preferences={preferences} onChange={setPreferences} onBoot={() => setOpening(true)} />} />
+            <Route path="*" element={<MissingPage />} />
+          </Routes>
+        </Suspense>
+      </main>
+      <div ref={routeWipe} className="route-wipe" aria-hidden="true" />
+      <footer className="footer">
+        <div className="footer-inner">
+          <Link className="footer-brand" to={routes.home} onClick={navigate}><ArchiveMark /> TVA Archives</Link>
+          <p>Unofficial MCU fan project. Independent of Marvel and Disney.</p>
+          <span>{alphaLabel}</span>
+          <a href="https://github.com/Specialst2/tva-archives">Source on GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
-      </div>
-      {bootVisible && <BootSequence reducedMotion={reducedMotion} onClose={() => setBootVisible(false)} />}
+      </footer>
+      {opening && <OpeningSequence reducedMotion={reducedMotion} onClose={closeOpening} />}
     </div>
   )
 }

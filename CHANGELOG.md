@@ -6,7 +6,14 @@ This file records user-visible updates, archive corrections, and changes that af
 
 ### Added
 
+- A comic-style field guide, a skippable cover opening, a playable Nexus experiment, and linked variant collectibles.
+- Shareable timeline links that reopen a selected event and preserve archive context.
 - GitHub Pages deployment from `main`, with direct links and sharing metadata for archive records under the project URL.
+
+### Changed
+
+- Rebuilt the timeline, record collections, and dossiers around the field guide’s print design.
+- Moved the full Sacred Timeline to `/timeline`. Existing event, variant, and reality URLs remain valid.
 
 ## [0.1.0-alpha] - 2026-12-04
 

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Monitor, RotateCcw, Terminal } from 'lucide-react'
+import { Aperture, Play, RotateCcw } from 'lucide-react'
 import { defaults, playTerminalTone } from '../preferences'
 import type { Preferences } from '../preferences'
 
@@ -19,19 +19,19 @@ export default function Settings({ preferences, onChange, onBoot }: SettingsProp
   return (
     <section className="system-settings">
       <header className="module-heading">
-        <p className="section-kicker"><Monitor size={15} /> Terminal configuration</p>
+        <p className="section-kicker"><Aperture size={15} aria-hidden="true" /> Reading preferences</p>
         <h1>System Settings</h1>
-        <p>Adjust the terminal display and archive behavior on this device.</p>
+        <p>Choose how this copy of the archive looks and behaves on your device.</p>
       </header>
       <fieldset className="setting-group">
         <legend>Display</legend>
         <label className="setting-row">
-          <span>CRT effects<small>Show faint scanlines and phosphor glow.</small></span>
+          <span>Print texture<small>Show the halftone pattern behind the cover illustration.</small></span>
           <input type="checkbox" role="switch" checked={preferences.crt}
             onChange={(event) => update('crt', event.currentTarget.checked)} />
         </label>
         <label className="setting-row">
-          <span>Motion<small>Limit timeline and terminal animations.</small></span>
+          <span>Motion<small>Limit motion across the field guide and timeline.</small></span>
           <select value={preferences.motion} onChange={(event) =>
             update('motion', event.currentTarget.value === 'reduced' ? 'reduced' : 'system')}>
             <option value="system">Follow device</option>
@@ -48,9 +48,9 @@ export default function Settings({ preferences, onChange, onBoot }: SettingsProp
         </label>
       </fieldset>
       <fieldset className="setting-group">
-        <legend>Terminal</legend>
+        <legend>Experience</legend>
         <label className="setting-row">
-          <span>Sound<small>Play a short tone when opening archive modules.</small></span>
+          <span>Sound<small>Play a short tone when using the main navigation.</small></span>
           <input type="checkbox" role="switch" checked={preferences.sound} onChange={(event) => {
             const enabled = event.currentTarget.checked
             update('sound', enabled)
@@ -58,13 +58,13 @@ export default function Settings({ preferences, onChange, onBoot }: SettingsProp
           }} />
         </label>
         <label className="setting-row">
-          <span>Boot sequence<small>Show the skippable sequence when opening the terminal.</small></span>
+          <span>Play opening on return<small>Replay the skippable opening on future visits.</small></span>
           <input type="checkbox" role="switch" checked={preferences.boot}
             onChange={(event) => update('boot', event.currentTarget.checked)} />
         </label>
         <div className="setting-row">
-          <span>Preview startup<small>Run the boot sequence once.</small></span>
-          <button type="button" className="terminal-button" onClick={onBoot}><Terminal size={15} /> Run sequence</button>
+          <span>Preview the opening<small>Replay the cover animation once.</small></span>
+          <button type="button" className="terminal-button" onClick={onBoot}><Play size={15} aria-hidden="true" /> Play opening</button>
         </div>
         <label className="setting-row">
           <span>Reveal spoilers<small>Show protected details throughout the archives.</small></span>
@@ -76,7 +76,7 @@ export default function Settings({ preferences, onChange, onBoot }: SettingsProp
         <button type="button" className="terminal-button" onClick={() => {
           onChange(defaults)
           setStatus('Preferences restored.')
-        }}><RotateCcw size={15} /> Reset preferences</button>
+        }}><RotateCcw size={15} aria-hidden="true" /> Reset preferences</button>
         <p role="status">{status}</p>
       </div>
     </section>

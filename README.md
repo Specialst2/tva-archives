@@ -1,8 +1,8 @@
 # TVA Archives
 
-![Amber timeline branches on an analog instrument display](public/assets/archive-social.jpg)
+![TVA Archives comic cover with a fractured hourglass](public/assets/field-guide-social.jpg)
 
-TVA Archives is an unofficial, open-source Marvel Cinematic Universe fan project. Open the terminal to explore the Sacred Timeline, follow branches into alternate realities, and inspect the events and character dossiers connected to them.
+TVA Archives is an unofficial, open-source Marvel Cinematic Universe fan project. Open the illustrated field guide to explore the Sacred Timeline, follow branches into alternate realities, and inspect the events and character dossiers connected to them.
 
 **Alpha 0.1** includes 26 sourced events, 21 character dossiers, nine reality and location entries, and 17 productions. Records distinguish confirmed timeline placements, uncertain placements, and events outside linear time. The Universe Registry identifies official designations and names assigned by this archive.
 
@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite. On the Sacred Timeline, use the zoom and pan buttons or drag the plot. A focused plot also supports arrow keys, plus, minus, and Home. The event index provides a list view of filtered events. Spoiler reveals and display options can be reset in **System Settings**. Preferences live in your browser.
+Open the local URL printed by Vite. Trigger a Nexus event in the field guide to follow a branch into the archive, or open the Sacred Timeline directly. On the timeline, use the zoom and pan buttons or drag the plot. A focused plot also supports arrow keys, plus, minus, and Home. The event index provides a list view of filtered events. Spoiler reveals and display options can be reset in **System Settings**. Preferences live in your browser.
 
 ## Verify the build
 
@@ -45,12 +45,13 @@ The application runs entirely on static files. It uses React, TypeScript, Vite, 
 - [Contribution and release workflow](CONTRIBUTING.md)
 - [Archive data contribution guide](docs/DATA-CONTRIBUTION.md)
 - [Changelog](CHANGELOG.md)
+- [Creative overhaul and render review](docs/CREATIVE-OVERHAUL.md)
 - [Alpha 0.1 release report](docs/ALPHA-REPORT.md)
 - [Code of conduct](CODE_OF_CONDUCT.md)
 - [Security reporting](SECURITY.md)
 
 ## License and credits
 
-The project's original code is licensed under the [MIT License](LICENSE). The amber timeline illustration and terminal icon were created for this project. The bundled Barlow Condensed, Inter, and IBM Plex Mono families are available under the SIL Open Font License, with notices included in the production build. The archive links to primary sources and distributes its own summaries.
+The project's original code is licensed under the [MIT License](LICENSE). The fractured hourglass, branch diagrams, dossier symbols and archive mark were created for this project. See the creative overhaul notes for artwork provenance. The bundled Barlow Condensed, Inter, and IBM Plex Mono families are available under the SIL Open Font License, with notices included in the production build. The archive links to primary sources and distributes its own summaries.
 
 TVA Archives is an independent, unofficial fan project with no affiliation with Marvel or Disney. Marvel names, characters, productions, and related marks belong to their respective rights holders.

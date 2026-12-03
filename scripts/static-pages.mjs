@@ -18,7 +18,8 @@ const html = await readFile(resolve(dist, 'index.html'), 'utf8')
 const defaultDescription = 'Explore the Sacred Timeline, character variants, and alternate realities in an unofficial, source-linked MCU archive.'
 
 const pages = [
-  { path: '/', name: 'The Sacred Timeline', description: defaultDescription },
+  { path: '/', name: 'For All Time. Always.', description: defaultDescription },
+  { path: '/timeline', name: 'Sacred Timeline', description: 'Explore the MCU timeline, move through the years, and follow branched realities into their source records.' },
   { path: '/events', name: 'Event Archives', description: 'Browse the MCU events tracked by TVA Archives, with chronology, connected records, and primary sources.' },
   { path: '/variants', name: 'Variant Database', description: 'Browse source-linked MCU character dossiers and follow variants across realities.' },
   { path: '/universes', name: 'Universe Registry', description: 'Explore the main MCU reality, alternate timelines, and locations outside conventional time.' },
@@ -53,13 +54,13 @@ async function render(page, file) {
   const description = escape(page.description)
   const address = escape(`${site}${publicPath(page.path)}`)
   const additions = [
-    `<meta property="og:image" content="${escape(`${site}/assets/archive-social.jpg`)}" />`,
+    `<meta property="og:image" content="${escape(`${site}/assets/field-guide-social.jpg`)}" />`,
     '<meta property="og:image:width" content="1200" />',
     '<meta property="og:image:height" content="630" />',
-    '<meta property="og:image:alt" content="Amber timeline branches on a dark instrument display" />',
+    '<meta property="og:image:alt" content="TVA Archives comic cover with a fractured hourglass and the words For All Time. Always." />',
     `<meta name="twitter:title" content="${title}" />`,
     `<meta name="twitter:description" content="${description}" />`,
-    `<meta name="twitter:image" content="${escape(`${site}/assets/archive-social.jpg`)}" />`,
+    `<meta name="twitter:image" content="${escape(`${site}/assets/field-guide-social.jpg`)}" />`,
   ]
   if (site && !page.noindex && !isPagesPreview) additions.push(
     `<link rel="canonical" href="${address}" />`,

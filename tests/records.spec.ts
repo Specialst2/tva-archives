@@ -20,6 +20,22 @@ test('locates character dossiers by alias and filters them by origin', async ({ 
   await expect(page).toHaveURL(/\/variants\/loki-variant\/?$/)
 })
 
+test('opens a shared collectible search and flips the selected dossier', async ({ page }) => {
+  await page.goto('/variants?q=L1130&folio=loki-variant')
+  await expect(page.getByRole('searchbox', { name: 'Search variants' })).toHaveValue('L1130')
+  const folio = page.getByRole('region', { name: 'Collectible dossier' })
+  await expect(folio.getByRole('heading', { name: 'Loki · 2012 Variant' })).toBeVisible()
+  const flip = folio.getByRole('button', { name: 'Flip dossier' })
+  await flip.click()
+  await expect(flip).toHaveAttribute('aria-pressed', 'true')
+  await expect(folio.getByText('Personnel notes', { exact: true })).toBeVisible()
+  await expect(folio.getByText('Known aliases')).toBeVisible()
+  await expect(folio.getByRole('link', { name: 'Open full dossier' })).toHaveAttribute('href', '/variants/loki-variant')
+  await flip.click()
+  await expect(flip).toHaveAttribute('aria-pressed', 'false')
+  await expect(folio.getByText('Original symbolic illustration')).toBeVisible()
+})
+
 test('distinguishes uncertain chronology and outside-time events', async ({ page }) => {
   await page.goto('/events')
   const certainty = page.getByRole('combobox', { name: 'Timeline certainty' })

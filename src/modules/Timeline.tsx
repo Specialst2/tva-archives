@@ -1,14 +1,14 @@
 import { scaleLinear } from 'd3-scale'
 import {
   ArrowDownLeft, ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, ChevronDown,
-  CircleDot, Crosshair, GitBranch, LockKeyhole, Minus, Plus, Radio, ScanLine,
+  CircleDot, Copy, Crosshair, GitBranch, LockKeyhole, Minus, Plus, ScanLine,
 } from 'lucide-react'
 import { LazyMotion, domAnimation, m } from 'motion/react'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { CSSProperties, Dispatch, KeyboardEvent, PointerEvent, RefObject, SetStateAction } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useHref, useSearchParams } from 'react-router-dom'
 import type { ArchiveData, ArchiveEvent, Chronology, Universe } from '../data/types'
-import { recordPath } from '../routes'
+import { hrefFor, recordPath, routes } from '../routes'
 import './timeline.css'
 
 interface TimelineProps {
@@ -23,7 +23,6 @@ type Filter = Chronology | 'all'
 type DatedEvent = ArchiveEvent & { year: number }
 type Track = { universe: Universe; y: number; events: DatedEvent[] }
 type EventGroup = { universe: Universe; events: DatedEvent[] }
-type Selection = { eventId: string } | { group: EventGroup } | null
 
 const placement: Record<Chronology, string> = {
   confirmed: 'Confirmed placement',
@@ -40,8 +39,11 @@ function span(range: Range) {
   return range[1] - range[0]
 }
 
-function getBounds(events: ArchiveEvent[]): Range {
-  const years = events.flatMap((event) => event.year === null ? [] : [event.year])
+function getBounds(data: ArchiveData): Range {
+  const years = [
+    ...data.events.flatMap((event) => event.year === null ? [] : [event.year]),
+    ...data.universes.flatMap((universe) => universe.branchYear === null ? [] : [universe.branchYear]),
+  ]
   if (!years.length) return [2000, 2030]
   return [Math.floor(Math.min(...years)) - 1, Math.ceil(Math.max(...years)) + 1]
 }
@@ -58,6 +60,16 @@ function getZoom(range: Range, bounds: Range, factor: number, anchor = 0.5): Ran
   return constrain([start, start + newWidth], bounds)
 }
 
+function includeYear(range: Range, bounds: Range, year: number | null): Range {
+  if (year === null || (year >= range[0] && year <= range[1])) return range
+  const halfSpan = span(range) / 2
+  return constrain([year - halfSpan, year + halfSpan], bounds)
+}
+
+function getChronology(value: string | null): Filter {
+  return value === 'confirmed' || value === 'uncertain' || value === 'outside-time' ? value : 'all'
+}
+
 function chronological(a: ArchiveEvent, b: ArchiveEvent) {
   return (a.year ?? Number.MAX_SAFE_INTEGER) - (b.year ?? Number.MAX_SAFE_INTEGER)
 }
@@ -69,7 +81,7 @@ function visibleTitle(event: ArchiveEvent, revealSpoilers: boolean) {
 function usePlotWidth(ref: RefObject<HTMLDivElement | null>) {
   const [width, setWidth] = useState(640)
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const plot = ref.current
     if (!plot) return
 
@@ -87,7 +99,7 @@ function createGroups(events: DatedEvent[], position: (year: number) => number) 
   const groups: DatedEvent[][] = []
   for (const event of events) {
     const last = groups.at(-1)
-    if (last && position(event.year) - position(last[0].year) < 30) {
+    if (last && position(event.year) - position(last[0].year) < 36) {
       last.push(event)
     } else {
       groups.push([event])
@@ -115,7 +127,7 @@ function TimelinePlot({
   const plot = useRef<HTMLDivElement>(null)
   const pointers = useRef(new Map<number, number>())
   const width = usePlotWidth(plot)
-  const inset = width < 440 ? 19 : 30
+  const inset = width < 440 ? 22 : 30
   const available = Math.max(1, width - 2 * inset)
   const axis = scaleLinear().domain(range).range([inset, inset + available])
   const tickCount = Math.max(2, Math.floor(available / 96))
@@ -251,7 +263,7 @@ function TimelinePlot({
 
           return (
             <g className={`tva-timeline-track ${lineClass}${lineStyle}`} key={universe.id}>
-              <path className="tva-timeline-track-glow" d={parentCurve} pathLength={1} />
+              <path className="tva-timeline-track-ink" d={parentCurve} pathLength={1} />
               <path className="tva-timeline-track-line" d={parentCurve} pathLength={lineStyle ? undefined : 1} />
             </g>
           )
@@ -303,8 +315,9 @@ function TimelinePlot({
 
 interface InspectorProps {
   data: ArchiveData
-  selection: Selection
+  selectedGroup: EventGroup | undefined
   selectedEvent: ArchiveEvent | undefined
+  unavailableSelection: boolean
   revealSpoilers: boolean
   onRevealSpoilers: () => void
   showEvent: (event: ArchiveEvent) => void
@@ -312,34 +325,65 @@ interface InspectorProps {
   panel: RefObject<HTMLElement | null>
 }
 
+function TimelinePermalink({ eventId }: { eventId: string }) {
+  const route = useHref({ pathname: hrefFor(routes.timeline), search: `?${new URLSearchParams({ event: eventId })}` })
+  const [status, setStatus] = useState<'idle' | 'copied' | 'manual'>('idle')
+  const absoluteUrl = new URL(route, window.location.href).href
+
+  async function copyLink() {
+    try {
+      await navigator.clipboard.writeText(absoluteUrl)
+      setStatus('copied')
+    } catch {
+      setStatus('manual')
+    }
+  }
+
+  return (
+    <div className="tva-timeline-share">
+      <button onClick={copyLink} type="button"><Copy size={14} aria-hidden="true" /> Copy event link</button>
+      <span className="sr-only" role="status">
+        {status === 'copied' && 'Event link copied.'}
+        {status === 'manual' && 'Copy the event link from the text field.'}
+      </span>
+      {status === 'copied' && <p aria-hidden="true">Event link copied.</p>}
+      {status === 'manual' && (
+        <label>
+          Event link
+          <input readOnly value={absoluteUrl} onFocus={(event) => event.currentTarget.select()} />
+        </label>
+      )}
+    </div>
+  )
+}
+
 function TimelineInspector({
-  data, selection, selectedEvent, revealSpoilers, onRevealSpoilers, showEvent, reducedMotion, panel,
+  data, selectedGroup, selectedEvent, unavailableSelection, revealSpoilers, onRevealSpoilers, showEvent, reducedMotion, panel,
 }: InspectorProps) {
-  const currentGroup = selection && 'group' in selection ? selection.group : undefined
   const universe = data.universes.find((item) => item.id === selectedEvent?.universeId)
   const restricted = Boolean(selectedEvent?.spoiler && !revealSpoilers)
 
   return (
     <aside aria-label="Timeline event details" className="tva-timeline-inspector" ref={panel} tabIndex={-1}>
-      <div className="tva-timeline-inspector-label"><Crosshair size={15} aria-hidden="true" /> Event details</div>
+      <div className="tva-timeline-inspector-label"><Crosshair size={18} aria-hidden="true" /> Event details</div>
       <span className="sr-only" role="status">
         {selectedEvent ? `Selected ${visibleTitle(selectedEvent, revealSpoilers)}` : ''}
-        {currentGroup ? `Selected group of ${currentGroup.events.length} events` : ''}
+        {selectedGroup ? `Selected group of ${selectedGroup.events.length} events` : ''}
       </span>
       <LazyMotion features={domAnimation}>
         <m.div
           className="tva-timeline-inspector-body"
-          key={selectedEvent?.id ?? currentGroup?.events[0]?.id ?? 'empty'}
+          key={selectedEvent?.id ?? selectedGroup?.events[0]?.id ?? 'empty'}
           initial={reducedMotion ? false : { y: 4 }}
           animate={{ y: 0 }}
           transition={{ duration: reducedMotion ? 0 : 0.18 }}
         >
-          {currentGroup && (
+          {selectedGroup && (
             <>
-              <h3>{currentGroup.events.length} events</h3>
+              <h3>{selectedGroup.events.length} events</h3>
               <p>Choose a record to inspect this cluster.</p>
               <ul className="tva-timeline-group-list">
-                {currentGroup.events.map((event) => (
+                {selectedGroup.events.map((event) => (
                   <li key={event.id}>
                     <button onClick={() => showEvent(event)} type="button">
                       <span>{visibleTitle(event, revealSpoilers)}</span>
@@ -383,7 +427,7 @@ function TimelineInspector({
                   )}
                   {selectedEvent.characterIds.length > 0 && (
                     <div className="tva-timeline-related">
-                      <h4>Personnel</h4>
+                      <h4>Characters</h4>
                       <div className="tva-timeline-related-characters">
                         {data.characters.filter((item) => selectedEvent.characterIds.includes(item.id)).map((item) => (
                           <Link key={item.id} to={recordPath.character(item.id)}>{item.name}</Link>
@@ -396,10 +440,13 @@ function TimelineInspector({
                   </Link>
                 </>
               )}
+              <TimelinePermalink key={selectedEvent.id} eventId={selectedEvent.id} />
             </>
           )}
-          {!selectedEvent && !currentGroup && (
-            <p className="tva-timeline-inspector-empty">Select a marker or an entry in the event index to inspect a record.</p>
+          {!selectedEvent && !selectedGroup && (
+            <p className="tva-timeline-inspector-empty">
+              {unavailableSelection ? 'This event is unavailable with the current filters. Try another marker or clear the filters.' : 'Select a marker or an entry in the event index to inspect a record.'}
+            </p>
           )}
         </m.div>
       </LazyMotion>
@@ -417,20 +464,32 @@ function chooseDefaultRange(bounds: Range, events: ArchiveEvent[]): Range {
 
 export default function Timeline({ data, reducedMotion, revealSpoilers, onRevealSpoilers }: TimelineProps) {
   const panel = useRef<HTMLElement>(null)
-  const [bounds] = useState(() => getBounds(data.events))
-  const [range, setRange] = useState(() => chooseDefaultRange(bounds, data.events))
-  const [chronology, setChronology] = useState<Filter>('all')
-  const [universeId, setUniverseId] = useState('all')
-  const [selection, setSelection] = useState<Selection>(() => {
-    const initialEvent = data.events.find((event) => event.id === 'battle-of-new-york' && !event.spoiler)
-      ?? data.events.find((event) => !event.spoiler && event.chronology === 'confirmed')
-    return initialEvent ? { eventId: initialEvent.id } : null
-  })
-
+  const [searchParams, setSearchParams] = useSearchParams()
+  const [groupSelection, setGroupSelection] = useState<{ search: string; group: EventGroup }>()
+  const [bounds] = useState(() => getBounds(data))
+  const requestedEventId = searchParams.get('event')
+  const chronology = getChronology(searchParams.get('chronology'))
+  const reality = searchParams.get('reality')
+  const universeId = reality && data.universes.some((item) => item.id === reality) ? reality : 'all'
+  const hasFilters = chronology !== 'all' || universeId !== 'all'
   const events = data.events
     .filter((event) => chronology === 'all' || event.chronology === chronology)
     .filter((event) => universeId === 'all' || event.universeId === universeId)
     .sort(chronological)
+  const selectedGroup = groupSelection?.search === searchParams.toString() ? groupSelection.group : undefined
+  const initialEvent = hasFilters ? undefined : events.find((event) => event.id === 'battle-of-new-york' && !event.spoiler)
+    ?? events.find((event) => !event.spoiler && event.chronology === 'confirmed')
+  const linkedEvent = requestedEventId ? events.find((event) => event.id === requestedEventId) : initialEvent
+  const selectedEvent = selectedGroup ? undefined : linkedEvent
+  const selectedYear = selectedEvent?.year ?? null
+  const [range, setRange] = useState(() => includeYear(
+    hasFilters ? bounds : chooseDefaultRange(bounds, data.events), bounds, selectedYear,
+  ))
+
+  useEffect(() => {
+    setRange((current) => includeYear(current, bounds, selectedYear))
+  }, [bounds, selectedYear])
+
   const datedEvents = events.filter((event): event is DatedEvent => event.year !== null)
   const undatedEvents = events.filter((event) => event.year === null)
   const plottedUniverses = data.universes
@@ -446,8 +505,6 @@ export default function Timeline({ data, reducedMotion, revealSpoilers, onReveal
     y: plotTop + 19 + trackSpacing * (index === 0 ? primaryRow : index <= primaryRow ? index - 1 : index),
     events: datedEvents.filter((event) => event.universeId === universe.id),
   }))
-  const selectedId = selection && 'eventId' in selection ? selection.eventId : undefined
-  const selectedEvent = events.find((event) => event.id === selectedId)
   const canPanLeft = range[0] > bounds[0] + 0.001
   const canPanRight = range[1] < bounds[1] - 0.001
   const canZoomIn = span(range) > minimumSpan + 0.001
@@ -460,18 +517,38 @@ export default function Timeline({ data, reducedMotion, revealSpoilers, onReveal
   }
 
   function showEvent(event: ArchiveEvent, fromIndex = false) {
-    setSelection({ eventId: event.id })
-    if (fromIndex || window.matchMedia('(max-width: 740px)').matches) {
+    setGroupSelection(undefined)
+    if (requestedEventId !== event.id) {
+      const next = new URLSearchParams(searchParams)
+      next.set('event', event.id)
+      setSearchParams(next)
+    }
+    if (fromIndex || window.matchMedia('(max-width: 800px)').matches) {
       requestAnimationFrame(bringDetailsIntoView)
     }
-    if (event.year === null) return
+    setRange((current) => includeYear(current, bounds, event.year))
+  }
 
-    const year = event.year
-    setRange((current) => {
-      if (year >= current[0] && year <= current[1]) return current
-      const halfSpan = span(current) / 2
-      return constrain([year - halfSpan, year + halfSpan], bounds)
-    })
+  function showGroup(group: EventGroup) {
+    const next = new URLSearchParams(searchParams)
+    next.delete('event')
+    setGroupSelection({ search: next.toString(), group })
+    if (requestedEventId) setSearchParams(next)
+    if (window.matchMedia('(max-width: 800px)').matches) requestAnimationFrame(bringDetailsIntoView)
+  }
+
+  function changeFilter(parameter: 'chronology' | 'reality', value: string) {
+    const next = new URLSearchParams(searchParams)
+    if (value === 'all') next.delete(parameter)
+    else next.set(parameter, value)
+
+    const stillVisible = value === 'all' || (parameter === 'chronology'
+      ? selectedEvent?.chronology === value
+      : selectedEvent?.universeId === value)
+    if (!stillVisible) next.delete('event')
+    setGroupSelection(undefined)
+    setRange(bounds)
+    setSearchParams(next)
   }
 
   function scrollTimeline(fraction: number) {
@@ -482,24 +559,22 @@ export default function Timeline({ data, reducedMotion, revealSpoilers, onReveal
   }
 
   function clearFilters() {
-    setChronology('all')
-    setUniverseId('all')
-    setSelection(null)
+    const next = new URLSearchParams(searchParams)
+    next.delete('chronology')
+    next.delete('reality')
+    next.delete('event')
+    setGroupSelection(undefined)
+    setSearchParams(next)
   }
 
   return (
     <section aria-label="Interactive Sacred Timeline" className="tva-timeline" data-reduced-motion={reducedMotion}>
       <div className="tva-timeline-toolbar">
-        <div className="tva-timeline-monitor"><Radio size={16} aria-hidden="true" /><h2>Timeline monitor</h2></div>
+        <div className="tva-timeline-monitor"><GitBranch size={25} aria-hidden="true" /><h2>Branch map</h2></div>
         <div className="tva-timeline-filters">
           <label>
-            <span className="sr-only">Filter by reality</span>
-            <GitBranch size={14} aria-hidden="true" />
-            <select value={universeId} onChange={(event) => {
-              setUniverseId(event.target.value)
-              setSelection(null)
-              setRange(bounds)
-            }}>
+            <span className="tva-timeline-filter-name">Filter by reality</span>
+            <select value={universeId} onChange={(event) => changeFilter('reality', event.target.value)}>
               <option value="all">All realities</option>
               {data.universes.filter((universe) => data.events.some((event) => event.universeId === universe.id)).map((universe) => (
                 <option key={universe.id} value={universe.id}>
@@ -510,12 +585,8 @@ export default function Timeline({ data, reducedMotion, revealSpoilers, onReveal
             <ChevronDown className="tva-timeline-select-caret" size={13} aria-hidden="true" />
           </label>
           <label>
-            <span className="sr-only">Filter by chronology</span>
-            <select value={chronology} onChange={(event) => {
-              setChronology(event.target.value as Filter)
-              setSelection(null)
-              setRange(bounds)
-            }}>
+            <span className="tva-timeline-filter-name">Filter by chronology</span>
+            <select value={chronology} onChange={(event) => changeFilter('chronology', event.target.value)}>
               <option value="all">All placements</option>
               <option value="confirmed">Confirmed</option>
               <option value="uncertain">Approximate</option>
@@ -546,13 +617,10 @@ export default function Timeline({ data, reducedMotion, revealSpoilers, onReveal
             range={range}
             revealSpoilers={revealSpoilers}
             selected={selectedEvent}
-            selectedGroup={selection && 'group' in selection ? selection.group : undefined}
+            selectedGroup={selectedGroup}
             setRange={setRange}
             showEvent={showEvent}
-            showGroup={(group) => {
-              setSelection({ group })
-              if (window.matchMedia('(max-width: 740px)').matches) requestAnimationFrame(bringDetailsIntoView)
-            }}
+            showGroup={showGroup}
             tracks={tracks}
           />
           <div className="tva-timeline-chart-footer">
@@ -561,7 +629,7 @@ export default function Timeline({ data, reducedMotion, revealSpoilers, onReveal
               <span><i className="is-branch" /> Alternate reality</span>
               <span><i className="is-approximate" /> Approximate date</span>
             </div>
-            <p id="timeline-input-help">Drag to pan. Use the arrow keys to pan and + or − to zoom when the plot has focus.</p>
+            <p id="timeline-input-help">Drag or use the arrow keys to pan. Pinch or use + and − to zoom.</p>
           </div>
         </div>
         <TimelineInspector
@@ -571,20 +639,25 @@ export default function Timeline({ data, reducedMotion, revealSpoilers, onReveal
           reducedMotion={reducedMotion}
           revealSpoilers={revealSpoilers}
           selectedEvent={selectedEvent}
-          selection={selection}
+          selectedGroup={selectedGroup}
           showEvent={showEvent}
+          unavailableSelection={Boolean(requestedEventId && !selectedEvent)}
         />
         {undatedEvents.length > 0 && (
           <div className="tva-timeline-outside">
             <p><ArrowDownLeft size={13} aria-hidden="true" /> Undated records</p>
             <div>
-              {undatedEvents.map((event) => {
+              {undatedEvents.map((event, index) => {
                 const production = data.productions.find((item) => item.id === event.productionIds[0])
                 return (
                   <button aria-pressed={selectedEvent?.id === event.id} key={event.id} onClick={() => showEvent(event)} type="button">
-                    {visibleTitle(event, revealSpoilers)}
-                    <span>{event.chronology === 'outside-time' ? 'Outside time' : 'Date uncertain'}</span>
-                    {event.spoiler && !revealSpoilers && production && <span>· {production.title}</span>}
+                    <span className="tva-timeline-undated-text">
+                      <strong>{visibleTitle(event, revealSpoilers)}</strong>
+                      <small>
+                        {event.chronology === 'outside-time' ? 'Outside time' : 'Date uncertain'}
+                        {event.spoiler && !revealSpoilers && ` · ${production?.title ?? 'Archive'} #${index + 1}`}
+                      </small>
+                    </span>
                     <ArrowUpRight size={12} aria-hidden="true" />
                   </button>
                 )
