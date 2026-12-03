@@ -4,8 +4,9 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig(({ mode }) => {
   const { VITE_SITE_URL } = loadEnv(mode, process.cwd())
+  const sitePath = VITE_SITE_URL ? new URL(VITE_SITE_URL).pathname.replace(/\/+$/, '') : ''
   return {
-    base: VITE_SITE_URL ? new URL(VITE_SITE_URL).pathname : '/',
+    base: `${sitePath}/`,
     build: { assetsDir: 'bundles' },
     plugins: [react(), tailwindcss()],
   }
