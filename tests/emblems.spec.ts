@@ -1,0 +1,75 @@
+import { expect, test } from '@playwright/test'
+import { emblemIds } from '../src/emblems/types'
+
+test('inspects a linked emblem and compares backgrounds without horizontal overflow', async ({ page }) => {
+  await page.goto('/emblems?emblem=thor')
+  await expect(page).toHaveTitle('Emblem Gallery | TVA Archives')
+  const inspection = page.getByRole('region', { name: 'Emblem inspection' })
+  const collection = page.getByRole('list', { name: 'Emblem collection' })
+  await expect(collection.getByRole('button')).toHaveCount(emblemIds.length)
+  const thor = inspection.getByRole('img', { name: 'Thor emblem' })
+  await expect(thor).toBeVisible()
+  await inspection.getByRole('combobox', { name: 'Size' }).selectOption('28')
+  await expect(thor).toHaveAttribute('width', '28')
+  await expect(thor).toHaveAttribute('height', '28')
+
+  await inspection.getByRole('button', { name: 'Dark', exact: true }).click()
+  await expect(inspection.locator('.emblem-stage')).toHaveAttribute('data-background', 'ink')
+  await inspection.getByRole('button', { name: 'Transparency grid' }).click()
+  await expect(inspection.locator('.emblem-stage')).toHaveAttribute('data-background', 'clear')
+  await collection.getByRole('button', { name: 'Black Panther', exact: true }).click()
+  await expect(page).toHaveURL('/emblems?emblem=black-panther')
+  await expect(inspection.getByRole('img', { name: 'Black Panther emblem' })).toBeVisible()
+  await expect(inspection.getByRole('link')).toHaveAttribute('href', /^https:\/\//)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(await page.evaluate(() => innerWidth))
+})
+
+test('renders independent definitions and opt-in effects for the complete collection', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== 'desktop', 'The vector inventory and CSS animations are viewport-independent.')
+  await page.goto('/emblems')
+  const collection = page.getByRole('list', { name: 'Emblem collection' })
+  const inspection = page.getByRole('region', { name: 'Emblem inspection' })
+  await expect(collection.getByRole('button')).toHaveCount(emblemIds.length)
+  for (const id of emblemIds) {
+    await collection.locator('button').filter({ has: page.locator(`svg[data-emblem="${id}"]`) }).click()
+    const artwork = inspection.locator(`svg[data-emblem="${id}"]`)
+    await expect(artwork).toHaveAttribute('data-animated', 'false')
+    await inspection.getByRole('button', { name: 'Play effect' }).click()
+    await expect(artwork).toHaveAttribute('data-animated', 'true')
+    expect(await artwork.evaluate((element) => {
+      const animations = element.getAnimations({ subtree: true })
+      return animations.length > 0 && animations.every((animation) => Number.isFinite(animation.effect?.getComputedTiming().endTime))
+    }), id).toBe(true)
+    await inspection.getByRole('button', { name: 'Show static' }).click()
+    await expect(artwork).toHaveAttribute('data-animated', 'false')
+  }
+  const definitions = await page.locator('svg.marvel-emblem [id]').evaluateAll((elements) => elements.map((element) => element.id))
+  expect(new Set(definitions).size).toBe(definitions.length)
+})
+
+test('respects system and archive reduced-motion preferences', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/emblems')
+  await expect(page.getByRole('button', { name: 'Play effect' })).toBeDisabled()
+  await page.emulateMedia({ reducedMotion: 'no-preference' })
+  await page.goto('/settings')
+  await page.getByRole('combobox', { name: /^Motion/ }).selectOption('reduced')
+  await page.getByRole('link', { name: 'Open Emblem Gallery' }).click()
+  await expect(page.getByRole('button', { name: 'Play effect' })).toBeDisabled()
+  await expect(page.getByRole('img', { name: 'Iron Man emblem' })).toBeVisible()
+})
+
+test('uses record artwork and keeps spoiler-protected event emblems behind the reveal', async ({ page }) => {
+  await page.goto('/variants/tony-stark')
+  await expect(page.locator('.registry-detail-plate [data-emblem="iron-man"]')).toBeVisible()
+  await page.goto('/variants?folio=loki-variant')
+  await expect(page.getByRole('region', { name: 'Collectible dossier' }).locator('[data-emblem="loki"]')).toBeVisible()
+  await page.goto('/timeline?event=battle-of-new-york')
+  const inspector = page.getByRole('complementary', { name: 'Timeline event details' })
+  await expect(inspector.getByRole('img', { name: 'Avengers emblem' })).toBeVisible()
+  await expect(inspector.getByRole('link', { name: 'Tony Stark' }).locator('[data-emblem="iron-man"]')).toBeVisible()
+  await page.goto('/events/the-snap')
+  await expect(page.getByRole('list', { name: 'Field report emblems' })).toHaveCount(0)
+  await page.getByRole('button', { name: 'Reveal spoilers' }).click()
+  await expect(page.getByRole('list', { name: 'Field report emblems' }).locator('[data-emblem="captain-america"]')).toBeVisible()
+})

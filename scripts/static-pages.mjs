@@ -24,6 +24,7 @@ const pages = [
   { path: '/variants', name: 'Variant Database', description: 'Browse source-linked MCU character dossiers and follow variants across realities.' },
   { path: '/universes', name: 'Universe Registry', description: 'Explore the main MCU reality, alternate timelines, and locations outside conventional time.' },
   { path: '/settings', name: 'System Settings', description: 'Configure the local TVA Archives terminal.', noindex: true },
+  { path: '/emblems', name: 'Emblem Gallery', description: 'Inspect the character and team emblem illustrations used in TVA Archives.', noindex: true },
 ]
 
 for (const [dataset, prefix] of [['events', 'events'], ['characters', 'variants'], ['universes', 'universes']]) {

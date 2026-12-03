@@ -9,6 +9,8 @@ import type { CSSProperties, Dispatch, KeyboardEvent, PointerEvent, RefObject, S
 import { Link, useHref, useSearchParams } from 'react-router-dom'
 import type { ArchiveData, ArchiveEvent, Chronology, Universe } from '../data/types'
 import { hrefFor, recordPath, routes } from '../routes'
+import { Emblem } from '../emblems/Emblem'
+import { characterEmblem, reportEmblem } from '../emblems/recordEmblems'
 import './timeline.css'
 
 interface TimelineProps {
@@ -361,6 +363,7 @@ function TimelineInspector({
   data, selectedGroup, selectedEvent, unavailableSelection, revealSpoilers, onRevealSpoilers, showEvent, reducedMotion, panel,
 }: InspectorProps) {
   const universe = data.universes.find((item) => item.id === selectedEvent?.universeId)
+  const contextualEmblem = selectedEvent ? reportEmblem(selectedEvent.id) : undefined
   const restricted = Boolean(selectedEvent?.spoiler && !revealSpoilers)
 
   return (
@@ -416,6 +419,7 @@ function TimelineInspector({
                 </div>
               ) : (
                 <>
+                  {contextualEmblem && <Emblem className="timeline-emblem" id={contextualEmblem} size={46} />}
                   <p>{selectedEvent.summary}</p>
                   {selectedEvent.productionIds.length > 0 && (
                     <div className="tva-timeline-related">
@@ -429,9 +433,15 @@ function TimelineInspector({
                     <div className="tva-timeline-related">
                       <h4>Characters</h4>
                       <div className="tva-timeline-related-characters">
-                        {data.characters.filter((item) => selectedEvent.characterIds.includes(item.id)).map((item) => (
-                          <Link key={item.id} to={recordPath.character(item.id)}>{item.name}</Link>
-                        ))}
+                        {data.characters.filter((item) => selectedEvent.characterIds.includes(item.id)).map((item) => {
+                          const emblem = characterEmblem(item.id)
+                          return (
+                            <Link className="emblem-record-name" key={item.id} to={recordPath.character(item.id)}>
+                              {emblem && <Emblem id={emblem} size={23} decorative />}
+                              {item.name}
+                            </Link>
+                          )
+                        })}
                       </div>
                     </div>
                   )}

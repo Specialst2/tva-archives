@@ -6,6 +6,7 @@ This file records user-visible updates, archive corrections, and changes that af
 
 ### Added
 
+- Handcrafted character and team emblems for archive records, with a 21-emblem inspection gallery and optional reduced-motion-aware effects.
 - A comic-style field guide, a skippable cover opening, a playable Nexus experiment, and linked variant collectibles.
 - Shareable timeline links that reopen a selected event and preserve archive context.
 - GitHub Pages deployment from `main`, with direct links and sharing metadata for archive records under the project URL.

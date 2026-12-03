@@ -18,6 +18,9 @@ import {
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import type { ArchiveData, ArchiveEvent, Character, Chronology, Source, Universe } from '../data/types'
 import { hrefFor, recordPath, routes } from '../routes'
+import { Emblem } from '../emblems/Emblem'
+import { EmblemStrip } from '../emblems/EmblemStrip'
+import { characterEmblem, eventEmblems } from '../emblems/recordEmblems'
 import './records.css'
 
 type RecordKind = 'event' | 'character' | 'universe'
@@ -192,9 +195,11 @@ type UniverseRecord = Extract<RegistryRecord, { kind: 'universe' }>
 
 function PlateArt({ character }: { character: Character }) {
   const pattern = useId()
-  const isLoki = ['loki', 'loki-variant', 'sylvie', 'classic-loki'].includes(character.id)
-  const isRefraction = ['wanda-maximoff', 'wanda-838', 'stephen-strange', 'gamora', 'gamora-variant'].includes(character.id)
-  const isInstrument = ['he-who-remains', 'victor-timely', 'tony-stark', 'bruce-banner', 'mobius'].includes(character.id)
+  const emblem = characterEmblem(character.id)
+  if (emblem) return <Emblem className="plate-art" id={emblem} size={240} decorative />
+
+  const isRefraction = ['gamora', 'gamora-variant'].includes(character.id)
+  const isInstrument = ['he-who-remains', 'victor-timely', 'mobius'].includes(character.id)
   return (
     <svg className="plate-art" viewBox="0 0 300 300" fill="none" aria-hidden="true" focusable="false">
       <defs>
@@ -206,15 +211,7 @@ function PlateArt({ character }: { character: Character }) {
       <circle cx="150" cy="150" r="106" fill={`url(#${pattern})`} opacity=".28" />
       <path d="M150 14v272M14 150h272M53 53l194 194M53 247 247 53" stroke="var(--ink)" strokeWidth="1" opacity=".45" />
       <circle cx="150" cy="150" r="128" stroke="var(--ink)" strokeWidth="3" strokeDasharray="2 8" />
-      {isLoki ? (
-        <g stroke="var(--ink)" strokeWidth="5" strokeLinejoin="round">
-          <path d="m64 72 66 15 32 50-50 91-18-34 9-51-25-31z" fill="var(--temporal)" />
-          <path d="m236 72-66 15-32 50 50 91 18-34-9-51 25-31z" fill="var(--ochre)" />
-          <path d="m64 72 40 62 45 15-32 54-13-36-19-20zM236 72l-40 62-45 15 32 54 13-36 19-20z" fill="var(--ink)" />
-          <path d="m104 134 45 15-21 15zM196 134l-45 15 21 15z" fill="var(--paper-light)" strokeWidth="3" />
-          <path d="m149 61-27 67h26l-14 91 48-99h-31l22-59z" fill="var(--paper-light)" />
-        </g>
-      ) : isRefraction ? (
+      {isRefraction ? (
         <g stroke="var(--ink)" strokeWidth="5" strokeLinejoin="round">
           <path d="m150 44 82 50 20 74-62 83-94-8-54-73 21-80z" fill="var(--rust)" />
           <path d="m150 44 21 92 81 32-81 10-75 65 16-84-49-69 83 34z" fill="var(--paper-light)" />
@@ -571,14 +568,20 @@ function RelatedRecords({ title, records }: { title: string; records: RegistryRe
     <section className="registry-links">
       <h2>{title}</h2>
       <ul>
-        {records.map(record => (
-          <li key={record.item.id}>
-            <Link to={recordPath[record.kind](record.item.id)}>
-              {getName(record)}
-              <ChevronRight aria-hidden="true" size={16} />
-            </Link>
-          </li>
-        ))}
+        {records.map(record => {
+          const emblem = record.kind === 'character' ? characterEmblem(record.item.id) : undefined
+          return (
+            <li key={record.item.id}>
+              <Link to={recordPath[record.kind](record.item.id)}>
+                <span className="emblem-record-name">
+                  {emblem && <Emblem id={emblem} size={25} decorative />}
+                  {getName(record)}
+                </span>
+                <ChevronRight aria-hidden="true" size={16} />
+              </Link>
+            </li>
+          )
+        })}
       </ul>
     </section>
   )
@@ -752,6 +755,7 @@ function RecordDetail({
                 {record.kind === 'character' ? 'Dossier' : 'Archive report'}
               </h2>
               <RecordFacts record={record} />
+              {record.kind === 'event' && <EmblemStrip ids={eventEmblems(record.item)} />}
               <p>{record.item.description}</p>
             </section>
             <Sources sources={record.item.sources} />

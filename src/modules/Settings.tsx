@@ -1,5 +1,7 @@
 import { useState } from 'react'
-import { Aperture, Play, RotateCcw } from 'lucide-react'
+import { Aperture, ArrowUpRight, Play, RotateCcw } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { hrefFor, routes } from '../routes'
 import { defaults, playTerminalTone } from '../preferences'
 import type { Preferences } from '../preferences'
 
@@ -72,6 +74,10 @@ export default function Settings({ preferences, onChange, onBoot }: SettingsProp
             onChange={(event) => update('spoilers', event.currentTarget.checked)} />
         </label>
       </fieldset>
+      <section className="settings-gallery">
+        <h2>Archive tools</h2>
+        <Link className="terminal-button" to={hrefFor(routes.emblems)}>Open Emblem Gallery <ArrowUpRight size={16} aria-hidden="true" /></Link>
+      </section>
       <div className="settings-actions">
         <button type="button" className="terminal-button" onClick={() => {
           onChange(defaults)

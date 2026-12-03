@@ -30,6 +30,10 @@ npm test
 
 The build runs dataset validation before bundling. Playwright checks the built site on desktop Chromium and with a mobile viewport.
 
+## Emblem library
+
+Open **System Settings → Emblem Gallery** to inspect the 21 character and team illustrations and replay each effect. See the [emblem library guide](docs/EMBLEMS.md) for component usage, visual references, and rights attribution.
+
 ## GitHub Pages
 
 [Open TVA Archives](https://specialst2.github.io/tva-archives/). The [GitHub Pages workflow](.github/workflows/pages.yml) builds and deploys commits on `main`. The workflow reads the public URL from the repository's Pages settings and generates the static directory pages used by direct record links.

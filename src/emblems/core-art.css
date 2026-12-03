@@ -1,0 +1,173 @@
+.marvel-emblem :is(
+  .core-reactor-charge,
+  .core-reactor-pulse,
+  .core-shield-sheen,
+  .core-thor-lightning,
+  .core-hulk-impact,
+  .core-widow-shutter,
+  .core-avengers-signal
+) {
+  opacity: 0;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="iron-man"] .core-reactor-charge {
+  stroke-dasharray: 1;
+  animation: core-reactor-trace 950ms ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="iron-man"] .core-reactor-pulse {
+  animation: core-reactor-light 1050ms 230ms ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="captain-america"] .core-shield-disc {
+  transform-box: view-box;
+  transform-origin: center;
+  animation: core-shield-spin 1240ms cubic-bezier(.22, .75, .28, 1) both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="captain-america"] .core-shield-sheen {
+  animation: core-shield-reflection 940ms 100ms ease-in-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="thor"] .core-thor-lightning {
+  stroke-dasharray: 1;
+  animation: core-thor-strike 1050ms ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="thor"] .core-thor-lightning-echo {
+  animation-delay: 110ms;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="hulk"] .core-hulk-fist,
+.marvel-emblem[data-animated="true"][data-emblem="hulk"] .core-hulk-impact {
+  transform-box: view-box;
+  transform-origin: 50% 72%;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="hulk"] .core-hulk-fist {
+  animation: core-hulk-slam 990ms cubic-bezier(.22, .66, .38, 1) both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="hulk"] .core-hulk-impact {
+  animation: core-hulk-wave 920ms 150ms ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="black-widow"] .core-widow-shutter {
+  animation: core-widow-light 1040ms ease-in-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="black-widow"] .core-widow-slat:first-child {
+  animation: core-widow-sweep-upper 1040ms ease-in-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="black-widow"] .core-widow-slat:last-child {
+  animation: core-widow-sweep-lower 1040ms ease-in-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="hawkeye"] .core-hawkeye-sight {
+  transform-box: view-box;
+  transform-origin: center;
+  animation: core-hawkeye-acquire 1150ms ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="hawkeye"] .core-hawkeye-arrow {
+  animation: core-hawkeye-release 1060ms cubic-bezier(.29, .24, .22, 1) both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="avengers"] .core-avengers-ring {
+  transform-box: view-box;
+  transform-origin: center;
+  animation: core-avengers-assemble-ring 1200ms cubic-bezier(.2, .72, .3, 1) both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="avengers"] .core-avengers-letter {
+  animation: core-avengers-assemble-letter 1070ms cubic-bezier(.2, .72, .3, 1) both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="avengers"] .core-avengers-signal {
+  animation: core-avengers-signal 610ms 510ms ease-out both;
+}
+
+@keyframes core-reactor-trace {
+  0% { stroke-dashoffset: 1; opacity: 0; }
+  44% { stroke-dashoffset: 0; opacity: .8; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+
+@keyframes core-reactor-light {
+  0%, 100% { opacity: 0; }
+  44% { opacity: .92; }
+}
+
+@keyframes core-shield-spin {
+  from { transform: rotate(0); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes core-shield-reflection {
+  0% { transform: translateX(-33px); opacity: 0; }
+  30%, 64% { opacity: .53; }
+  100% { transform: translateX(78px); opacity: 0; }
+}
+
+@keyframes core-thor-strike {
+  0% { stroke-dashoffset: 1; opacity: 0; }
+  40% { stroke-dashoffset: 0; opacity: .95; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+
+@keyframes core-hulk-slam {
+  0% { transform: translateY(-8px) scale(.95); }
+  35% { transform: translateY(1px) scale(1.04, .94); }
+  58% { transform: translateY(-2px) scale(.98, 1.02); }
+  100% { transform: none; }
+}
+
+@keyframes core-hulk-wave {
+  0% { transform: scale(.58); opacity: 0; }
+  34% { opacity: .9; }
+  100% { transform: scale(1.04); opacity: 0; }
+}
+
+@keyframes core-widow-light {
+  0%, 100% { opacity: 0; }
+  46%, 62% { opacity: .82; }
+}
+
+@keyframes core-widow-sweep-upper {
+  0%, 100% { transform: translate(16px, -18px); }
+  46%, 62% { transform: translate(-2px, 3px); }
+}
+
+@keyframes core-widow-sweep-lower {
+  0%, 100% { transform: translate(-16px, 18px); }
+  46%, 62% { transform: translate(2px, -3px); }
+}
+
+@keyframes core-hawkeye-acquire {
+  0% { transform: scale(1.13); opacity: .35; }
+  46% { transform: scale(.95); opacity: .85; }
+  100% { transform: none; opacity: 1; }
+}
+
+@keyframes core-hawkeye-release {
+  0% { transform: translateX(-30px); opacity: 0; }
+  35% { opacity: 1; }
+  68% { transform: translateX(3px); }
+  100% { transform: none; }
+}
+
+@keyframes core-avengers-assemble-ring {
+  0% { transform: scale(.86) rotate(-21deg); }
+  100% { transform: none; }
+}
+
+@keyframes core-avengers-assemble-letter {
+  0% { transform: translate(-7px, 7px); }
+  100% { transform: none; }
+}
+
+@keyframes core-avengers-signal {
+  0%, 100% { opacity: 0; }
+  36% { opacity: .92; }
+}

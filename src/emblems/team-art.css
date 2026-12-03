@@ -1,0 +1,153 @@
+.marvel-emblem[data-animated="true"][data-emblem="ant-man"] .team-ant-helmet {
+  transform-origin: 60px 61px;
+  animation: team-pym-compression 1.2s cubic-bezier(.35, .04, .25, 1) both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="ant-man"] .team-pym-pulse {
+  transform-origin: 60px 60px;
+  animation: team-pulse-scale 1.35s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="ant-man"] .team-ant-lenses {
+  animation: team-ant-lenses .8s .22s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="fantastic-four"] .team-four-orbit {
+  transform-origin: 60px 60px;
+  animation: team-four-flight 1.5s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="fantastic-four"] .team-four-numeral {
+  transform-origin: 60px 60px;
+  animation: team-four-materialize 1s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="x-men"] .team-x-axis-a {
+  transform-origin: 60px 60px;
+  animation: team-x-join-a .88s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="x-men"] .team-x-axis-b {
+  transform-origin: 60px 60px;
+  animation: team-x-join-b .88s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="x-men"] .team-cerebro {
+  transform-origin: 60px 60px;
+  animation: team-cerebro-scan 1.35s .15s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="deadpool"] .team-deadpool-head {
+  transform-origin: 60px 60px;
+  animation: team-deadpool-tilt 1.22s ease-in-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="deadpool"] .team-deadpool-eyes {
+  transform-origin: 60px 64px;
+  animation: team-deadpool-blink 1.22s ease-in-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="wolverine"] .team-adamantium {
+  animation: team-adamantium-extend 1.35s cubic-bezier(.19, .65, .29, 1) both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="doctor-doom"] .team-doom-glint {
+  animation: team-doom-reveal 1.45s ease-in-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="guardians-of-the-galaxy"] .team-guardians-flare {
+  stroke-dasharray: .13 1;
+  animation: team-guardians-warp 1.2s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="guardians-of-the-galaxy"] .team-guardians-crest {
+  transform-origin: 60px 60px;
+  animation: team-guardians-rebound 1.2s ease-out both;
+}
+
+@keyframes team-pym-compression {
+  0%, 100% { transform: scale(1); }
+  32% { transform: scale(.72, .6); }
+  62% { transform: scale(1.02, 1.07); }
+  83% { transform: scale(.98); }
+}
+
+@keyframes team-pulse-scale {
+  0%, 100% { opacity: 0; transform: scale(1); }
+  30% { opacity: .9; transform: scale(.74); }
+  63% { opacity: .75; transform: scale(1.02); }
+}
+
+@keyframes team-ant-lenses {
+  0%, 100% { fill: #d83d34; }
+  52% { fill: #ff9579; }
+}
+
+@keyframes team-four-flight {
+  0% { transform: rotate(-95deg); stroke-dasharray: .06 1; opacity: 0; }
+  25% { opacity: 1; }
+  77% { opacity: .86; }
+  100% { transform: rotate(145deg); stroke-dasharray: 1 0; opacity: 0; }
+}
+
+@keyframes team-four-materialize {
+  0%, 100% { transform: scale(1); }
+  33% { transform: scale(.74, .86); }
+  72% { transform: scale(1.07); }
+}
+
+@keyframes team-x-join-a {
+  0% { transform: translate(-8px, -8px) rotate(-17deg); }
+  69% { transform: translate(2px, 2px); }
+  100% { transform: none; }
+}
+
+@keyframes team-x-join-b {
+  0% { transform: translate(8px, -8px) rotate(17deg); }
+  69% { transform: translate(-2px, 2px); }
+  100% { transform: none; }
+}
+
+@keyframes team-cerebro-scan {
+  0% { transform: rotate(-65deg) scale(.78); opacity: 0; }
+  22% { opacity: .9; }
+  72% { opacity: .76; }
+  100% { transform: rotate(120deg) scale(1.02); opacity: 0; }
+}
+
+@keyframes team-deadpool-tilt {
+  0%, 100% { transform: rotate(0deg); }
+  48%, 61% { transform: rotate(-11deg); }
+}
+
+@keyframes team-deadpool-blink {
+  0%, 44%, 68%, 100% { transform: scaleY(1); }
+  55% { transform: scaleY(.23); }
+}
+
+@keyframes team-adamantium-extend {
+  0% { stroke-dasharray: 0 1; opacity: 0; }
+  19% { opacity: 1; }
+  42%, 73% { stroke-dasharray: 1 0; opacity: 1; }
+  100% { stroke-dasharray: 0 1; opacity: 0; }
+}
+
+@keyframes team-doom-reveal {
+  0% { transform: translateX(-12px); opacity: 0; }
+  18% { opacity: .8; }
+  76% { opacity: .86; }
+  100% { transform: translateX(88px); opacity: 0; }
+}
+
+@keyframes team-guardians-warp {
+  0% { stroke-dashoffset: .15; opacity: 0; }
+  23% { opacity: .88; }
+  62% { opacity: .72; }
+  100% { stroke-dashoffset: -1; opacity: 0; }
+}
+
+@keyframes team-guardians-rebound {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scale(.93); }
+  58% { transform: scale(1.035); }
+}

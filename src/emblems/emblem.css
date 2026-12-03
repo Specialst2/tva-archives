@@ -1,0 +1,57 @@
+.marvel-emblem {
+  display: block;
+  flex: none;
+  max-inline-size: 100%;
+  --emblem-ink: #201812;
+  --emblem-paper: #faefd8;
+}
+
+.marvel-emblem.plate-art { block-size: auto; }
+
+.app[data-motion='reduced'] .marvel-emblem,
+.app[data-motion='reduced'] .marvel-emblem * {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marvel-emblem,
+  .marvel-emblem * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.emblem-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .36rem .75rem;
+  margin: .65rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.emblem-strip li {
+  display: flex;
+  align-items: center;
+  gap: .32rem;
+  color: var(--ink);
+  font: 600 .68rem/1.25 var(--font-mono);
+}
+
+.emblem-strip .marvel-emblem {
+  padding: .13rem;
+  background: var(--paper-light);
+  border: 1px solid var(--ink);
+}
+
+.emblem-record-name {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  min-width: 0;
+}
+
+.timeline-emblem {
+  margin-top: .4rem;
+}

@@ -10,6 +10,7 @@ import Home from './modules/Home'
 const Timeline = lazy(() => import('./modules/Timeline'))
 const Records = lazy(() => import('./modules/Records'))
 const Settings = lazy(() => import('./modules/Settings'))
+const EmblemGallery = lazy(() => import('./modules/EmblemGallery'))
 
 const navigation = [
   { path: routes.timeline, label: 'Sacred Timeline' },
@@ -129,6 +130,7 @@ export default function App() {
     if (segments.length === 0) title = 'For All Time. Always.'
     if (segments.length === 1 && nav) title = nav.label
     if (segments.length === 1 && section === 'settings') title = 'System Settings'
+    if (segments.length === 1 && section === 'emblems') title = 'Emblem Gallery'
     if (segments.length === 2 && record) title = 'title' in record ? record.title : record.name
     document.title = `${title} | TVA Archives`
 
@@ -210,6 +212,7 @@ export default function App() {
             <Route path={`${routes.events}/:id?`} element={<Records key="event" kind="event" {...recordProps} />} />
             <Route path={`${routes.universes}/:id?`} element={<Records key="universe" kind="universe" {...recordProps} />} />
             <Route path={routes.settings} element={<Settings preferences={preferences} onChange={setPreferences} onBoot={() => setOpening(true)} />} />
+            <Route path={routes.emblems} element={<EmblemGallery reducedMotion={reducedMotion} />} />
             <Route path="*" element={<MissingPage />} />
           </Routes>
         </Suspense>

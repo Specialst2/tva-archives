@@ -5,6 +5,7 @@ export const routes = {
   events: '/events',
   universes: '/universes',
   settings: '/settings',
+  emblems: '/emblems',
 } as const
 
 export function hrefFor(path: string) {

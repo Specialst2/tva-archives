@@ -1,0 +1,144 @@
+.arcane-effect {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="spider-man"] .arcane-spider-cast,
+.marvel-emblem[data-animated="true"][data-emblem="spider-man"] .arcane-spider-weave {
+  animation: arcane-web-draw 1.35s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="spider-man"] .arcane-spider-weave {
+  animation-delay: .15s;
+}
+
+@keyframes arcane-web-draw {
+  0% { opacity: .95; stroke-dasharray: 0 1; }
+  58% { opacity: .9; stroke-dasharray: 1 0; }
+  100% { opacity: 0; stroke-dasharray: 1 0; }
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="doctor-strange"] .arcane-strange-orbit,
+.marvel-emblem[data-animated="true"][data-emblem="doctor-strange"] .arcane-strange-counter {
+  transform-origin: 60px 60px;
+  animation: arcane-mandala 1.65s cubic-bezier(.2, .64, .3, 1) both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="doctor-strange"] .arcane-strange-counter {
+  --arcane-turn: -93deg;
+  animation-delay: .1s;
+}
+
+@keyframes arcane-mandala {
+  0% { opacity: 0; transform: rotate(0deg) scale(.68); }
+  23% { opacity: .9; }
+  70% { opacity: .82; transform: rotate(var(--arcane-turn, 118deg)) scale(1); }
+  100% { opacity: 0; transform: rotate(var(--arcane-turn, 118deg)) scale(1); }
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="black-panther"] .arcane-panther-charge {
+  animation: arcane-kinetic-charge 1.45s ease-out both;
+}
+
+@keyframes arcane-kinetic-charge {
+  0% { opacity: .2; stroke-dasharray: .07 .93; stroke-dashoffset: 1; }
+  32% { opacity: .85; stroke-dasharray: .24 .76; stroke-dashoffset: .65; }
+  65% { opacity: 1; stroke-dasharray: 1 0; stroke-dashoffset: 0; }
+  100% { opacity: 0; stroke-dasharray: 1 0; stroke-dashoffset: 0; }
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="scarlet-witch"] .arcane-wanda-chaos path {
+  opacity: 0;
+  stroke-dasharray: 0 1;
+  animation: arcane-chaos-filament 1.35s ease-in-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="scarlet-witch"] .arcane-wanda-chaos {
+  opacity: 1;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="scarlet-witch"] .arcane-wanda-chaos path:nth-child(2) {
+  animation-delay: .1s;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="scarlet-witch"] .arcane-wanda-chaos path:nth-child(3) {
+  animation-delay: .2s;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="scarlet-witch"] .arcane-wanda-spark {
+  transform-origin: 60px 93px;
+  animation: arcane-chaos-spark 1.35s ease-out both;
+}
+
+@keyframes arcane-chaos-filament {
+  0% { opacity: .6; stroke-dasharray: 0 1; }
+  45% { opacity: 1; stroke-dasharray: 1 0; }
+  100% { opacity: 0; stroke-dasharray: 1 0; }
+}
+
+@keyframes arcane-chaos-spark {
+  0%, 28% { opacity: 0; transform: scale(.15); }
+  51% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(.8); }
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="vision"] .arcane-vision-scan {
+  animation: arcane-vision-phase 1.45s cubic-bezier(.42, .03, .43, .99) both;
+}
+
+@keyframes arcane-vision-phase {
+  0% { opacity: 0; transform: translateY(-33px) scaleY(.52); }
+  18% { opacity: .82; }
+  76% { opacity: .82; }
+  100% { opacity: 0; transform: translateY(57px) scaleY(1); }
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="loki"] .arcane-loki-echo-left,
+.marvel-emblem[data-animated="true"][data-emblem="loki"] .arcane-loki-echo-right {
+  animation: arcane-temporal-echo 1.48s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="loki"] .arcane-loki-echo-right {
+  translate: 0;
+  --arcane-echo: 5px;
+  animation-delay: .08s;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="loki"] .arcane-loki-shear {
+  animation: arcane-temporal-shear 1.48s ease-out both;
+}
+
+@keyframes arcane-temporal-echo {
+  0% { opacity: 0; translate: 0; }
+  35% { opacity: .84; translate: var(--arcane-echo, -5px) 4px; }
+  63% { opacity: .55; translate: var(--arcane-echo, -5px) -3px; }
+  100% { opacity: 0; translate: 0; }
+}
+
+@keyframes arcane-temporal-shear {
+  0% { opacity: 0; transform: translateY(-10px); }
+  36% { opacity: .75; }
+  100% { opacity: 0; transform: translateY(14px); }
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="captain-marvel"] .arcane-captain-wake {
+  animation: arcane-photon-wake 1.45s ease-out both;
+}
+
+.marvel-emblem[data-animated="true"][data-emblem="captain-marvel"] .arcane-captain-flare {
+  transform-origin: 60px 60px;
+  animation: arcane-photon-flare 1.45s ease-out both;
+}
+
+@keyframes arcane-photon-wake {
+  0% { opacity: 0; transform: translateY(-6px); }
+  30% { opacity: .9; }
+  100% { opacity: 0; transform: translateY(10px); }
+}
+
+@keyframes arcane-photon-flare {
+  0% { opacity: 0; transform: scale(.3); }
+  32% { opacity: .95; transform: scale(1); }
+  82% { opacity: 0; transform: scale(1.18); }
+  100% { opacity: 0; transform: scale(1.18); }
+}
