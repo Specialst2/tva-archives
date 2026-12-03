@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { ArrowDown, ArrowUpRight, Archive, AudioLines, Fingerprint, GitBranch, Globe2, Orbit, Settings2 } from 'lucide-react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
-import { routes } from './routes'
+import { hrefFor, routes } from './routes'
 import { playTerminalTone, preferencesKey, readPreferences } from './preferences'
 import { archiveData } from './data'
 import { version } from '../package.json'
@@ -151,7 +151,7 @@ export default function App() {
             <p className="sidebar-label">Archive index</p>
             <nav aria-label="Archive">
               {navigation.map(({ path, label, icon: Icon }) => (
-                <NavLink key={path} to={path} end={path === '/'} onClick={soundOnNavigation}>
+                <NavLink key={path} to={hrefFor(path)} end={path === '/'} onClick={soundOnNavigation}>
                   <Icon size={17} strokeWidth={1.8} /><span>{label}</span>
                 </NavLink>
               ))}

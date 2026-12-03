@@ -13,7 +13,7 @@ import {
 } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import type { ArchiveData, ArchiveEvent, Character, Chronology, Source, Universe } from '../data/types'
-import { recordPath, routes } from '../routes'
+import { hrefFor, recordPath, routes } from '../routes'
 import './records.css'
 
 type RecordKind = 'event' | 'character' | 'universe'
@@ -443,7 +443,7 @@ function RecordDetail({
 
   return (
     <article className="registry">
-      <Link to={collection.path} className="registry-back">
+      <Link to={hrefFor(collection.path)} className="registry-back">
         <ArrowLeft aria-hidden="true" size={16} /> {collection.title}
       </Link>
       <header className="registry-heading registry-detail-heading">
@@ -500,7 +500,7 @@ export default function Records({ kind, data, revealSpoilers, onRevealSpoilers }
             <p>This identifier does not resolve to a record in the {collection.title}.</p>
           </div>
         </header>
-        <Link to={collection.path} className="registry-back">
+        <Link to={hrefFor(collection.path)} className="registry-back">
           <ArrowLeft aria-hidden="true" size={16} /> Return to {collection.title}
         </Link>
       </div>

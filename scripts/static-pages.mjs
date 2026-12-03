@@ -8,10 +8,11 @@ const env = loadEnv('production', root, '')
 const siteValue = env.VITE_SITE_URL || env.CF_PAGES_URL
 const siteUrl = siteValue ? new URL(siteValue) : null
 if (siteUrl && (!['https:', 'http:'].includes(siteUrl.protocol)
-  || siteUrl.pathname !== '/' || siteUrl.search || siteUrl.hash || siteUrl.username || siteUrl.password)) {
-  throw new Error('VITE_SITE_URL must be a site origin, for example https://your-project.pages.dev.')
+  || siteUrl.search || siteUrl.hash || siteUrl.username || siteUrl.password)) {
+  throw new Error('VITE_SITE_URL must be a public site URL without credentials, a query, or a fragment.')
 }
-const site = siteUrl?.origin ?? ''
+const site = siteUrl ? siteUrl.origin + siteUrl.pathname.replace(/\/+$/, '') : ''
+const directoryRoutes = env.VITE_DIRECTORY_ROUTES === '1'
 const isPagesPreview = env.CF_PAGES === '1' && !env.VITE_SITE_URL
 const html = await readFile(resolve(dist, 'index.html'), 'utf8')
 const defaultDescription = 'Explore the Sacred Timeline, character variants, and alternate realities in an unofficial, source-linked MCU archive.'
@@ -38,10 +39,19 @@ function escape(value) {
   return value.replace(/[&<>"']/g, (symbol) => entity[symbol])
 }
 
+function publicPath(path) {
+  return directoryRoutes && path !== '/' ? `${path}/` : path
+}
+
+function outputFile(path) {
+  if (path === '/') return 'index.html'
+  return directoryRoutes ? `${path.slice(1)}/index.html` : `${path.slice(1)}.html`
+}
+
 async function render(page, file) {
   const title = escape(`${page.name} | TVA Archives`)
   const description = escape(page.description)
-  const address = escape(`${site}${page.path}`)
+  const address = escape(`${site}${publicPath(page.path)}`)
   const additions = [
     `<meta property="og:image" content="${escape(`${site}/assets/archive-social.jpg`)}" />`,
     '<meta property="og:image:width" content="1200" />',
@@ -67,12 +77,12 @@ async function render(page, file) {
 }
 
 await Promise.all(pages.map((page) => render(page,
-  resolve(dist, page.path === '/' ? 'index.html' : `${page.path.slice(1)}.html`))))
+  resolve(dist, outputFile(page.path)))))
 await render({ path: '/404', name: 'Record not found', description: 'No archive record matched this address.', noindex: true }, resolve(dist, '404.html'))
 
 if (site && !isPagesPreview) {
   const urls = pages.filter((page) => !page.noindex)
-    .map((page) => `  <url><loc>${escape(`${site}${page.path}`)}</loc></url>`)
+    .map((page) => `  <url><loc>${escape(`${site}${publicPath(page.path)}`)}</loc></url>`)
   await writeFile(resolve(dist, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 }

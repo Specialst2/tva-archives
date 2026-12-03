@@ -30,6 +30,10 @@ npm test
 
 The build runs dataset validation before bundling. Playwright checks the built site on desktop Chromium and with a mobile viewport.
 
+## GitHub Pages
+
+[Open TVA Archives](https://specialst2.github.io/tva-archives/). The [GitHub Pages workflow](.github/workflows/pages.yml) builds and deploys commits on `main`. The workflow reads the public URL from the repository's Pages settings and generates the static directory pages used by direct record links.
+
 ## Cloudflare Pages
 
 Set the build command to `npm run build` and the output directory to `dist`. Use a compatible Node.js version and set `VITE_SITE_URL` to the public HTTPS origin in the production environment. Leave it unset in Cloudflare preview environments so previews are excluded from indexing. The production origin enables absolute social image links, canonical URLs, and a sitemap. See the [Cloudflare Pages build reference](https://developers.cloudflare.com/pages/configuration/build-configuration/) and [static HTML serving rules](https://developers.cloudflare.com/pages/configuration/serving-pages/).

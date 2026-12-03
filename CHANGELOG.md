@@ -4,6 +4,10 @@ This file records user-visible updates, archive corrections, and changes that af
 
 ## [Unreleased]
 
+### Added
+
+- GitHub Pages deployment from `main`, with direct links and sharing metadata for archive records under the project URL.
+
 ## [0.1.0-alpha] - 2026-12-04
 
 ### Added

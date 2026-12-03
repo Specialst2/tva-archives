@@ -6,8 +6,12 @@ export const routes = {
   settings: '/settings',
 } as const
 
+export function hrefFor(path: string) {
+  return import.meta.env.VITE_DIRECTORY_ROUTES === '1' && path !== '/' ? `${path}/` : path
+}
+
 export const recordPath = {
-  event: (id: string) => `${routes.events}/${id}`,
-  character: (id: string) => `${routes.variants}/${id}`,
-  universe: (id: string) => `${routes.universes}/${id}`,
+  event: (id: string) => hrefFor(`${routes.events}/${id}`),
+  character: (id: string) => hrefFor(`${routes.variants}/${id}`),
+  universe: (id: string) => hrefFor(`${routes.universes}/${id}`),
 }
