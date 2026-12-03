@@ -1,0 +1,172 @@
+[
+  {
+    "id": "first-avenger",
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "source": {
+      "title": "Captain America: The First Avenger",
+      "url": "https://www.disneyplus.com/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "captain-marvel",
+    "title": "Captain Marvel",
+    "year": 2019,
+    "source": {
+      "title": "Captain Marvel",
+      "url": "https://movies.disney.com/captain-marvel",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "iron-man",
+    "title": "Iron Man",
+    "year": 2008,
+    "source": {
+      "title": "Iron Man",
+      "url": "https://www.disneyplus.com/browse/entity-0c520152-b81f-4c20-9310-003debd1947e",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "avengers",
+    "title": "The Avengers",
+    "year": 2012,
+    "source": {
+      "title": "The Avengers",
+      "url": "https://www.disneyplus.com/browse/entity-d2ab699b-67da-4906-a7a4-5bc542c953cf",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "winter-soldier",
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "source": {
+      "title": "Captain America: The Winter Soldier",
+      "url": "https://movies.disney.com/captain-america-the-winter-soldier",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "guardians",
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "source": {
+      "title": "Guardians of the Galaxy",
+      "url": "https://movies.disney.com/marvels-guardians-of-the-galaxy",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "age-of-ultron",
+    "title": "Avengers: Age of Ultron",
+    "year": 2015,
+    "source": {
+      "title": "Avengers: Age of Ultron",
+      "url": "https://movies.disney.com/marvels-avengers-age-of-ultron",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "civil-war",
+    "title": "Captain America: Civil War",
+    "year": 2016,
+    "source": {
+      "title": "Captain America: Civil War",
+      "url": "https://movies.disney.com/captain-america-civil-war",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "ragnarok",
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "source": {
+      "title": "Thor: Ragnarok",
+      "url": "https://movies.disney.com/thor-ragnarok",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "infinity-war",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "source": {
+      "title": "Avengers: Infinity War",
+      "url": "https://movies.disney.com/avengers-infinity-war",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "endgame",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "source": {
+      "title": "Avengers: Endgame",
+      "url": "https://movies.disney.com/avengers-endgame",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "wandavision",
+    "title": "WandaVision",
+    "year": 2021,
+    "source": {
+      "title": "WandaVision",
+      "url": "https://press.disneyplus.com/media-kits/wandavision",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "loki-1",
+    "title": "Loki · Season 1",
+    "year": 2021,
+    "source": {
+      "title": "Loki · Season 1",
+      "url": "https://press.disneyplus.com/media-kits/loki",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "what-if-1",
+    "title": "What If…? · Season 1",
+    "year": 2021,
+    "source": {
+      "title": "What If…? · Season 1",
+      "url": "https://press.disneyplus.com/disney-plus/what-if/captain-carter-were-the-first-avenger",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "multiverse-of-madness",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "source": {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "guardians-3",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "source": {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "url": "https://movies.disney.com/guardians-of-the-galaxy-vol-3",
+      "note": "Official Disney production page for this film or season."
+    }
+  },
+  {
+    "id": "loki-2",
+    "title": "Loki · Season 2",
+    "year": 2023,
+    "source": {
+      "title": "Loki · Season 2",
+      "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+      "note": "Official Disney production page for this film or season."
+    }
+  }
+]

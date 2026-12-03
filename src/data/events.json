@@ -1,0 +1,831 @@
+[
+  {
+    "id": "victor-timely-at-worlds-fair",
+    "title": "Victor Timely at the World’s Fair",
+    "summary": "A prototype Loom draws the attention of several visitors to the Chicago fair.",
+    "description": "In a branch shaped by the delivery of a TVA handbook to a young Victor Timely in 1868, the adult inventor demonstrates his prototype at the World’s Columbian Exposition. Loki and Mobius seek his help with the TVA’s failing equipment.",
+    "dateLabel": "1893",
+    "year": 1893,
+    "chronology": "confirmed",
+    "universeId": "victor-timely-branch",
+    "characterIds": [
+      "victor-timely",
+      "mobius",
+      "loki-variant",
+      "sylvie"
+    ],
+    "productionIds": [
+      "loki-2"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "Episode 3, “1893.” The opening labels 1868 as Sacred Timeline and the fair in 1893 as a branched timeline."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "project-rebirth",
+    "title": "Project Rebirth",
+    "summary": "Steve Rogers volunteers for a wartime experiment.",
+    "description": "Dr. Abraham Erskine selects Steve Rogers for Project Rebirth. Steve receives the Super-Soldier Serum, becoming the only recipient of Erskine’s completed procedure before a HYDRA agent kills him.",
+    "dateLabel": "1943",
+    "year": 1943,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "steve-rogers"
+    ],
+    "productionIds": [
+      "first-avenger"
+    ],
+    "sources": [
+      {
+        "title": "Captain America: The First Avenger",
+        "url": "https://www.disneyplus.com/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614",
+        "note": "The Brooklyn laboratory sequence shows Erskine’s procedure and the attack that follows."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 1940s chronology places Project Rebirth in 1943."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "captain-carter-takes-the-serum",
+    "title": "Peggy Carter Takes the Serum",
+    "summary": "An interruption to Project Rebirth changes the identity of its first super soldier.",
+    "description": "Peggy stays in the laboratory during a HYDRA attack. With Steve injured, she undergoes the procedure herself and becomes Captain Carter. The branch diverges from the Project Rebirth depicted in The First Avenger.",
+    "dateLabel": "1943",
+    "year": 1943,
+    "chronology": "confirmed",
+    "universeId": "captain-carter-branch",
+    "characterIds": [
+      "peggy-carter-variant"
+    ],
+    "productionIds": [
+      "what-if-1"
+    ],
+    "sources": [
+      {
+        "title": "What If…? · Season 1",
+        "url": "https://press.disneyplus.com/disney-plus/what-if/captain-carter-were-the-first-avenger",
+        "note": "Season 1, episode 1. The Watcher identifies Peggy’s decision to stay as the moment of divergence; the laboratory attack follows."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 1943 placement is inherited from the corresponding Project Rebirth in the primary chronology."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "carol-danvers-returns-to-earth",
+    "title": "Carol Danvers Returns to Earth",
+    "summary": "A Kree operative lands on Earth and begins to investigate her past.",
+    "description": "After a Skrull ambush, Carol crashes through a video store in Los Angeles. Working with Nick Fury and reconnecting with Maria Rambeau, she learns she was a U.S. Air Force pilot and questions what the Kree told her about the war.",
+    "dateLabel": "1995",
+    "year": 1995,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "carol-danvers"
+    ],
+    "productionIds": [
+      "captain-marvel"
+    ],
+    "sources": [
+      {
+        "title": "Captain Marvel",
+        "url": "https://movies.disney.com/captain-marvel",
+        "note": "Carol’s arrival at the video store and the later reunion with Maria Rambeau establish the sequence."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 1990s chronology places Carol’s return to Earth in 1995."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "iron-man-revealed",
+    "title": "Iron Man Goes Public",
+    "summary": "Tony Stark addresses the press after an incident at Stark Industries.",
+    "description": "After escaping captivity in a suit he built with Ho Yinsen, Stark develops new armor and stops Obadiah Stane. At the ensuing press conference, he sets aside the cover story and identifies himself as Iron Man.",
+    "dateLabel": "2008",
+    "year": 2008,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "tony-stark"
+    ],
+    "productionIds": [
+      "iron-man"
+    ],
+    "sources": [
+      {
+        "title": "Iron Man",
+        "url": "https://www.disneyplus.com/browse/entity-0c520152-b81f-4c20-9310-003debd1947e",
+        "note": "The ending press conference confirms Stark’s public admission."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The book places the first Iron Man film’s central story in 2008."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "battle-of-new-york",
+    "title": "Battle of New York",
+    "summary": "The Avengers assemble against a Chitauri invasion in Manhattan.",
+    "description": "Loki’s forces open a portal above Stark Tower. The Avengers defend Manhattan while Tony Stark redirects a nuclear missile through the portal and Natasha Romanoff uses Loki’s scepter to close it.",
+    "dateLabel": "2012",
+    "year": 2012,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "bruce-banner",
+      "natasha-romanoff",
+      "loki"
+    ],
+    "productionIds": [
+      "avengers",
+      "endgame"
+    ],
+    "sources": [
+      {
+        "title": "The Avengers",
+        "url": "https://www.disneyplus.com/browse/entity-d2ab699b-67da-4906-a7a4-5bc542c953cf",
+        "note": "The final act shows the invasion, the missile interception, and the closing of the portal."
+      },
+      {
+        "title": "Avengers: Endgame — published screenplay",
+        "url": "https://disneystudiosawards.s3.amazonaws.com/avengers-endgame/Avengers_Endgame.pdf",
+        "note": "The Time Heist’s return to this battle is explicitly dated New York, 2012, on page 57."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "loki-escapes-with-tesseract",
+    "title": "Loki Escapes with the Tesseract",
+    "summary": "The Time Heist disrupts the aftermath of the Battle of New York.",
+    "description": "In the altered aftermath of the battle, the Tesseract slides within reach of the captive Loki. He takes it and escapes to the Gobi Desert, where TVA agents intercept him.",
+    "dateLabel": "2012",
+    "year": 2012,
+    "chronology": "confirmed",
+    "universeId": "new-york-2012-branch",
+    "characterIds": [
+      "loki-variant",
+      "tony-stark",
+      "steve-rogers"
+    ],
+    "productionIds": [
+      "endgame",
+      "loki-1"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The Time Heist’s New York scenes show Loki taking the Tesseract during the lobby commotion."
+      },
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 1, “Glorious Purpose,” follows the escape into the Gobi Desert and the TVA arrest."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "shield-falls",
+    "title": "The Fall of S.H.I.E.L.D.",
+    "summary": "Project Insight exposes a conspiracy inside S.H.I.E.L.D.",
+    "description": "Steve Rogers, Natasha Romanoff, and their allies expose HYDRA’s infiltration of S.H.I.E.L.D. They foil Project Insight, which would have used armed Helicarriers to kill people the organization identified as threats. Natasha publishes classified records revealing both organizations.",
+    "dateLabel": "2014",
+    "year": 2014,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "steve-rogers",
+      "natasha-romanoff"
+    ],
+    "productionIds": [
+      "winter-soldier"
+    ],
+    "sources": [
+      {
+        "title": "Captain America: The Winter Soldier",
+        "url": "https://movies.disney.com/captain-america-the-winter-soldier",
+        "note": "The Triskelion confrontation shows the Helicarriers being disabled and Natasha releasing the records."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 2014 chronology places the fall of S.H.I.E.L.D. before the Avengers’ fight against Ultron."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "defense-of-xandar",
+    "title": "Defense of Xandar",
+    "summary": "Ronan carries the Power Stone to the Nova Corps capital.",
+    "description": "Ronan the Accuser attacks Xandar with the Power Stone. The Guardians hold the Stone together, survive its energy long enough to destroy Ronan, and leave it in Nova Corps custody.",
+    "dateLabel": "2014",
+    "year": 2014,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "gamora"
+    ],
+    "productionIds": [
+      "guardians"
+    ],
+    "sources": [
+      {
+        "title": "Guardians of the Galaxy",
+        "url": "https://movies.disney.com/marvels-guardians-of-the-galaxy",
+        "note": "The final confrontation on Xandar shows the team sharing the Stone’s energy and its transfer to the Nova Corps."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 2014 chronology places the original Guardians’ formation and the Xandar attack in the same year."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "thanos-intercepts-the-time-heist",
+    "title": "Thanos Intercepts the Time Heist",
+    "summary": "A complication on Morag exposes the Avengers’ operation to Thanos.",
+    "description": "Future Nebula’s cybernetics connect to her 2014 counterpart. Thanos sees evidence of his own future, captures the visiting Nebula, and sends her counterpart to the Avengers’ present. This branch’s Gamora subsequently reaches that future as well.",
+    "dateLabel": "2014",
+    "year": 2014,
+    "chronology": "confirmed",
+    "universeId": "morag-2014-branch",
+    "characterIds": [
+      "thanos-variant",
+      "gamora-variant"
+    ],
+    "productionIds": [
+      "endgame"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The Morag and Sanctuary II scenes show the linked implants and the substitution."
+      },
+      {
+        "title": "Avengers: Endgame — published screenplay",
+        "url": "https://disneystudiosawards.s3.amazonaws.com/avengers-endgame/Avengers_Endgame.pdf",
+        "note": "The screenplay dates the Morag arrival to 2014 on page 62. The later Sanctuary II sequence shows Thanos watching the visitors’ plans."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "destruction-of-sokovia",
+    "title": "The Destruction of Sokovia",
+    "summary": "Ultron turns a Sokovian city into an extinction threat.",
+    "description": "Ultron lifts the city of Novi Grad and plans to drop it back to Earth. The Avengers evacuate civilians and break up the airborne city before it can strike intact. The deaths and destruction later help drive the push for international oversight.",
+    "dateLabel": "2015",
+    "year": 2015,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "tony-stark",
+      "steve-rogers",
+      "bruce-banner",
+      "natasha-romanoff",
+      "thor",
+      "wanda-maximoff"
+    ],
+    "productionIds": [
+      "age-of-ultron",
+      "civil-war"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Age of Ultron",
+        "url": "https://movies.disney.com/marvels-avengers-age-of-ultron",
+        "note": "The final act depicts the evacuation and destruction of the airborne city."
+      },
+      {
+        "title": "Captain America: Civil War",
+        "url": "https://movies.disney.com/captain-america-civil-war",
+        "note": "Ross invokes Sokovia when he presents the international oversight agreement."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 2015 chronology places Ultron’s attack in Sokovia in that year."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "sokovia-accords",
+    "title": "The Sokovia Accords",
+    "summary": "A proposal for international oversight splits the Avengers.",
+    "description": "Following civilian deaths during an Avengers operation in Lagos, Secretary Ross presents the Sokovia Accords. Tony Stark supports oversight and Steve Rogers objects to surrendering the team’s judgment to an international panel.",
+    "dateLabel": "2016",
+    "year": 2016,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "tony-stark",
+      "steve-rogers",
+      "natasha-romanoff",
+      "wanda-maximoff"
+    ],
+    "productionIds": [
+      "civil-war"
+    ],
+    "sources": [
+      {
+        "title": "Captain America: Civil War",
+        "url": "https://movies.disney.com/captain-america-civil-war",
+        "note": "Ross’s briefing and the subsequent debates establish the terms and opposing positions."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 2016 chronology places the Sokovia Accords after the Lagos incident."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "airport-confrontation",
+    "title": "Leipzig Airport Confrontation",
+    "summary": "Two groups of Avengers clash at Leipzig/Halle Airport.",
+    "description": "Steve and his allies try to leave Germany to investigate Zemo’s plan. Tony’s group confronts them under the Accords. Natasha ultimately allows Steve and Bucky to escape, while the authorities detain several of Steve’s allies.",
+    "dateLabel": "2016",
+    "year": 2016,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "tony-stark",
+      "steve-rogers",
+      "natasha-romanoff",
+      "wanda-maximoff"
+    ],
+    "productionIds": [
+      "civil-war"
+    ],
+    "sources": [
+      {
+        "title": "Captain America: Civil War",
+        "url": "https://movies.disney.com/captain-america-civil-war",
+        "note": "The airport battle and its aftermath show the attempted departure, Natasha’s decision, and the arrests."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The confrontation is part of the 2016 civil war between the Avengers."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "ragnarok",
+    "title": "Ragnarok",
+    "summary": "Hela’s return forces Asgard’s defenders to choose what they can save.",
+    "description": "Thor realizes Hela’s power draws on Asgard. Loki restores Surtur with the Eternal Flame, setting Ragnarok in motion. As the realm falls, Thor and his allies evacuate survivors aboard the Statesman.",
+    "dateLabel": "2017",
+    "year": 2017,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "thor",
+      "loki",
+      "bruce-banner"
+    ],
+    "productionIds": [
+      "ragnarok"
+    ],
+    "sources": [
+      {
+        "title": "Thor: Ragnarok",
+        "url": "https://movies.disney.com/thor-ragnarok",
+        "note": "The final act shows the evacuation ship and Surtur destroying Asgard."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 2017 chronology places Ragnarok before the 2018 attack on the Statesman."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "attack-on-the-statesman",
+    "title": "Attack on the Statesman",
+    "summary": "Thanos intercepts an Asgardian refugee ship.",
+    "description": "Thanos attacks the Statesman for the Tesseract and takes the Space Stone. Heimdall sends the Hulk to Earth before Thanos kills him. Loki attempts to stab Thanos and is killed.",
+    "dateLabel": "2018",
+    "year": 2018,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "thor",
+      "loki",
+      "bruce-banner",
+      "thanos"
+    ],
+    "productionIds": [
+      "infinity-war"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Infinity War",
+        "url": "https://movies.disney.com/avengers-infinity-war",
+        "note": "The film opens aboard the Statesman and shows Heimdall sending the Hulk away and Loki’s death."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The attack opens the Infinity War events in 2018."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "battle-of-wakanda",
+    "title": "Battle of Wakanda",
+    "summary": "Wakanda defends Vision from Thanos’s forces.",
+    "description": "Shuri works to separate Vision from the Mind Stone while Wakanda and the Avengers defend the shield perimeter. Thanos arrives after securing the other Stones, ending the defense of the Mind Stone.",
+    "dateLabel": "2018",
+    "year": 2018,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "steve-rogers",
+      "thor",
+      "bruce-banner",
+      "natasha-romanoff",
+      "wanda-maximoff",
+      "thanos"
+    ],
+    "productionIds": [
+      "infinity-war"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Infinity War",
+        "url": "https://movies.disney.com/avengers-infinity-war",
+        "note": "The Wakanda battle and Shuri’s lab scenes show the defense and the attempt to remove the Mind Stone."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 2018 chronology places the battle immediately before the Snap."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "the-snap",
+    "title": "The Snap",
+    "summary": "Thanos uses the completed Infinity Gauntlet.",
+    "description": "Thanos adds the Mind Stone to the Gauntlet and snaps his fingers. Half of all life vanishes, leaving the survivors to live through the ensuing five-year gap. This is the disappearance; Bruce Banner’s reversal is recorded under the Blip.",
+    "dateLabel": "2018",
+    "year": 2018,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "thanos",
+      "thor",
+      "steve-rogers",
+      "natasha-romanoff",
+      "bruce-banner",
+      "wanda-maximoff"
+    ],
+    "productionIds": [
+      "infinity-war",
+      "endgame"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Infinity War",
+        "url": "https://movies.disney.com/avengers-infinity-war",
+        "note": "The climax shows Thanos completing the Gauntlet and the immediate disappearances."
+      },
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The official synopsis describes the scale of the loss; the film jumps forward five years after the survivors confront Thanos."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The book situates Thanos’s Snap in 2018."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "time-heist",
+    "title": "The Time Heist",
+    "summary": "The surviving Avengers attempt to retrieve the Infinity Stones from earlier eras.",
+    "description": "After Scott Lang returns from the Quantum Realm, the survivors develop a way to visit different points in time. They split into teams to recover the Stones, with the 2012 and 2014 divergences catalogued in their own branch records.",
+    "dateLabel": "2023",
+    "year": 2023,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "tony-stark",
+      "steve-rogers",
+      "natasha-romanoff",
+      "bruce-banner",
+      "thor"
+    ],
+    "productionIds": [
+      "endgame"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The recovered suits, compound briefing, and departures show the Avengers planning and launching the operation."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 2023 chronology places the Time Heist after the five-year jump."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "the-blip",
+    "title": "The Blip",
+    "summary": "Bruce Banner uses the recovered Stones to reverse the disappearances.",
+    "description": "Bruce Banner snaps with the Avengers’ gauntlet, bringing back those Thanos erased five years earlier. The archive uses “the Blip” for this return. Some MCU dialogue also uses the term for the wider period of disappearance.",
+    "dateLabel": "2023",
+    "year": 2023,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "bruce-banner",
+      "tony-stark",
+      "steve-rogers",
+      "thor"
+    ],
+    "productionIds": [
+      "endgame",
+      "wandavision"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "Banner uses the gauntlet, and Clint’s phone receives a call from his restored wife, Laura."
+      },
+      {
+        "title": "Avengers: Endgame — published screenplay",
+        "url": "https://disneystudiosawards.s3.amazonaws.com/avengers-endgame/Avengers_Endgame.pdf",
+        "note": "Page 112 connects Banner’s snap to Clint receiving Laura’s call."
+      },
+      {
+        "title": "WandaVision",
+        "url": "https://press.disneyplus.com/media-kits/wandavision",
+        "note": "Episode 4 depicts Monica Rambeau reappearing in a hospital during the mass return."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The 2023 chronology places Banner’s reversal immediately before the final battle."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "battle-of-earth",
+    "title": "Battle of Earth",
+    "summary": "An alternate Thanos attacks the Avengers compound.",
+    "description": "The 2014 Thanos and his forces arrive after Banner restores the vanished. Restored heroes and their allies join the fight through portals. Tony Stark takes the Stones, uses them to defeat Thanos and his army, and dies from the effort.",
+    "dateLabel": "2023",
+    "year": 2023,
+    "chronology": "confirmed",
+    "universeId": "earth-616",
+    "characterIds": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "bruce-banner",
+      "wanda-maximoff",
+      "stephen-strange",
+      "carol-danvers",
+      "thanos-variant",
+      "gamora-variant"
+    ],
+    "productionIds": [
+      "endgame"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The final act shows the compound attack, the allied portals, and Stark’s use of the gauntlet."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The battle follows Banner’s 2023 snap."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "westview-anomaly",
+    "title": "Westview Anomaly",
+    "summary": "A town in New Jersey falls inside an unexplained boundary.",
+    "description": "Following the loss of Vision, Wanda creates a reality that transforms Westview into a succession of sitcom worlds. Residents are forced to play assigned parts. The plot places the investigation shortly after the Blip; the axis position gives an approximate calendar placement.",
+    "dateLabel": "Post-Blip · circa 2023",
+    "year": 2023,
+    "chronology": "uncertain",
+    "universeId": "earth-616",
+    "characterIds": [
+      "wanda-maximoff"
+    ],
+    "productionIds": [
+      "wandavision"
+    ],
+    "sources": [
+      {
+        "title": "WandaVision",
+        "url": "https://press.disneyplus.com/media-kits/wandavision",
+        "note": "Episode 4 places Monica’s assignment weeks after she returns. Episodes 8 and 9 explain the creation and end of the anomaly."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The archive places the Westview events in the first post-Blip period. The plotted position is year-level only."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "earth-838-illuminati-encounter",
+    "title": "Earth-838 Illuminati Encounter",
+    "summary": "Visitors to a parallel Earth are brought before its Illuminati.",
+    "description": "Stephen Strange and America Chavez reach Earth-838. The Illuminati detain them, while the Scarlet Witch dreamwalks into this world’s Wanda. The film supplies the reality’s designation; the archive has no supported local calendar date.",
+    "dateLabel": "Local calendar date unknown",
+    "year": null,
+    "chronology": "uncertain",
+    "universeId": "earth-838",
+    "characterIds": [
+      "stephen-strange",
+      "wanda-maximoff",
+      "wanda-838"
+    ],
+    "productionIds": [
+      "multiverse-of-madness"
+    ],
+    "sources": [
+      {
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+        "note": "Christine Palmer identifies the universe as Earth-838; the later confrontation shows the Scarlet Witch dreamwalking."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "loki-tva-intake",
+    "title": "Loki’s TVA Intake",
+    "summary": "The TVA processes a detainee from the altered New York timeline.",
+    "description": "After the Gobi Desert arrest, the TVA brings Loki to its headquarters for trial. Mobius intervenes and offers him a role in the investigation of a variant attacking TVA teams.",
+    "dateLabel": "Outside calendar time",
+    "year": null,
+    "chronology": "outside-time",
+    "universeId": "tva",
+    "characterIds": [
+      "loki-variant",
+      "mobius"
+    ],
+    "productionIds": [
+      "loki-1"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 1, “Glorious Purpose,” covers intake, trial, the interview with Mobius, and the offer."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "loki-variants-in-the-void",
+    "title": "Loki Variants in the Void",
+    "summary": "The TVA’s pruning process sends people and objects to the Void.",
+    "description": "Loki wakes in the Void after being pruned and meets several other versions of himself. Classic Loki distracts Alioth with an illusion, giving Loki and Sylvie an opening to enchant it and reach the Citadel.",
+    "dateLabel": "Outside calendar time",
+    "year": null,
+    "chronology": "outside-time",
+    "universeId": "the-void",
+    "characterIds": [
+      "loki-variant",
+      "sylvie",
+      "classic-loki"
+    ],
+    "productionIds": [
+      "loki-1"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 5, “Journey Into Mystery,” follows Loki’s arrival and the encounter with Alioth."
+      },
+      {
+        "title": "D23’s Loki Easter eggs guide",
+        "url": "https://d23.com/the-loki-series-is-filled-with-glorious-easter-eggs/",
+        "note": "Official Disney companion feature for the Loki variants and settings."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "he-who-remains-falls",
+    "title": "Confrontation at the Citadel",
+    "summary": "Loki and Sylvie meet the architect of the TVA’s system.",
+    "description": "He Who Remains offers Loki and Sylvie control of the TVA and warns about his variants. Sylvie sends Loki back to the TVA and kills He Who Remains. The episode shows timelines branching beyond the TVA’s previous limits.",
+    "dateLabel": "Outside calendar time",
+    "year": null,
+    "chronology": "outside-time",
+    "universeId": "citadel-at-the-end-of-time",
+    "characterIds": [
+      "loki-variant",
+      "sylvie",
+      "he-who-remains"
+    ],
+    "productionIds": [
+      "loki-1",
+      "loki-2"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 6, “For All Time. Always.,” shows the encounter, the offer, and the branching."
+      },
+      {
+        "title": "Disney interview with Loki executive producer Kevin Wright",
+        "url": "https://thewaltdisneycompany.com/news/loki-premiere-disney-marvel-studios/",
+        "note": "Disney frames Season 2 around the consequences of the first season’s ending."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "temporal-loom-crisis",
+    "title": "The Temporal Loom Crisis",
+    "summary": "The Temporal Loom reaches its limit.",
+    "description": "Loki learns that the Loom preserves the Sacred Timeline by destroying other branches when overloaded. He breaks the Loom, revives the failing branches, and gathers them into a living tree of timelines at the End of Time.",
+    "dateLabel": "Outside calendar time",
+    "year": null,
+    "chronology": "outside-time",
+    "universeId": "citadel-at-the-end-of-time",
+    "characterIds": [
+      "loki-variant",
+      "sylvie",
+      "he-who-remains",
+      "mobius",
+      "victor-timely"
+    ],
+    "productionIds": [
+      "loki-2"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "Episode 6, “Glorious Purpose,” shows the Loom’s purpose and Loki’s decision."
+      },
+      {
+        "title": "Loki Becomes the God of Stories · Marvel Entertainment",
+        "url": "https://www.youtube.com/watch?v=4J2PioYS6uE",
+        "note": "Official Marvel feature depicting Loki holding the living branches together."
+      }
+    ],
+    "spoiler": true
+  }
+]

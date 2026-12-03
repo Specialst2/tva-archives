@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a problem with the archive terminal.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version and browser
+      placeholder: Alpha 0.1, Chromium
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the page or record URL and any settings involved.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed and expected behavior
+    validations:
+      required: true

@@ -1,0 +1,337 @@
+[
+  {
+    "id": "earth-616",
+    "name": "Sacred Timeline",
+    "designation": "Earth-616",
+    "designationType": "official",
+    "kind": "primary",
+    "summary": "The main MCU reality tracked by this archive.",
+    "description": "Earth-616 is the designation used for the main continuity in Multiverse of Madness. The Sacred Timeline is the TVA’s term for the timeline or collection of aligned timelines its original system preserves. This archive uses the main reality as its reference track.",
+    "parentId": null,
+    "branchYear": null,
+    "characterIds": [
+      "steve-rogers",
+      "tony-stark",
+      "carol-danvers",
+      "thor",
+      "bruce-banner",
+      "natasha-romanoff",
+      "wanda-maximoff",
+      "stephen-strange",
+      "loki",
+      "thanos",
+      "gamora",
+      "thanos-variant",
+      "gamora-variant"
+    ],
+    "eventIds": [
+      "project-rebirth",
+      "carol-danvers-returns-to-earth",
+      "iron-man-revealed",
+      "battle-of-new-york",
+      "shield-falls",
+      "defense-of-xandar",
+      "destruction-of-sokovia",
+      "sokovia-accords",
+      "airport-confrontation",
+      "ragnarok",
+      "attack-on-the-statesman",
+      "battle-of-wakanda",
+      "the-snap",
+      "time-heist",
+      "the-blip",
+      "battle-of-earth",
+      "westview-anomaly"
+    ],
+    "productionIds": [
+      "first-avenger",
+      "captain-marvel",
+      "iron-man",
+      "avengers",
+      "endgame",
+      "winter-soldier",
+      "guardians",
+      "age-of-ultron",
+      "civil-war",
+      "ragnarok",
+      "infinity-war",
+      "wandavision"
+    ],
+    "sources": [
+      {
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+        "note": "Earth-838’s Christine Palmer identifies Strange’s reality as Earth-616."
+      },
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 1 introduces the TVA’s Sacred Timeline account; episode 6 complicates that account."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "captain-carter-branch",
+    "name": "Captain Carter Timeline",
+    "designation": "Captain Carter branch",
+    "designationType": "archive-label",
+    "kind": "branch",
+    "summary": "The Project Rebirth branch that produces Captain Carter.",
+    "description": "The Watcher singles out Peggy Carter’s decision to remain in the laboratory as a point of divergence. She takes the serum after Steve is injured. The descriptive label helps distinguish this reality from other on-screen Captain Carter appearances.",
+    "parentId": "earth-616",
+    "branchYear": 1943,
+    "characterIds": [
+      "peggy-carter-variant"
+    ],
+    "eventIds": [
+      "captain-carter-takes-the-serum"
+    ],
+    "productionIds": [
+      "what-if-1"
+    ],
+    "sources": [
+      {
+        "title": "What If…? · Season 1",
+        "url": "https://press.disneyplus.com/disney-plus/what-if/captain-carter-were-the-first-avenger",
+        "note": "Episode 1 depicts Peggy’s choice and its consequences."
+      },
+      {
+        "title": "Marvel Studios: The Marvel Cinematic Universe — An Official Timeline",
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/",
+        "note": "The primary Project Rebirth counterpart provides the 1943 placement."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "new-york-2012-branch",
+    "name": "New York Escape Timeline",
+    "designation": "2012 New York branch",
+    "designationType": "archive-label",
+    "kind": "branch",
+    "summary": "An altered New York aftermath caused by the Avengers’ Time Heist.",
+    "description": "The traveling Avengers arrive during the 2012 Battle of New York. Their attempt to take the Tesseract lets a captive Loki use it to escape. This is the branch associated with the Loki recruited by the TVA.",
+    "parentId": "earth-616",
+    "branchYear": 2012,
+    "characterIds": [
+      "loki-variant",
+      "tony-stark",
+      "steve-rogers"
+    ],
+    "eventIds": [
+      "loki-escapes-with-tesseract"
+    ],
+    "productionIds": [
+      "endgame",
+      "loki-1"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The New York sequence shows how the Tesseract changes hands."
+      },
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 1 follows the divergent Loki to the Gobi Desert and the TVA."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "morag-2014-branch",
+    "name": "Morag Interception Timeline",
+    "designation": "2014 Morag branch",
+    "designationType": "archive-label",
+    "kind": "branch",
+    "summary": "The branch where an earlier Thanos learns of the Time Heist.",
+    "description": "The time travelers reach Morag in 2014 to retrieve the Power Stone. The two Nebulas’ implants connect, allowing that era’s Thanos to learn what will happen and travel into the Avengers’ present.",
+    "parentId": "earth-616",
+    "branchYear": 2014,
+    "characterIds": [
+      "thanos-variant",
+      "gamora-variant"
+    ],
+    "eventIds": [
+      "thanos-intercepts-the-time-heist"
+    ],
+    "productionIds": [
+      "endgame"
+    ],
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The Morag scenes are dated 2014 in the film. The later Sanctuary II scenes depict the resulting intervention."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "victor-timely-branch",
+    "name": "Victor Timely Timeline",
+    "designation": "Victor Timely branch",
+    "designationType": "archive-label",
+    "kind": "branch",
+    "summary": "A Chicago branch connected to a copy of the TVA handbook.",
+    "description": "A young Victor Timely receives the handbook in an opening scene tagged as the Sacred Timeline in 1868. The episode identifies his adult demonstration at the 1893 Chicago World’s Fair as occurring on a branched timeline.",
+    "parentId": "earth-616",
+    "branchYear": 1868,
+    "characterIds": [
+      "victor-timely",
+      "mobius",
+      "loki-variant",
+      "sylvie"
+    ],
+    "eventIds": [
+      "victor-timely-at-worlds-fair"
+    ],
+    "productionIds": [
+      "loki-2"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "Episode 3, “1893,” shows the handbook delivery and labels the 1893 setting as branched."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "earth-838",
+    "name": "Earth-838",
+    "designation": "Earth-838",
+    "designationType": "official",
+    "kind": "branch",
+    "summary": "A parallel Earth with an Illuminati and its own versions of familiar figures.",
+    "description": "Doctor Strange and America Chavez visit this reality. Its Christine Palmer assigns the Earth-838 designation and distinguishes it from Strange’s Earth-616. The film does not identify an origin or divergence date for Earth-838.",
+    "parentId": null,
+    "branchYear": null,
+    "characterIds": [
+      "wanda-838",
+      "stephen-strange",
+      "wanda-maximoff"
+    ],
+    "eventIds": [
+      "earth-838-illuminati-encounter"
+    ],
+    "productionIds": [
+      "multiverse-of-madness"
+    ],
+    "sources": [
+      {
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+        "note": "Christine identifies Earth-838 in the detention scene before Strange meets this world’s Illuminati."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "tva",
+    "name": "Time Variance Authority",
+    "designation": "TVA headquarters",
+    "designationType": "official",
+    "kind": "outside",
+    "summary": "The bureaucratic organization that monitors timeline branches.",
+    "description": "The agency processes variants, operates from headquarters outside ordinary timeline chronology, and uses TemPads to reach other places and eras. Its own institutional history is visible in Season 2, even though the archive has no Earth-calendar placement for its headquarters.",
+    "parentId": null,
+    "branchYear": null,
+    "characterIds": [
+      "mobius",
+      "loki-variant",
+      "sylvie"
+    ],
+    "eventIds": [
+      "loki-tva-intake"
+    ],
+    "productionIds": [
+      "loki-1"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 1 gives a tour of headquarters and introduces the organization."
+      },
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "The premiere depicts Loki time slipping inside the TVA itself."
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "the-void",
+    "name": "The Void",
+    "designation": "The Void",
+    "designationType": "official",
+    "kind": "outside",
+    "summary": "A realm where the TVA sends pruned people and material.",
+    "description": "Loki encounters several variants there among wreckage from other realities. Alioth consumes much of what arrives and guards the route to the Citadel. The series places the Void at the end of time.",
+    "parentId": null,
+    "branchYear": null,
+    "characterIds": [
+      "loki-variant",
+      "sylvie",
+      "classic-loki"
+    ],
+    "eventIds": [
+      "loki-variants-in-the-void"
+    ],
+    "productionIds": [
+      "loki-1"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 5, “Journey Into Mystery,” identifies the Void and shows the pruned objects and variant communities."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "citadel-at-the-end-of-time",
+    "name": "Citadel at the End of Time",
+    "designation": "Citadel at the End of Time",
+    "designationType": "official",
+    "kind": "outside",
+    "summary": "A fortress beyond the Void where He Who Remains lives.",
+    "description": "Loki and Sylvie reach the Citadel after enchanting Alioth. The archive groups the encounter with He Who Remains and the later stewardship of the branches under this End of Time entry.",
+    "parentId": null,
+    "branchYear": null,
+    "characterIds": [
+      "loki-variant",
+      "sylvie",
+      "he-who-remains",
+      "mobius",
+      "victor-timely"
+    ],
+    "eventIds": [
+      "he-who-remains-falls",
+      "temporal-loom-crisis"
+    ],
+    "productionIds": [
+      "loki-1",
+      "loki-2"
+    ],
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "The end of episode 5 leads directly to the Citadel, which episode 6 explores."
+      },
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "The finale revisits the Citadel encounter and shows the reassembled timelines at the End of Time."
+      }
+    ],
+    "spoiler": true
+  }
+]

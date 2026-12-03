@@ -1,0 +1,24 @@
+name: Archive correction
+description: Suggest a new record, a correction, or a source.
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Affected record
+      description: Give its title or URL, or specify a new record.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Suggested change
+      description: Mark spoilers before writing sensitive details.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source evidence
+      description: Include official links and identify the production, scene, or edition when applicable.
+    validations:
+      required: true

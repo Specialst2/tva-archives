@@ -1,0 +1,798 @@
+[
+  {
+    "id": "steve-rogers",
+    "name": "Steve Rogers",
+    "aliases": [
+      "Captain America",
+      "Cap"
+    ],
+    "summary": "A WWII volunteer who became Captain America.",
+    "description": "Dr. Erskine’s experiment gives Steve the strength to serve in the war against HYDRA. He later helps found the Avengers, uncovers HYDRA’s survival inside S.H.I.E.L.D., and opposes the Sokovia Accords. After the Battle of Earth, he returns the borrowed Stones and entrusts his shield to Sam Wilson.",
+    "originUniverseId": "earth-616",
+    "variantIds": [],
+    "eventIds": [
+      "project-rebirth",
+      "battle-of-new-york",
+      "loki-escapes-with-tesseract",
+      "shield-falls",
+      "destruction-of-sokovia",
+      "sokovia-accords",
+      "airport-confrontation",
+      "battle-of-wakanda",
+      "the-snap",
+      "time-heist",
+      "the-blip",
+      "battle-of-earth"
+    ],
+    "productionIds": [
+      "first-avenger",
+      "avengers",
+      "winter-soldier",
+      "civil-war",
+      "endgame"
+    ],
+    "status": "Alive at last observation; retired from active service.",
+    "statusAsOf": "Avengers: Endgame",
+    "sources": [
+      {
+        "title": "Captain America: The First Avenger",
+        "url": "https://www.disneyplus.com/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614",
+        "note": "The Project Rebirth experiment and Steve’s wartime service."
+      },
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The closing lakeside scene shows an older Steve handing his shield to Sam."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "tony-stark",
+    "name": "Tony Stark",
+    "aliases": [
+      "Iron Man"
+    ],
+    "summary": "An engineer and founding member of the Avengers.",
+    "description": "Tony builds his first powered suit while held captive and later reveals he is Iron Man. His effort to create a planetary defense leads to Ultron, while the losses in Sokovia drive his support for the Accords. During the final battle against Thanos, Tony uses the Stones himself.",
+    "originUniverseId": "earth-616",
+    "variantIds": [],
+    "eventIds": [
+      "iron-man-revealed",
+      "battle-of-new-york",
+      "loki-escapes-with-tesseract",
+      "destruction-of-sokovia",
+      "sokovia-accords",
+      "airport-confrontation",
+      "time-heist",
+      "the-blip",
+      "battle-of-earth"
+    ],
+    "productionIds": [
+      "iron-man",
+      "avengers",
+      "age-of-ultron",
+      "civil-war",
+      "endgame"
+    ],
+    "status": "Deceased after using the Infinity Stones.",
+    "statusAsOf": "Avengers: Endgame",
+    "sources": [
+      {
+        "title": "Iron Man",
+        "url": "https://www.disneyplus.com/browse/entity-0c520152-b81f-4c20-9310-003debd1947e",
+        "note": "The cave sequence and closing press conference establish the armor and public identity."
+      },
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "Tony’s death follows his use of the Stones; a funeral is shown afterward."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "carol-danvers",
+    "name": "Carol Danvers",
+    "aliases": [
+      "Captain Marvel",
+      "Vers"
+    ],
+    "summary": "An Earth-born pilot with cosmic powers and ties to the Kree–Skrull War.",
+    "description": "Carol acquires her powers from a prototype engine powered by the Tesseract and is taken by the Kree, who train her as Vers. On returning to Earth she rediscovers her past. She later answers Fury’s summons and fights at the Avengers compound.",
+    "originUniverseId": "earth-616",
+    "variantIds": [],
+    "eventIds": [
+      "carol-danvers-returns-to-earth",
+      "battle-of-earth"
+    ],
+    "productionIds": [
+      "captain-marvel",
+      "endgame"
+    ],
+    "status": "Alive and active at the Battle of Earth.",
+    "statusAsOf": "Avengers: Endgame",
+    "sources": [
+      {
+        "title": "Captain Marvel",
+        "url": "https://movies.disney.com/captain-marvel",
+        "note": "The engine crash and Carol’s recovered memories explain her powers and Kree identity."
+      },
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "Carol joins the final battle and is present at the funeral."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "thor",
+    "name": "Thor Odinson",
+    "aliases": [
+      "Thor",
+      "God of Thunder"
+    ],
+    "summary": "An Asgardian prince and founding Avenger.",
+    "description": "Thor defends the Nine Realms, fights alongside Earth’s Avengers, and evacuates survivors when Asgard falls. After a failed attempt to stop Thanos in Wakanda, he returns for the Time Heist and the final battle.",
+    "originUniverseId": "earth-616",
+    "variantIds": [],
+    "eventIds": [
+      "battle-of-new-york",
+      "destruction-of-sokovia",
+      "ragnarok",
+      "attack-on-the-statesman",
+      "battle-of-wakanda",
+      "the-snap",
+      "time-heist",
+      "the-blip",
+      "battle-of-earth"
+    ],
+    "productionIds": [
+      "avengers",
+      "ragnarok",
+      "infinity-war",
+      "endgame"
+    ],
+    "status": "Alive; leaves Earth with the Guardians after the battle.",
+    "statusAsOf": "Avengers: Endgame",
+    "sources": [
+      {
+        "title": "Thor: Ragnarok",
+        "url": "https://movies.disney.com/thor-ragnarok",
+        "note": "The ending follows Thor taking responsibility for the Asgardian survivors."
+      },
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "Thor appoints Valkyrie to lead New Asgard and leaves with the Guardians."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "bruce-banner",
+    "name": "Bruce Banner",
+    "aliases": [
+      "Hulk",
+      "Smart Hulk"
+    ],
+    "summary": "A scientist and Avenger who transforms into the Hulk.",
+    "description": "Bruce and the Hulk help defend New York and fight Ultron. After the five-year jump, Bruce explains that he has combined his intellect and the Hulk’s body. He uses the recovered Infinity Stones because he can survive their energy.",
+    "originUniverseId": "earth-616",
+    "variantIds": [],
+    "eventIds": [
+      "battle-of-new-york",
+      "destruction-of-sokovia",
+      "ragnarok",
+      "attack-on-the-statesman",
+      "battle-of-wakanda",
+      "the-snap",
+      "time-heist",
+      "the-blip",
+      "battle-of-earth"
+    ],
+    "productionIds": [
+      "avengers",
+      "age-of-ultron",
+      "ragnarok",
+      "infinity-war",
+      "endgame"
+    ],
+    "status": "Alive after reversing the Snap; injured by the gauntlet.",
+    "statusAsOf": "Avengers: Endgame",
+    "sources": [
+      {
+        "title": "The Avengers",
+        "url": "https://www.disneyplus.com/browse/entity-d2ab699b-67da-4906-a7a4-5bc542c953cf",
+        "note": "The Hulk participates in the defense of New York."
+      },
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The diner scene explains the change to Smart Hulk; the compound scene shows the snap and arm injury."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "natasha-romanoff",
+    "name": "Natasha Romanoff",
+    "aliases": [
+      "Black Widow"
+    ],
+    "summary": "A former spy who becomes a founding Avenger.",
+    "description": "Natasha closes the New York portal and later discloses S.H.I.E.L.D. and HYDRA records. After the Snap she coordinates the surviving team’s work. She and Clint Barton travel to Vormir during the Time Heist.",
+    "originUniverseId": "earth-616",
+    "variantIds": [],
+    "eventIds": [
+      "battle-of-new-york",
+      "shield-falls",
+      "destruction-of-sokovia",
+      "sokovia-accords",
+      "airport-confrontation",
+      "battle-of-wakanda",
+      "the-snap",
+      "time-heist"
+    ],
+    "productionIds": [
+      "avengers",
+      "winter-soldier",
+      "age-of-ultron",
+      "civil-war",
+      "endgame"
+    ],
+    "status": "Deceased on Vormir while securing the Soul Stone.",
+    "statusAsOf": "Avengers: Endgame",
+    "sources": [
+      {
+        "title": "Captain America: The Winter Soldier",
+        "url": "https://movies.disney.com/captain-america-the-winter-soldier",
+        "note": "Natasha releases the classified files during the Helicarrier crisis."
+      },
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The Vormir sequence and the survivors’ aftermath establish her sacrifice."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "wanda-maximoff",
+    "name": "Wanda Maximoff",
+    "aliases": [
+      "Scarlet Witch"
+    ],
+    "summary": "A Sokovian Avenger with powerful magical abilities.",
+    "description": "Wanda turns against Ultron and joins the Avengers. After losing Vision in Infinity War and returning from the Blip, she transforms Westview while grieving him. Her study of the Darkhold later leads her to seek America Chavez and to reach Earth-838 through dreamwalking.",
+    "originUniverseId": "earth-616",
+    "variantIds": [
+      "wanda-838"
+    ],
+    "eventIds": [
+      "destruction-of-sokovia",
+      "sokovia-accords",
+      "airport-confrontation",
+      "battle-of-wakanda",
+      "the-snap",
+      "battle-of-earth",
+      "westview-anomaly",
+      "earth-838-illuminati-encounter"
+    ],
+    "productionIds": [
+      "age-of-ultron",
+      "civil-war",
+      "infinity-war",
+      "endgame",
+      "wandavision",
+      "multiverse-of-madness"
+    ],
+    "status": "Last depicted in the Wundagore collapse; outcome unspecified in that scene.",
+    "statusAsOf": "Doctor Strange in the Multiverse of Madness",
+    "sources": [
+      {
+        "title": "WandaVision",
+        "url": "https://press.disneyplus.com/media-kits/wandavision",
+        "note": "Episodes 8 and 9 identify Wanda’s powers and explain what happened in Westview."
+      },
+      {
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+        "note": "The Darkhold and Wundagore sequences show Wanda’s motives, dreamwalking, and last on-screen moment in the film."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "wanda-838",
+    "name": "Wanda Maximoff · Earth-838",
+    "aliases": [
+      "Wanda Maximoff"
+    ],
+    "summary": "The Wanda encountered by visitors to Earth-838.",
+    "description": "Earth-838’s Wanda lives with her sons, Billy and Tommy. The visiting Scarlet Witch takes control of her body through dreamwalking. When the children see both versions of Wanda, their reaction forces the visitor to confront the harm she has caused.",
+    "originUniverseId": "earth-838",
+    "variantIds": [
+      "wanda-maximoff"
+    ],
+    "eventIds": [
+      "earth-838-illuminati-encounter"
+    ],
+    "productionIds": [
+      "multiverse-of-madness"
+    ],
+    "status": "Alive when the visiting Scarlet Witch leaves.",
+    "statusAsOf": "Doctor Strange in the Multiverse of Madness",
+    "sources": [
+      {
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+        "note": "The Illuminati attack and the second visit to Wanda’s home show the possession and its end."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "stephen-strange",
+    "name": "Stephen Strange",
+    "aliases": [
+      "Doctor Strange"
+    ],
+    "summary": "A sorcerer who protects Earth from mystical threats.",
+    "description": "Strange carries the Time Stone during the fight with Thanos and is among those erased. Following Banner’s reversal, he helps bring reinforcements to the Avengers compound. He later protects America Chavez as they travel through alternate realities.",
+    "originUniverseId": "earth-616",
+    "variantIds": [],
+    "eventIds": [
+      "battle-of-earth",
+      "earth-838-illuminati-encounter"
+    ],
+    "productionIds": [
+      "infinity-war",
+      "endgame",
+      "multiverse-of-madness"
+    ],
+    "status": "Alive at last observation in the film; agrees to help Clea.",
+    "statusAsOf": "Doctor Strange in the Multiverse of Madness",
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "Strange returns through a portal in the final battle."
+      },
+      {
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "url": "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness",
+        "note": "The film depicts Strange and Chavez’s journey; the mid-credits scene shows Clea asking for help."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "loki",
+    "name": "Loki Laufeyson",
+    "aliases": [
+      "Loki",
+      "God of Mischief"
+    ],
+    "summary": "An Asgardian prince and the instigator of the attack on New York.",
+    "description": "Loki, adopted by Odin and raised with Thor, leads the Chitauri through the New York portal. He later helps begin Ragnarok so the Asgardian survivors can escape Hela. Alongside his brother on the Statesman, he confronts Thanos.",
+    "originUniverseId": "earth-616",
+    "variantIds": [
+      "loki-variant",
+      "sylvie",
+      "classic-loki"
+    ],
+    "eventIds": [
+      "battle-of-new-york",
+      "ragnarok",
+      "attack-on-the-statesman"
+    ],
+    "productionIds": [
+      "avengers",
+      "ragnarok",
+      "infinity-war"
+    ],
+    "status": "Deceased aboard the Statesman.",
+    "statusAsOf": "Avengers: Infinity War",
+    "sources": [
+      {
+        "title": "Meet the Characters of Loki · D23",
+        "url": "https://d23.com/meet-the-characters-of-loki/",
+        "note": "Disney’s on-screen character guide identifies Loki as the God of Mischief, prince of Asgard, and Thor’s brother."
+      },
+      {
+        "title": "Avengers: Infinity War",
+        "url": "https://movies.disney.com/avengers-infinity-war",
+        "note": "The opening aboard the Statesman shows the death of the primary-timeline Loki."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "loki-variant",
+    "name": "Loki · 2012 Variant",
+    "aliases": [
+      "Loki Laufeyson",
+      "Loki",
+      "God of Mischief",
+      "L1130"
+    ],
+    "summary": "The Loki taken into TVA custody after an altered Battle of New York.",
+    "description": "The Time Heist gives this Loki a chance to escape with the Tesseract. Mobius brings him into a TVA investigation, leading him to Sylvie and eventually He Who Remains. During the Loom crisis he learns to control his time slipping and takes responsibility for keeping the branches alive.",
+    "originUniverseId": "new-york-2012-branch",
+    "variantIds": [
+      "loki",
+      "sylvie",
+      "classic-loki"
+    ],
+    "eventIds": [
+      "victor-timely-at-worlds-fair",
+      "loki-escapes-with-tesseract",
+      "loki-tva-intake",
+      "loki-variants-in-the-void",
+      "he-who-remains-falls",
+      "temporal-loom-crisis"
+    ],
+    "productionIds": [
+      "endgame",
+      "loki-1",
+      "loki-2"
+    ],
+    "status": "Alive at the End of Time, sustaining the branched timelines.",
+    "statusAsOf": "Loki · Season 2 finale",
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 1 distinguishes this 2012 variant from the life shown in the TVA’s record of primary Loki."
+      },
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "Episode 6 shows Loki at the center of the branching timelines."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "sylvie",
+    "name": "Sylvie",
+    "aliases": [
+      "Sylvie Laufeydottir"
+    ],
+    "summary": "A Loki variant who escaped the TVA and learned to hide in history.",
+    "description": "The TVA arrests Sylvie as a child and prunes her home timeline. After escaping she hides in apocalypses and develops her ability to enchant people. She and Loki reach the Citadel together but disagree about the offer from He Who Remains.",
+    "originUniverseId": null,
+    "variantIds": [
+      "loki",
+      "loki-variant",
+      "classic-loki"
+    ],
+    "eventIds": [
+      "victor-timely-at-worlds-fair",
+      "loki-variants-in-the-void",
+      "he-who-remains-falls",
+      "temporal-loom-crisis"
+    ],
+    "productionIds": [
+      "loki-1",
+      "loki-2"
+    ],
+    "status": "Alive; leaves the TVA after the Loom crisis.",
+    "statusAsOf": "Loki · Season 2 finale",
+    "sources": [
+      {
+        "title": "Meet the Characters of Loki · D23",
+        "url": "https://d23.com/meet-the-characters-of-loki/",
+        "note": "Disney’s character guide introduces Sylvie and the TVA cast."
+      },
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 4 shows Sylvie’s childhood arrest; episode 6 shows her decision at the Citadel."
+      },
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "The finale shows Sylvie with Mobius after he leaves the TVA."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "classic-loki",
+    "name": "Classic Loki",
+    "aliases": [
+      "Loki",
+      "God of Mischief"
+    ],
+    "summary": "A Loki variant who survived his own encounter with Thanos.",
+    "description": "Classic Loki says he evaded Thanos with an illusion and spent years in isolation. The TVA arrested him when he tried to leave. In the Void, he conjures a likeness of Asgard to draw Alioth away from Loki and Sylvie.",
+    "originUniverseId": null,
+    "variantIds": [
+      "loki",
+      "loki-variant",
+      "sylvie"
+    ],
+    "eventIds": [
+      "loki-variants-in-the-void"
+    ],
+    "productionIds": [
+      "loki-1"
+    ],
+    "status": "Killed by Alioth while distracting it.",
+    "statusAsOf": "Loki · Season 1, episode 5",
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 5, “Journey Into Mystery,” contains the account of his escape from Thanos and the Asgard illusion."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "mobius",
+    "name": "Mobius M. Mobius",
+    "aliases": [
+      "Mobius",
+      "Agent Mobius"
+    ],
+    "summary": "A TVA analyst who recruits Loki to help with a variant investigation.",
+    "description": "Mobius specializes in tracking dangerous variants. He questions Loki at intake and offers him work on an ongoing case. Over the investigation he learns that TVA personnel were taken from timelines and given new lives.",
+    "originUniverseId": null,
+    "variantIds": [],
+    "eventIds": [
+      "victor-timely-at-worlds-fair",
+      "loki-tva-intake",
+      "temporal-loom-crisis"
+    ],
+    "productionIds": [
+      "loki-1",
+      "loki-2"
+    ],
+    "status": "Alive; steps away from the TVA after the Loom crisis.",
+    "statusAsOf": "Loki · Season 2 finale",
+    "sources": [
+      {
+        "title": "Meet the Characters of Loki · D23",
+        "url": "https://d23.com/meet-the-characters-of-loki/",
+        "note": "Official Disney character guide introduces Mobius and his TVA role."
+      },
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "The finale shows Mobius leave and observe a life on a timeline."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "he-who-remains",
+    "name": "He Who Remains",
+    "aliases": [],
+    "summary": "A figure at the Citadel who oversees the TVA’s system.",
+    "description": "He Who Remains describes a war among his counterparts and says he imposed a system that kept additional timelines under control. He offers Loki and Sylvie a choice about maintaining it. Later visits to the Citadel reveal why he built the Temporal Loom.",
+    "originUniverseId": null,
+    "variantIds": [
+      "victor-timely"
+    ],
+    "eventIds": [
+      "he-who-remains-falls",
+      "temporal-loom-crisis"
+    ],
+    "productionIds": [
+      "loki-1",
+      "loki-2"
+    ],
+    "status": "Killed by Sylvie at the Citadel in the depicted encounter.",
+    "statusAsOf": "Loki · Season 2 finale",
+    "sources": [
+      {
+        "title": "Loki · Season 1",
+        "url": "https://press.disneyplus.com/media-kits/loki",
+        "note": "Episode 6, “For All Time. Always.,” contains his account of the war and the confrontation."
+      },
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "Episode 6 revisits the confrontation through Loki’s time slipping and explains the Loom."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "victor-timely",
+    "name": "Victor Timely",
+    "aliases": [],
+    "summary": "An inventor encountered at the 1893 Chicago exhibition.",
+    "description": "Victor receives a TVA handbook as a child in a timeline altered by TVA intervention. His work on a prototype Temporal Loom brings him to the attention of Loki and Mobius, who need his temporal aura and technical assistance with the TVA’s machine.",
+    "originUniverseId": "victor-timely-branch",
+    "variantIds": [
+      "he-who-remains"
+    ],
+    "eventIds": [
+      "victor-timely-at-worlds-fair",
+      "temporal-loom-crisis"
+    ],
+    "productionIds": [
+      "loki-2"
+    ],
+    "status": "Alive after the depicted Loom crisis.",
+    "statusAsOf": "Loki · Season 2 finale",
+    "sources": [
+      {
+        "title": "Loki · Season 2",
+        "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+        "note": "Episode 3 shows his introduction at the fair; the finale shows his work acknowledged alongside Ouroboros."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "peggy-carter-variant",
+    "name": "Peggy Carter · Captain Carter",
+    "aliases": [
+      "Peggy Carter",
+      "Captain Carter"
+    ],
+    "summary": "A wartime agent who becomes the super soldier in a branch of Project Rebirth.",
+    "description": "Peggy takes the serum when Steve is injured before Erskine’s experiment. Carrying a shield painted with the Union Flag, she fights HYDRA and later joins heroes from other realities to stop an alternate Ultron.",
+    "originUniverseId": "captain-carter-branch",
+    "variantIds": [],
+    "eventIds": [
+      "captain-carter-takes-the-serum"
+    ],
+    "productionIds": [
+      "what-if-1"
+    ],
+    "status": "Alive; returns to her timeline after the multiversal fight.",
+    "statusAsOf": "What If…? · Season 1 finale",
+    "sources": [
+      {
+        "title": "What If…? · Season 1",
+        "url": "https://press.disneyplus.com/disney-plus/what-if/captain-carter-were-the-first-avenger",
+        "note": "Episode 1 depicts the divergence and the creation of Captain Carter; the finale revisits her after the fight against Ultron."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "thanos",
+    "name": "Thanos",
+    "aliases": [
+      "Mad Titan"
+    ],
+    "summary": "A warlord who assembles the Infinity Stones.",
+    "description": "Thanos believes erasing half of life will preserve resources. He obtains the Infinity Stones and uses them in Wakanda. After destroying the Stones to prevent anyone reversing his act, he is found by the surviving Avengers.",
+    "originUniverseId": "earth-616",
+    "variantIds": [
+      "thanos-variant"
+    ],
+    "eventIds": [
+      "attack-on-the-statesman",
+      "battle-of-wakanda",
+      "the-snap"
+    ],
+    "productionIds": [
+      "infinity-war",
+      "endgame"
+    ],
+    "status": "Killed by Thor after destroying the Stones.",
+    "statusAsOf": "Avengers: Endgame",
+    "sources": [
+      {
+        "title": "Avengers: Infinity War",
+        "url": "https://movies.disney.com/avengers-infinity-war",
+        "note": "The film depicts the search for the Stones and the Snap in Wakanda."
+      },
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The survivors’ confrontation takes place at Thanos’s remote home early in the film."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "thanos-variant",
+    "name": "Thanos · 2014 Variant",
+    "aliases": [
+      "Thanos",
+      "Mad Titan"
+    ],
+    "summary": "The Thanos who discovers the Time Heist through Nebula’s implants.",
+    "description": "This earlier version sees records of the future through the two Nebulas. He follows the Avengers to 2023 with his forces and tries to take the Stones assembled at the compound.",
+    "originUniverseId": "morag-2014-branch",
+    "variantIds": [
+      "thanos"
+    ],
+    "eventIds": [
+      "thanos-intercepts-the-time-heist",
+      "battle-of-earth"
+    ],
+    "productionIds": [
+      "endgame"
+    ],
+    "status": "Erased along with his army by Tony Stark’s snap.",
+    "statusAsOf": "Avengers: Endgame",
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The Sanctuary II sequence introduces the alternate Thanos; the finale shows his arrival and defeat."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "gamora",
+    "name": "Gamora",
+    "aliases": [],
+    "summary": "A former agent of Thanos and a founding Guardian of the Galaxy.",
+    "description": "Gamora defects from Thanos’s service over the Power Stone and helps protect Xandar. Thanos later forces her to lead him to Vormir, where he sacrifices her in exchange for the Soul Stone.",
+    "originUniverseId": "earth-616",
+    "variantIds": [
+      "gamora-variant"
+    ],
+    "eventIds": [
+      "defense-of-xandar"
+    ],
+    "productionIds": [
+      "guardians",
+      "infinity-war"
+    ],
+    "status": "Deceased on Vormir.",
+    "statusAsOf": "Avengers: Infinity War",
+    "sources": [
+      {
+        "title": "Guardians of the Galaxy",
+        "url": "https://movies.disney.com/marvels-guardians-of-the-galaxy",
+        "note": "The film depicts Gamora’s break with Thanos and alliance with the Guardians."
+      },
+      {
+        "title": "Avengers: Infinity War",
+        "url": "https://movies.disney.com/avengers-infinity-war",
+        "note": "The Vormir sequence establishes what happens to this version of Gamora."
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "gamora-variant",
+    "name": "Gamora · 2014 Variant",
+    "aliases": [
+      "Gamora"
+    ],
+    "summary": "The Gamora from a 2014 branch intercepted by the Time Heist.",
+    "description": "She is still working for Thanos when future Nebula arrives. After reaching 2023 she sides with the future Nebula. Later, with the Ravagers, she crosses paths with the Guardians without sharing their past with her original counterpart.",
+    "originUniverseId": "morag-2014-branch",
+    "variantIds": [
+      "gamora"
+    ],
+    "eventIds": [
+      "thanos-intercepts-the-time-heist",
+      "battle-of-earth"
+    ],
+    "productionIds": [
+      "endgame",
+      "guardians-3"
+    ],
+    "status": "Alive and with the Ravagers.",
+    "statusAsOf": "Guardians of the Galaxy Vol. 3",
+    "sources": [
+      {
+        "title": "Avengers: Endgame",
+        "url": "https://movies.disney.com/avengers-endgame",
+        "note": "The alternate Gamora arrives with Thanos and helps the future Nebula."
+      },
+      {
+        "title": "Meet the Characters of Guardians of the Galaxy Vol. 3 · D23",
+        "url": "https://d23.com/meet-the-characters-of-guardians-of-the-galaxy-vol-3/",
+        "note": "Disney identifies the timeline Gamora comes from and her allegiance to the Ravagers. The film shows her returning to them."
+      }
+    ],
+    "spoiler": true
+  }
+]

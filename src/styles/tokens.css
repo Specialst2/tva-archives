@@ -1,0 +1,18 @@
+:root {
+  color-scheme: dark;
+  --background: #100e0b;
+  --surface: #19150f;
+  --surface-raised: #211a11;
+  --border: #3b2e20;
+  --border-bright: #6e4d2b;
+  --text: #f2dec0;
+  --muted: #bdab91;
+  --dim: #a49177;
+  --accent: #ffab54;
+  --accent-strong: #f38b35;
+  --green: #a7b98b;
+  --danger: #f8a190;
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-body: 'Inter Variable', system-ui, sans-serif;
+}
