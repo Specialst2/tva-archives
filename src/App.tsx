@@ -19,7 +19,7 @@ const navigation = [
   { path: routes.universes, label: 'Universe Registry' },
 ]
 
-const alphaLabel = `Alpha ${version.replace(/\.0-alpha$/, '')}`
+const releaseLabel = version.replace(/^(\d+\.\d+\.\d+)-alpha$/, 'Alpha $1')
 const introSeenKey = 'tva-archives.cover-seen.v1'
 
 function useSystemMotion() {
@@ -222,7 +222,7 @@ export default function App() {
         <div className="footer-inner">
           <Link className="footer-brand" to={routes.home} onClick={navigate}><ArchiveMark /> TVA Archives</Link>
           <p>Unofficial MCU fan project. Independent of Marvel and Disney.</p>
-          <span>{alphaLabel}</span>
+          <span>{releaseLabel}</span>
           <a href="https://github.com/Specialst2/tva-archives">Source on GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
       </footer>

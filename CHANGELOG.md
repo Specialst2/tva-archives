@@ -4,6 +4,8 @@ This file records user-visible updates, archive corrections, and changes that af
 
 ## [Unreleased]
 
+## [0.2.0-alpha] - 2026-12-04
+
 ### Added
 
 - Handcrafted character and team emblems for archive records, with a 21-emblem inspection gallery and optional reduced-motion-aware effects.

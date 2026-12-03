@@ -5,7 +5,7 @@ body:
     id: version
     attributes:
       label: Version and browser
-      placeholder: Alpha 0.1, Chromium
+      placeholder: Alpha 0.2.0, Chromium
     validations:
       required: true
   - type: textarea

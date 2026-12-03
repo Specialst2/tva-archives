@@ -4,7 +4,7 @@
 
 TVA Archives is an unofficial, open-source Marvel Cinematic Universe fan project. Open the illustrated field guide to explore the Sacred Timeline, follow branches into alternate realities, and inspect the events and character dossiers connected to them.
 
-**Alpha 0.1** includes 26 sourced events, 21 character dossiers, nine reality and location entries, and 17 productions. Records distinguish confirmed timeline placements, uncertain placements, and events outside linear time. The Universe Registry identifies official designations and names assigned by this archive.
+**Alpha 0.2.0** includes 26 sourced events, 21 character dossiers, nine reality and location entries, and 17 productions. Records distinguish confirmed timeline placements, uncertain placements, and events outside linear time. The Universe Registry identifies official designations and names assigned by this archive.
 
 ## Run locally
 
