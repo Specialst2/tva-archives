@@ -41,7 +41,7 @@ export function useDoomsdayProfile() {
     })
   }
 
-  function updatePreferences(updates: Partial<Omit<DoomsdayPreferences, 'entries'>>) {
+  function updatePreferences(updates: Partial<Pick<DoomsdayPreferences, 'screening' | 'dailyMinutes' | 'path'>>) {
     updateProfile((current) => ({
       ...current,
       doomsday: { ...(current.doomsday ?? defaultDoomsdayPreferences), ...updates },

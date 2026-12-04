@@ -64,8 +64,8 @@ function publicPath(path) {
   return (directoryRoutes || path === '/doomsday') && path !== '/' ? `${path}/` : path
 }
 
-function link(path, label) {
-  return `<a href="${escape(`${siteUrl?.pathname.replace(/\/+$/, '') ?? ''}${publicPath(path)}`)}">${escape(label)}</a>`
+function link(path, label, fragment = '') {
+  return `<a href="${escape(`${siteUrl?.pathname.replace(/\/+$/, '') ?? ''}${publicPath(path)}${fragment}`)}">${escape(label)}</a>`
 }
 
 function sourceLink(source) {
@@ -80,6 +80,7 @@ function list(tags, ordered = false) {
 function watchIndex() {
   return `<h2>Choose a viewing destination</h2>${list(destinations.map(({ id, name, summary }) => `${link(`/watch/${id}`, name)}. ${escape(summary)}`))}
     <p>Each guide offers Essential, Recommended, and Completionist paths. Open the interactive guide to set a time budget and track what you’ve watched.</p>
+    <p>${link('/doomsday', 'Open the full Doomsday watchlist', '#watchlists')}.</p>
     <p>${link('/multiverse', 'Explore the franchise and crossover guides')}.</p>`
 }
 
@@ -103,11 +104,11 @@ function doomsdayContent() {
   ]
   return `<p>Default countdown date <time datetime="${escape(screenings.default.date)}">${escape(screenings.default.name)}</time>.</p>
     <p>U.S. theatrical release <time datetime="${escape(screenings.us.date)}">${escape(screenings.us.name)}</time>.</p>
-    ${paths.map(([id, name, description]) => `<h2>${name}</h2><p>${description}</p>${list(doomsdayCatalog.watchlists[id].map((productionId) => {
+    <section id="watchlists">${paths.map(([id, name, description]) => `<h2>${name}</h2><p>${description}</p>${list(doomsdayCatalog.watchlists[id].map((productionId) => {
       const production = titles.get(productionId)
       const runtime = production.runtimeMinutes === null ? 'Runtime unavailable' : `${production.runtimeMinutes} min${production.runtimeKind === 'estimate' ? ' estimated' : ''}`
       return `${escape(production.title)} (${production.year}) · ${runtime}`
-    }), true)}`).join('')}
+    }), true)}`).join('')}</section>
     <p>${link('/', 'Return to TVA Archives')}.</p>`
 }
 
@@ -121,7 +122,9 @@ function destinationContent(destination) {
       return `<strong>${escape(production.title)}</strong> · ${production.runtimeMinutes} min${production.runtimeKind === 'estimate' ? ' estimated' : ''}. ${escape(item.reason)}${item.officialPrerequisite ? ` ${sourceLink(item.officialPrerequisite)}` : ''}`
     }), true)}` : ''
   }).join('')
+  const fullWatchlist = destination.id === 'avengers-doomsday' ? `<p>${link('/doomsday', 'Open the full Doomsday watchlist', '#watchlists')}.</p>` : ''
   return `<p>Scheduled US release <time datetime="${escape(destination.releaseDate)}">${escape(destination.releaseDate)}</time>. ${sourceLink(destination.source)}.</p>
+    ${fullWatchlist}
     <h2>What to watch first</h2><p>TVA Archives recommends these titles for context. Any official prerequisite links to its source.</p>
     ${checklists}<h2>Connected branches</h2>${list(destination.franchiseIds.map((id) => link(`/multiverse/${id}`, franchiseById.get(id).pageTitle)))}`
 }

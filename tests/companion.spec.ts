@@ -22,6 +22,7 @@ test('home promotes planning, the multiverse, and the Doomsday destination', asy
   await expect(page).toHaveURL('/watch')
   await expect(page.getByRole('heading', { name: 'Road to Doomsday' })).toBeVisible()
   await expect(page).toHaveTitle('Marvel Watch Companion | TVA Archives')
+  await expect(page.getByRole('link', { name: 'Open the full Doomsday watchlist' })).toHaveAttribute('href', '/doomsday/#watchlists')
   await page.goBack()
   await page.getByRole('link', { name: 'Explore the multiverse' }).click()
   await expect(page).toHaveURL('/multiverse')

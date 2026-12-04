@@ -8,6 +8,8 @@ Checked December 4, 2026. The imported watchlists contain 86 placements across 7
 | The MCU Journey | MCU Countdown | 35 | 76h 49m |
 | Beyond the MCU | X-Men + Extra Credit | 36 | 69h 26m |
 
+The latest workbook recheck covered every row below the header across all three tabs. All 86 numbered placements match the site’s title, category, and sequence, and each entry with a sheet duration matches the planning runtime. Two documented catalog values differ from the workbook. *Ghost Rider: Spirit of Vengeance* uses its verified 2012 U.S. wide release year, and *Spider-Man: Brand New Day* has a verified 145-minute runtime where the sheet is blank. The workbook’s unnumbered footer banners were excluded from the title counts.
+
 ## Essentials verification
 
 The 15 entries match the films and series in Disney+’s public US watch guide revised November 25, 2026. Disney labels the 2003 film *X2* while the workbook uses the alternate title *X2: X-Men United*. Disney lists *Loki* as one series across two seasons, which the Essentials path also treats as one entry. The worksheet order is preserved, including when it differs from Disney+’s presentation. [Disney+ Countdown to Doomsday guide](https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday) · [Disney+ Loki](https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50)

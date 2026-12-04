@@ -96,6 +96,11 @@ export default function Planner({ preferences, target, paths, entryFor, onChange
       </header>
       <div className="dd-planner-body">
         <div className="dd-planner-settings">
+          <label>Viewing path
+            <select value={path} onChange={(event) => onChange({ path: event.currentTarget.value as PathId })}>
+              {pathIds.map((id) => <option key={id} value={id}>{pathNames[id]}</option>)}
+            </select>
+          </label>
           <label>Screening date
             <select value={screening.mode} onChange={(event) => selectScreening(event.target.value as Screening['mode'])}>
               <option value="default">{screeningPresets.default.name} (default)</option>

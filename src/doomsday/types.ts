@@ -1,5 +1,6 @@
 export const pathIds = ['essentials', 'mcu', 'beyond'] as const
 export type PathId = typeof pathIds[number]
+export const ratingMax = 20
 
 export const pathNames: Record<PathId, string> = {
   essentials: 'Doomsday Essentials',
@@ -48,5 +49,6 @@ export interface DoomsdayPreferences {
   screening: Screening
   dailyMinutes: number
   path: PathId
+  ratingScale: typeof ratingMax
   entries: Record<string, PersonalDetails>
 }

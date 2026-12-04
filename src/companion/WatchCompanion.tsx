@@ -412,6 +412,9 @@ export default function WatchCompanion({ revealSpoilers, onRevealSpoilers }: Wat
             US release <time dateTime={destination.releaseDate}>{displayDate(destination.releaseDate)}</time>
             <a href={destination.source.url}>Release source <ArrowUpRight aria-hidden="true" size={14} /></a>
           </div>
+          {isDoomsday && <Link className="wc-full-watchlist ink-link" to={`${routes.doomsday}#watchlists`}>
+            Open the full Doomsday watchlist <ArrowUpRight aria-hidden="true" size={16} />
+          </Link>}
         </div>
         <div className="wc-masthead-plate">
           <RouteGraphic />

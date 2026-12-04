@@ -157,6 +157,7 @@
 .wc-plan-links a, .wc-text-button { min-height: 2rem; }
 .wc-text-button { padding-inline: 0; text-align: start; cursor: pointer; }
 .wc-plan-links a:hover, .wc-source-link:hover, .wc-production-sources a:hover, .wc-release-line a:hover, .wc-text-button:hover { color: var(--ink); }
+.wc-full-watchlist { width: fit-content; margin-top: .8rem; }
 
 .wc-readiness { display: grid; align-content: start; background: var(--ochre); }
 .wc-readiness .wc-kicker { color: var(--ink); }

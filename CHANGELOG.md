@@ -11,6 +11,7 @@ This file records user-visible updates, archive corrections, and changes that af
 
 ### Changed
 
+- Doomsday watchlists now use a compact table with ratings on every row and an All titles view that searches across the three source tabs.
 - The Road to Doomsday countdown now defaults to December 17 at local midnight. The advertised U.S. and U.K. release dates are available as separate presets.
 
 ## [0.3.0-alpha] - 2026-12-04
