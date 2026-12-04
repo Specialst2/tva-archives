@@ -37,19 +37,19 @@ test.describe('Road to Doomsday in the browser', () => {
     await expect(page.getByRole('main')).toBeFocused()
   })
 
-  test('ticks to the advertised cutoff and stops at zero', async ({ page }) => {
-    await page.clock.setFixedTime(new Date('2026-12-17T23:59:55Z'))
+  test('ticks to the default December 17 cutoff and stops at zero', async ({ page }) => {
+    await page.clock.setFixedTime(new Date('2026-12-16T23:59:55Z'))
     await page.goto(route)
 
     const countdown = page.getByRole('timer')
-    await expect(page.getByText('December 18, 2026', { exact: true })).toBeVisible()
+    await expect(page.getByText('December 17, 2026', { exact: true })).toBeVisible()
     await expect(metric(countdown, 'Seconds')).toHaveText('05')
-    await page.clock.setFixedTime(new Date('2026-12-17T23:59:57Z'))
+    await page.clock.setFixedTime(new Date('2026-12-16T23:59:57Z'))
     await expect(metric(countdown, 'Seconds')).toHaveText('03')
-    await page.clock.setFixedTime(new Date('2026-12-18T00:00:00Z'))
+    await page.clock.setFixedTime(new Date('2026-12-17T00:00:00Z'))
     await expect(page.getByText('Screening date reached')).toBeVisible()
     await expect(countdown.locator('dd')).toHaveText(['00', '00', '00', '00'])
-    await page.clock.setFixedTime(new Date('2026-12-18T00:00:05Z'))
+    await page.clock.setFixedTime(new Date('2026-12-17T00:00:05Z'))
     await expect(countdown.locator('dd')).toHaveText(['00', '00', '00', '00'])
   })
 
@@ -60,10 +60,10 @@ test.describe('Road to Doomsday in the browser', () => {
     const planner = page.getByRole('region', { name: 'Viewing planner' })
     await page.getByRole('link', { name: 'Open screening planner' }).click()
 
-    await expect(metric(planner, 'Calendar days remaining')).toHaveText('14')
+    await expect(metric(planner, 'Calendar days remaining')).toHaveText('13')
     await expect(metric(planner, 'Movies remaining')).toHaveText('35')
     await expect(metric(planner, 'Viewing time left')).toHaveText('76h 49m')
-    await expect(metric(planner, 'Required per day')).toHaveText('5h 30m')
+    await expect(metric(planner, 'Required per day')).toHaveText('5h 55m')
     await expect(planner.getByText('Iron Man', { exact: true })).toBeVisible()
 
     const dailyAvailability = planner.getByLabel('Daily viewing availability (minutes)')
@@ -75,7 +75,7 @@ test.describe('Road to Doomsday in the browser', () => {
     await expect(metric(planner, 'Movies remaining')).toHaveText('14+ 1 series')
     await expect(planner.getByText('+ 1 series', { exact: true })).toBeVisible()
     await expect(metric(planner, 'Viewing time left')).toHaveText('≈41h 58m')
-    await expect(metric(planner, 'Required per day')).toHaveText('3h')
+    await expect(metric(planner, 'Required per day')).toHaveText('3h 14m')
     await expect(planner.getByRole('status')).toContainText('13 viewing days')
     const schedule = planner.getByRole('region', { name: 'Daily schedule' })
     await expect(schedule.locator('ol > li')).toHaveCount(7)
@@ -93,6 +93,13 @@ test.describe('Road to Doomsday in the browser', () => {
     await expect(page.getByText('December 16, 2026', { exact: true })).toBeVisible()
     await expect(metric(planner, 'Calendar days remaining')).toHaveText('12')
     await expect(schedule).toHaveCount(0)
+
+    await screening.selectOption('us')
+    await expect(page.getByText('December 18, 2026', { exact: true })).toBeVisible()
+    await expect(metric(planner, 'Calendar days remaining')).toHaveText('14')
+    await page.reload()
+    await expect(screening).toHaveValue('us')
+    await expect(page.getByText('December 18, 2026', { exact: true })).toBeVisible()
 
     await screening.selectOption('personal')
     await planner.getByLabel('Personal date and time').fill('2026-12-20T18:30')
@@ -113,6 +120,7 @@ test('serves the Doomsday watchlists directly as static HTML', async ({ request 
   expect(response.status()).toBe(200)
   const html = await response.text()
   expect(html).toContain('<title>Road to Doomsday | TVA Archives</title>')
+  expect(html).toContain('Default countdown date <time datetime="2026-12-17">December 17, 2026</time>')
   expect(html).toContain('<h2>Doomsday Essentials</h2>')
   expect(html).toContain('<h2>The MCU Journey</h2>')
   expect(html).toContain('<h2>Beyond the MCU</h2>')

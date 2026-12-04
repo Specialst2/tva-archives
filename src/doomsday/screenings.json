@@ -1,0 +1,19 @@
+{
+  "default": {
+    "date": "2026-12-17",
+    "name": "December 17, 2026",
+    "label": "Default screening date"
+  },
+  "us": {
+    "date": "2026-12-18",
+    "name": "December 18, 2026",
+    "label": "U.S. theatrical release",
+    "source": "https://www.disneyplus.com/explore/articles/avengers-doomsday"
+  },
+  "uk": {
+    "date": "2026-12-16",
+    "name": "December 16, 2026",
+    "label": "U.K. theatrical release",
+    "source": "https://press.disney.co.uk/news/final-trailer-and-poster-for-avengers-doomsday-are-here"
+  }
+}

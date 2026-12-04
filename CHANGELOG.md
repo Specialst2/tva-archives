@@ -9,6 +9,10 @@ This file records user-visible updates, archive corrections, and changes that af
 - A dedicated Road to Doomsday microsite with an animated screening countdown, three verified watchlists, a deadline-aware viewing planner, and a shareable progress graphic.
 - Local title ratings, favorites, and private notes, with watched progress shared across Doomsday paths and TVA Watch Companion.
 
+### Changed
+
+- The Road to Doomsday countdown now defaults to December 17 at local midnight. The advertised U.S. and U.K. release dates are available as separate presets.
+
 ## [0.3.0-alpha] - 2026-12-04
 
 ### Added

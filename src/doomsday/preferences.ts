@@ -1,14 +1,12 @@
 import { pathIds } from './types'
 import type { DoomsdayPreferences, PersonalDetails, Screening } from './types'
+import screeningPresets from './screenings.json'
+
+export { screeningPresets }
 
 export const defaultDoomsdayPreferences: DoomsdayPreferences = {
-  screening: { mode: 'us' }, dailyMinutes: 120, path: 'essentials', entries: {},
+  screening: { mode: 'default' }, dailyMinutes: 120, path: 'essentials', entries: {},
 }
-
-export const screeningPresets = {
-  us: { date: '2026-12-18', name: 'December 18, 2026 (U.S.)', label: 'U.S. theatrical release', source: 'https://www.disneyplus.com/explore/articles/avengers-doomsday' },
-  uk: { date: '2026-12-16', name: 'December 16, 2026 (U.K.)', label: 'U.K. theatrical release', source: 'https://press.disney.co.uk/news/final-trailer-and-poster-for-avengers-doomsday-are-here' },
-} as const
 
 export const notesLimit = 2000
 
@@ -34,7 +32,7 @@ export function readDoomsdayPreferences(value: unknown): DoomsdayPreferences {
     throw new Error('The file does not contain a valid Doomsday profile.')
   }
   const { screening, dailyMinutes, path, entries } = value
-  const parsedScreening: Screening | null = screening.mode === 'us' || screening.mode === 'uk' ? { mode: screening.mode }
+  const parsedScreening: Screening | null = screening.mode === 'default' || screening.mode === 'us' || screening.mode === 'uk' ? { mode: screening.mode }
     : screening.mode === 'personal' && typeof screening.date === 'string' && typeof screening.time === 'string' && parseScreeningTime(screening.date, screening.time)
       ? { mode: 'personal', date: screening.date, time: screening.time } : null
   const parsedPath = pathIds.find((id) => id === path)

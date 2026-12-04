@@ -34,7 +34,7 @@ export interface ViewingEntry {
 }
 
 export type Screening =
-  | { mode: 'us' | 'uk' }
+  | { mode: 'default' | 'us' | 'uk' }
   | { mode: 'personal'; date: string; time: string }
 
 export interface PersonalDetails {

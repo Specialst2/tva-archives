@@ -98,8 +98,9 @@ export default function Planner({ preferences, target, paths, entryFor, onChange
         <div className="dd-planner-settings">
           <label>Screening date
             <select value={screening.mode} onChange={(event) => selectScreening(event.target.value as Screening['mode'])}>
-              <option value="us">{screeningPresets.us.name}</option>
-              <option value="uk">{screeningPresets.uk.name}</option>
+              <option value="default">{screeningPresets.default.name} (default)</option>
+              <option value="us">{screeningPresets.us.name} (U.S.)</option>
+              <option value="uk">{screeningPresets.uk.name} (U.K.)</option>
               <option value="personal">Personal screening</option>
             </select>
           </label>
@@ -120,7 +121,7 @@ export default function Planner({ preferences, target, paths, entryFor, onChange
               onChange({ dailyMinutes: Number.isFinite(minutes) ? Math.min(1440, Math.max(0, Math.floor(minutes))) : 0 })
             }} />
           </label>
-          <p>The countdown and plan use your device’s time zone. Release presets count down to midnight at the start of the date.</p>
+          <p>The countdown and plan use your device’s time zone. Date presets count down to midnight at the start of the date.</p>
           {'source' in screeningInfo && <a className="dd-text-button" href={screeningInfo.source}>Official release date <ArrowUpRight size={14} aria-hidden="true" /></a>}
         </div>
         <div className="dd-planner-results">

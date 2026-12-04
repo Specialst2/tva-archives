@@ -17,9 +17,10 @@ const isPagesPreview = env.CF_PAGES === '1' && !env.VITE_SITE_URL
 const html = await readFile(resolve(dist, 'index.html'), 'utf8')
 const defaultDescription = 'Plan your next Marvel watch, prepare for Avengers: Doomsday, and explore how the MCU and other Marvel film franchises connect.'
 const companionJson = async (name) => JSON.parse(await readFile(resolve(root, 'src/companion/catalog', `${name}.json`), 'utf8'))
-const [productions, destinations, franchises, connections, doomsdayCatalog] = await Promise.all([
+const [productions, destinations, franchises, connections, doomsdayCatalog, screenings] = await Promise.all([
   companionJson('productions'), companionJson('destinations'), companionJson('franchises'), companionJson('connections'),
   readFile(resolve(root, 'src/doomsday/catalog.json'), 'utf8').then(JSON.parse),
+  readFile(resolve(root, 'src/doomsday/screenings.json'), 'utf8').then(JSON.parse),
 ])
 const productionById = new Map(productions.map((production) => [production.id, production]))
 const franchiseById = new Map(franchises.map((franchise) => [franchise.id, franchise]))
@@ -100,7 +101,8 @@ function doomsdayContent() {
     ['mcu', 'The MCU Journey', 'Fan-curated viewing path.'],
     ['beyond', 'Beyond the MCU', 'Fan-curated viewing path.'],
   ]
-  return `<p>U.S. theatrical release <time datetime="2026-12-18">December 18, 2026</time>.</p>
+  return `<p>Default countdown date <time datetime="${escape(screenings.default.date)}">${escape(screenings.default.name)}</time>.</p>
+    <p>U.S. theatrical release <time datetime="${escape(screenings.us.date)}">${escape(screenings.us.name)}</time>.</p>
     ${paths.map(([id, name, description]) => `<h2>${name}</h2><p>${description}</p>${list(doomsdayCatalog.watchlists[id].map((productionId) => {
       const production = titles.get(productionId)
       const runtime = production.runtimeMinutes === null ? 'Runtime unavailable' : `${production.runtimeMinutes} min${production.runtimeKind === 'estimate' ? ' estimated' : ''}`
