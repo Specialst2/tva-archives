@@ -182,5 +182,15 @@ noscript { display: block; padding: .5rem var(--gutter); font: .85rem/1.4 var(--
   border-inline: 1.1rem solid var(--ink);
 }
 
+.app[data-doomsday="true"] { background: #050d0b; color: #eaf2ed; }
+.route-wipe:is([data-portal="enter"], [data-portal="exit"]) {
+  z-index: 7;
+  border: 0;
+  background: repeating-linear-gradient(0deg, transparent 0 5px, #0b100d28 5px 6px),
+    linear-gradient(105deg, #150e09 4%, #d76033 21%, #e7ba76 33%, #050d0b 44%, #09241b 66%, #449a6d 93%, #cdffe7 100%);
+  box-shadow: 0 0 3rem #77d9a65c;
+}
+.route-wipe[data-portal="exit"] { background: linear-gradient(105deg, #09241b, #6dd499 23%, #050d0b 42%, #7c2718 72%, #ed9b54); }
+
 .settings-gallery { margin: 0 0 1.35rem; padding: .85rem 1rem; border: var(--edge); background: var(--paper-light); }
 .settings-gallery h2 { margin: 0 0 .55rem; color: var(--rust-dark); font: 600 .78rem var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }

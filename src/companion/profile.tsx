@@ -2,6 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
 import { viewingPaths } from './types'
 import type { ViewingPlan, ViewingProfile } from './types'
+import { readDoomsdayPreferences } from '../doomsday/preferences'
 
 export const profileStorageKey = 'tva-archives.viewing-profile.v1'
 export const defaultViewingPlan: ViewingPlan = {
@@ -48,6 +49,7 @@ function parseProfile(value: unknown): ViewingProfile {
       budgetMinutes: plan.budgetMinutes,
       dailyMinutes: plan.dailyMinutes,
     },
+    ...(value.doomsday === undefined ? {} : { doomsday: readDoomsdayPreferences(value.doomsday) }),
   }
 }
 
@@ -75,6 +77,7 @@ interface ProfileContext {
   toggleFavorite: (id: string) => void
   updatePlan: (updates: Partial<ViewingPlan>) => void
   replaceProfile: (profile: ViewingProfile) => void
+  updateProfile: (update: (current: ViewingProfile) => ViewingProfile) => void
   resetProfile: () => void
   storageUnavailable: boolean
 }
@@ -99,7 +102,16 @@ export function ViewingProfileProvider({ children }: { children: ReactNode }) {
         const history = { ...current.watched }
         if (watched) history[id] = timestamp
         else delete history[id]
-        return { ...current, watched: history }
+        const details = current.doomsday?.entries[id]
+        if (!watched || !current.doomsday || !details?.skipped) return { ...current, watched: history }
+        return {
+          ...current,
+          watched: history,
+          doomsday: {
+            ...current.doomsday,
+            entries: { ...current.doomsday.entries, [id]: { ...details, skipped: undefined } },
+          },
+        }
       })
     },
     toggleFavorite(id) {
@@ -110,6 +122,7 @@ export function ViewingProfileProvider({ children }: { children: ReactNode }) {
     },
     updatePlan(updates) { setProfile((current) => ({ ...current, plan: { ...current.plan, ...updates } })) },
     replaceProfile: setProfile,
+    updateProfile: setProfile,
     resetProfile() { setProfile(emptyProfile) },
     storageUnavailable,
   }), [profile, storageUnavailable])

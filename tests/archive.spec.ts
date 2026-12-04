@@ -228,7 +228,7 @@ test('checks key screens for accessibility, overflow, and browser errors', async
     if (message.type() === 'error') errors.push(message.text())
   })
   await page.addInitScript(() => localStorage.setItem('tva-archives.cover-seen.v1', '1'))
-  for (const path of ['/', '/timeline', '/variants', '/events/the-snap', '/universes', '/settings', '/emblems', '/watch/avengers-doomsday', '/multiverse/original-x-men']) {
+  for (const path of ['/', '/doomsday/', '/timeline', '/variants', '/events/the-snap', '/universes', '/settings', '/emblems', '/watch/avengers-doomsday', '/multiverse/original-x-men']) {
     await page.goto(path)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     if (path === '/timeline') await expect(page.getByRole('region', { name: 'Timeline plot' })).toBeVisible()

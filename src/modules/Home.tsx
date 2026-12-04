@@ -66,15 +66,17 @@ function DestinationFeature() {
   return (
     <section className="destination-feature" aria-labelledby="home-destination-title">
       <div className="destination-feature-inner">
-        <svg className="destination-feature-art" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
-          <circle cx="48" cy="48" r="42" fill="none" stroke="currentColor" strokeWidth="2" strokeDasharray="3 5" />
-          <circle cx="48" cy="48" r="33" fill="var(--ochre)" stroke="currentColor" strokeWidth="2" />
-          <path d="M13 64h70M13 32h70M32 13v70m32-70v70" stroke="currentColor" opacity=".42" />
-          <path d="M32 27h32L51 48l13 21H32l13-21Z" fill="var(--paper-light)" stroke="currentColor" strokeWidth="3" />
-          <path d="m53 28-12 23h8l-6 17 14-23h-8Z" fill="var(--rust-dark)" />
+        <svg className="destination-feature-art" viewBox="0 0 96 96" aria-hidden="true" focusable="false" fill="none" stroke="currentColor">
+          <circle cx="48" cy="48" r="44" strokeDasharray="1 4" opacity=".45" />
+          <circle cx="48" cy="48" r="36" opacity=".65" />
+          <circle cx="48" cy="48" r="40" strokeDasharray="24 13 5 31 45 88 36 58" strokeWidth="1.5" />
+          <path d="m48 17 22 16 5 26-12 15-15 5-15-5-12-15 5-26z" fill="#16372a" />
+          <path d="m48 27 17 13-2 20-15 10-15-10-2-20z" fill="#0c2018" stroke="#8ea69a" />
+          <path d="m34 44 9 3m19-3-9 3m-9 9h8m-10 6h12" strokeWidth="1.5" />
+          <path d="M48 3v8m0 74v8M3 48h8m74 0h8" />
         </svg>
-        <div><h2 id="home-destination-title">Road to Doomsday</h2><p>Build a watchlist for <cite>Avengers: Doomsday</cite> around the time you have.</p></div>
-        <Link className="ink-link" to={watchPath('avengers-doomsday')}>Open the Doomsday guide <ArrowUpRight size={19} aria-hidden="true" /></Link>
+        <div><h2 id="home-destination-title">Road to Doomsday</h2><p>Choose a watchlist, track your progress, and plan what to watch before <cite>Avengers: Doomsday</cite>.</p></div>
+        <Link className="ink-link" to={routes.doomsday}>Enter Road to Doomsday <ArrowUpRight size={19} aria-hidden="true" /></Link>
       </div>
     </section>
   )

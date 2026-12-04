@@ -14,6 +14,7 @@ const EmblemGallery = lazy(() => import('./modules/EmblemGallery'))
 const WatchCompanion = lazy(() => import('./companion/WatchCompanion'))
 const MultiverseGuide = lazy(() => import('./companion/MultiverseGuide'))
 const ProfilePanel = lazy(() => import('./companion/ProfilePanel'))
+const Doomsday = lazy(() => import('./doomsday/Doomsday'))
 
 const navigation = [
   { path: routes.watch, label: 'Watch Companion' },
@@ -121,8 +122,9 @@ export default function App() {
   const routeWipe = useRef<HTMLDivElement>(null)
   const lastPath = useRef(pathname)
   const onHome = pathname === routes.home
+  const onDoomsday = /^\/doomsday\/?$/i.test(pathname)
   const [opening, setOpening] = useState(() => {
-    if (reducedMotion) return false
+    if (reducedMotion || onDoomsday) return false
     try {
       return preferences.boot || (onHome && !localStorage.getItem(introSeenKey))
     } catch {
@@ -148,6 +150,7 @@ export default function App() {
     }[section as 'variants' | 'events' | 'universes']?.find((entry) => entry.id === id)
     let title = 'Record not found'
     if (segments.length === 0) title = 'For All Time. Always.'
+    if (onDoomsday) title = 'Road to Doomsday'
     if (segments.length === 1 && nav) title = nav.label
     if (segments.length === 1 && section === 'settings') title = 'System Settings'
     if (segments.length === 1 && section === 'emblems') title = 'Emblem Gallery'
@@ -155,6 +158,7 @@ export default function App() {
     if (segments.length > 2 || (section !== 'watch' && section !== 'multiverse')) document.title = `${title} | TVA Archives`
 
     if (lastPath.current === pathname) return
+    const crossesPortal = onDoomsday || /^\/doomsday\/?$/i.test(lastPath.current)
     lastPath.current = pathname
     if (!hash) {
       main.current?.focus({ preventScroll: true })
@@ -162,14 +166,15 @@ export default function App() {
     }
 
     if (!reducedMotion) {
+      if (routeWipe.current) routeWipe.current.dataset.portal = crossesPortal ? (onDoomsday ? 'enter' : 'exit') : ''
       const wipe = routeWipe.current?.animate?.([
         { visibility: 'visible', transform: 'translateX(-128%) skewX(-13deg)', offset: 0 },
         { visibility: 'visible', transform: 'translateX(-8%) skewX(-13deg)', offset: .46 },
         { visibility: 'hidden', transform: 'translateX(125%) skewX(-13deg)', offset: 1 },
-      ], { duration: 440, easing: 'cubic-bezier(.55,.04,.25,1)' })
+      ], { duration: crossesPortal ? 660 : 440, easing: 'cubic-bezier(.55,.04,.25,1)' })
       return () => wipe?.cancel()
     }
-  }, [pathname, hash, reducedMotion])
+  }, [pathname, hash, reducedMotion, onDoomsday])
 
   useEffect(() => {
     if (!menuOpen) return
@@ -202,9 +207,9 @@ export default function App() {
   const changeSpoilers = (spoilers: boolean) => setPreferences((current) => ({ ...current, spoilers }))
 
   return (
-    <div className="app" data-texture={preferences.crt} data-motion={reducedMotion ? 'reduced' : 'standard'}>
+    <div className="app" data-texture={preferences.crt} data-motion={reducedMotion ? 'reduced' : 'standard'} data-doomsday={onDoomsday}>
       <a className="skip-link" href="#main-content">Skip to content</a>
-      <header className="masthead">
+      {!onDoomsday && <header className="masthead">
         <div className="masthead-inner">
           <Link className="wordmark" to={routes.home} onClick={navigate}>
             <ArchiveMark className="wordmark-icon" />
@@ -222,12 +227,13 @@ export default function App() {
             </NavLink>
           </nav>
         </div>
-      </header>
-      <main id="main-content" ref={main} tabIndex={-1} className={onHome ? 'field-workspace' : 'archive-workspace'}>
-        <Suspense fallback={<p role="status" className="module-loading">Opening archive…</p>}>
+      </header>}
+      <main id="main-content" ref={main} tabIndex={-1} className={onDoomsday ? 'doomsday-main' : onHome ? 'field-workspace' : 'archive-workspace'}>
+        <Suspense fallback={<p role="status" className="module-loading">{onDoomsday ? 'Opening Road to Doomsday…' : 'Opening archive…'}</p>}>
           <Routes>
             <Route element={<ArchiveRoute />}>
               <Route path={routes.home} element={<Home {...recordProps} reducedMotion={reducedMotion} />} />
+              <Route path={routes.doomsday} element={<Doomsday reducedMotion={reducedMotion} />} />
               <Route path={`${routes.watch}/:destinationId?`} element={<>
                 <WatchCompanion revealSpoilers={preferences.spoilers} onRevealSpoilers={recordProps.onRevealSpoilers} />
                 <ProfilePanel revealSpoilers={preferences.spoilers} onSpoilersChange={changeSpoilers} />
@@ -248,15 +254,15 @@ export default function App() {
         </Suspense>
       </main>
       <div ref={routeWipe} className="route-wipe" aria-hidden="true" />
-      <footer className="footer">
+      {!onDoomsday && <footer className="footer">
         <div className="footer-inner">
           <Link className="footer-brand" to={routes.home} onClick={navigate}><ArchiveMark /> TVA Archives</Link>
           <p>Unofficial MCU fan project. Independent of Marvel and Disney.</p>
           <span>{releaseLabel}</span>
           <a href="https://github.com/Specialst2/tva-archives">Source on GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
-      </footer>
-      {opening && <OpeningSequence reducedMotion={reducedMotion} onClose={closeOpening} />}
+      </footer>}
+      {opening && !onDoomsday && <OpeningSequence reducedMotion={reducedMotion} onClose={closeOpening} />}
     </div>
   )
 }

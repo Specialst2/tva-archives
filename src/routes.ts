@@ -1,5 +1,6 @@
 export const routes = {
   home: '/',
+  doomsday: '/doomsday/',
   timeline: '/timeline',
   watch: '/watch',
   multiverse: '/multiverse',
@@ -11,7 +12,7 @@ export const routes = {
 } as const
 
 export function hrefFor(path: string) {
-  return import.meta.env.VITE_DIRECTORY_ROUTES === '1' && path !== '/' ? `${path}/` : path
+  return import.meta.env.VITE_DIRECTORY_ROUTES === '1' && !path.endsWith('/') ? `${path}/` : path
 }
 
 export const recordPath = {

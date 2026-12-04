@@ -121,7 +121,7 @@ export default function ProfilePanel({ revealSpoilers, onSpoilersChange }: {
       <p className="profile-status" role="status">{message}</p>
       <dialog ref={resetDialog} className="profile-reset" aria-labelledby="profile-reset-title" onClose={() => resetButton.current?.focus()}>
         <h3 id="profile-reset-title">Reset your viewing profile?</h3>
-        <p>This clears watched titles and favorites, restores the default viewing plan, and hides spoilers.</p>
+        <p>This clears watched titles, favorites, and any Road to Doomsday profile data, restores the default viewing plan, and hides spoilers.</p>
         <div className="profile-actions">
           <button className="terminal-button" type="button" onClick={() => resetDialog.current?.close()}>Cancel</button>
           <button className="terminal-button profile-card-button" type="button" onClick={clearProfile}>Clear viewing profile</button>

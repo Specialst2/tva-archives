@@ -17,14 +17,16 @@ const isPagesPreview = env.CF_PAGES === '1' && !env.VITE_SITE_URL
 const html = await readFile(resolve(dist, 'index.html'), 'utf8')
 const defaultDescription = 'Plan your next Marvel watch, prepare for Avengers: Doomsday, and explore how the MCU and other Marvel film franchises connect.'
 const companionJson = async (name) => JSON.parse(await readFile(resolve(root, 'src/companion/catalog', `${name}.json`), 'utf8'))
-const [productions, destinations, franchises, connections] = await Promise.all([
+const [productions, destinations, franchises, connections, doomsdayCatalog] = await Promise.all([
   companionJson('productions'), companionJson('destinations'), companionJson('franchises'), companionJson('connections'),
+  readFile(resolve(root, 'src/doomsday/catalog.json'), 'utf8').then(JSON.parse),
 ])
 const productionById = new Map(productions.map((production) => [production.id, production]))
 const franchiseById = new Map(franchises.map((franchise) => [franchise.id, franchise]))
 
 const pages = [
   { path: '/', name: 'For All Time. Always.', description: defaultDescription, content: homeContent() },
+  { path: '/doomsday', name: 'Road to Doomsday', description: 'Count down to Avengers: Doomsday, choose a watchlist, and build a viewing schedule before your screening.', content: doomsdayContent() },
   { path: '/watch', name: 'Marvel Watch Companion', description: 'Plan a Marvel watchlist, budget your time, and track viewing progress saved on this device.', content: watchIndex() },
   { path: '/multiverse', name: 'Marvel Multiverse Explained', description: 'Explore how the MCU, X-Men, Deadpool, Fantastic Four, and Spider-Man films connect, with viewing orders and crossover guides.', content: multiverseIndex() },
   { path: '/timeline', name: 'Sacred Timeline', description: 'Explore the MCU timeline, move through the years, and follow branched realities into their source records.' },
@@ -58,7 +60,7 @@ function escape(value) {
 }
 
 function publicPath(path) {
-  return directoryRoutes && path !== '/' ? `${path}/` : path
+  return (directoryRoutes || path === '/doomsday') && path !== '/' ? `${path}/` : path
 }
 
 function link(path, label) {
@@ -86,10 +88,25 @@ function multiverseIndex() {
 }
 
 function homeContent() {
-  const featured = destinations.find(({ id }) => id === 'avengers-doomsday')
   return `${list([link('/watch', 'Plan your next Marvel adventure'), link('/multiverse', 'Explore the multiverse')])}
-    ${featured ? `<h2>${link(`/watch/${featured.id}`, 'Road to Doomsday')}</h2><p>${escape(featured.summary)}</p>` : ''}
+    <h2>${link('/doomsday', 'Road to Doomsday')}</h2><p>Choose a watchlist and plan what to watch before Avengers: Doomsday.</p>
     <p>Explore the ${link('/timeline', 'Sacred Timeline')}, ${link('/variants', 'Variant Database')}, and ${link('/events', 'Event Archives')}.</p>`
+}
+
+function doomsdayContent() {
+  const titles = new Map(doomsdayCatalog.productions.map((production) => [production.id, production]))
+  const paths = [
+    ['essentials', 'Doomsday Essentials', `Based on the ${sourceLink({ title: 'Disney+ editorial collection', url: doomsdayCatalog.officialSource })}.`],
+    ['mcu', 'The MCU Journey', 'Fan-curated viewing path.'],
+    ['beyond', 'Beyond the MCU', 'Fan-curated viewing path.'],
+  ]
+  return `<p>U.S. theatrical release <time datetime="2026-12-18">December 18, 2026</time>.</p>
+    ${paths.map(([id, name, description]) => `<h2>${name}</h2><p>${description}</p>${list(doomsdayCatalog.watchlists[id].map((productionId) => {
+      const production = titles.get(productionId)
+      const runtime = production.runtimeMinutes === null ? 'Runtime unavailable' : `${production.runtimeMinutes} min${production.runtimeKind === 'estimate' ? ' estimated' : ''}`
+      return `${escape(production.title)} (${production.year}) · ${runtime}`
+    }), true)}`).join('')}
+    <p>${link('/', 'Return to TVA Archives')}.</p>`
 }
 
 function destinationContent(destination) {
@@ -124,22 +141,21 @@ function franchiseContent(franchise) {
 
 function outputFile(path) {
   if (path === '/') return 'index.html'
-  return directoryRoutes ? `${path.slice(1)}/index.html` : `${path.slice(1)}.html`
+  return publicPath(path).endsWith('/') ? `${path.slice(1)}/index.html` : `${path.slice(1)}.html`
 }
 
 async function render(page, file) {
   const title = escape(`${page.name} | TVA Archives`)
   const description = escape(page.description)
   const address = escape(`${site}${publicPath(page.path)}`)
-  const additions = [
+  const additions = page.path === '/doomsday' ? [] : [
     `<meta property="og:image" content="${escape(`${site}/assets/field-guide-social.jpg`)}" />`,
     '<meta property="og:image:width" content="1200" />',
     '<meta property="og:image:height" content="630" />',
     '<meta property="og:image:alt" content="TVA Archives comic cover with a fractured hourglass and the words For All Time. Always." />',
-    `<meta name="twitter:title" content="${title}" />`,
-    `<meta name="twitter:description" content="${description}" />`,
     `<meta name="twitter:image" content="${escape(`${site}/assets/field-guide-social.jpg`)}" />`,
   ]
+  additions.push(`<meta name="twitter:title" content="${title}" />`, `<meta name="twitter:description" content="${description}" />`)
   if (site && !page.noindex && !isPagesPreview) additions.push(
     `<link rel="canonical" href="${address}" />`,
     `<meta property="og:url" content="${address}" />`,

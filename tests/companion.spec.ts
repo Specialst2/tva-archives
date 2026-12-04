@@ -27,8 +27,9 @@ test('home promotes planning, the multiverse, and the Doomsday destination', asy
   await expect(page).toHaveURL('/multiverse')
   await expect(page.getByRole('heading', { name: 'Marvel Multiverse Explained.' })).toBeVisible()
   await page.goBack()
-  await page.getByRole('link', { name: 'Open the Doomsday guide' }).click()
-  await expect(page).toHaveURL(watch)
+  await page.getByRole('link', { name: 'Enter Road to Doomsday' }).click()
+  await expect(page).toHaveURL('/doomsday/')
+  await expect(page.getByRole('heading', { name: 'Road to Doomsday', exact: true })).toBeVisible()
 })
 
 test('plans a tiered checklist with time limits and recalculates readiness', async ({ page }) => {

@@ -115,4 +115,5 @@ export interface ViewingProfile {
   watched: Record<string, string>
   favorites: string[]
   plan: ViewingPlan
+  doomsday?: import('../doomsday/types').DoomsdayPreferences
 }
